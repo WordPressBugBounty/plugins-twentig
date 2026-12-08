@@ -21,14 +21,25 @@ class Twentig_Customizer_Updater {
 		add_action( 'wp_ajax_twentig_update_templates', array( $this, 'save_templates' ) );
 
 		if ( is_customize_preview() ) {
+			add_filter( 'wp_theme_json_data_user', array( $this, 'set_style_variation' ) );
 			add_filter( 'render_block_core/site-title', array( $this, 'filter_home_url' ), 10, 2 );
 			add_filter( 'render_block_core/home-link', array( $this, 'filter_home_url' ), 10, 2 );
-			add_filter( 'get_block_templates', array( $this, 'modify_templates' ), 10, 2 );
-			add_filter( 'render_block_core/template-part', array( $this, 'modify_template_part' ), 10, 2 );
-			add_filter( 'wp_theme_json_data_user', array( $this, 'set_style_variation' ) );
-			add_filter( 'render_block_data', array( $this, 'set_navigation_attributes' ) );
-			add_filter( 'render_block_core/query', array( $this, 'customize_query_block' ), 10, 2 );
+			if ( $this->customizes_layouts() ) {
+				add_filter( 'get_block_templates', array( $this, 'modify_templates' ), 10, 2 );
+				add_filter( 'render_block_core/template-part', array( $this, 'modify_template_part' ), 10, 2 );
+				add_filter( 'render_block_data', array( $this, 'set_navigation_attributes' ) );
+				add_filter( 'render_block_core/query', array( $this, 'customize_query_block' ), 10, 2 );
+			}
 		}
+	}
+
+	/**
+	 * Whether the starter Customizer may preview and save layout changes.
+	 *
+	 * @return bool Whether layout customization is enabled.
+	 */
+	private function customizes_layouts() {
+		return 'twentig-one' === get_template();
 	}
 
 	/**
@@ -59,15 +70,17 @@ class Twentig_Customizer_Updater {
 			return;
 		}
 
-		$this->save_blog_templates();
-		$this->save_single_post_template();
-		if ( Twentig_Starter_Config::supports_portfolio() ) {
-			$this->save_portfolio_templates();
-			$this->save_single_portfolio_template();
+		if ( $this->customizes_layouts() ) {
+			$this->save_blog_templates();
+			$this->save_single_post_template();
+			if ( Twentig_Starter_Config::supports_portfolio() ) {
+				$this->save_portfolio_templates();
+				$this->save_single_portfolio_template();
+			}
+			$this->save_home_template();
+			$this->save_header_template();
+			$this->save_footer_template();
 		}
-		$this->save_home_template();
-		$this->save_header_template();
-		$this->save_footer_template();
 		$this->update_global_styles();
 		$this->cleanup_theme_mods();
 
@@ -204,7 +217,7 @@ class Twentig_Customizer_Updater {
 			}
 		}
 
-		return $pattern_content;
+		return $this->disable_transparent_header( $pattern_content, $layout );
 	}
 
 	/**
@@ -359,7 +372,44 @@ class Twentig_Customizer_Updater {
 			$pattern_content = str_replace( $this->get_selected_pattern( 'post-navigation' ), $this->get_selected_pattern( 'post-navigation-' . $navigation ), $pattern_content );
 		}
 
-		return $pattern_content;
+		return $this->disable_transparent_header( $pattern_content, $layout );
+	}
+
+	/**
+	 * Removes transparent header styling and adds top padding to affected heroes.
+	 *
+	 * @param string $content Template content.
+	 * @param string $layout  Selected hero layout.
+	 * @return string Updated template content.
+	 */
+	private function disable_transparent_header( $content, $layout ) {
+		if ( empty( Twentig_Starter_Config::get()['disable_transparent_header'] ) ) {
+			return $content;
+		}
+
+		$content = str_replace( ',"className":"header-transparent"', '', $content, $removed );
+		if ( ! $removed || ! in_array( $layout, array( 'overlap', 'split', 'title-banner' ), true ) ) {
+			return $content;
+		}
+
+		$blocks     = parse_blocks( $content );
+		$main_index = array_search( 'core/group', array_column( $blocks, 'blockName' ), true );
+		if ( false === $main_index ) {
+			return $content;
+		}
+
+		$hero = &$blocks[ $main_index ]['innerBlocks'][0];
+		$tag  = new WP_HTML_Tag_Processor( $hero['innerContent'][0] ?? '' );
+		if ( ! $tag->next_tag() ) {
+			return $content;
+		}
+
+		$hero['attrs']['style']['spacing']['padding']['top'] = 'var:preset|spacing|65';
+		$style = (string) $tag->get_attribute( 'style' );
+		$tag->set_attribute( 'style', 'padding-top:var(--wp--preset--spacing--65);' . $style );
+		$hero['innerContent'][0] = $tag->get_updated_html();
+
+		return serialize_blocks( $blocks );
 	}
 
 	/**
@@ -1125,6 +1175,51 @@ class Twentig_Customizer_Updater {
 	}
 
 	/**
+	 * Applies the selected logo while preserving an explicit logo and title pair.
+	 *
+	 * @param string $content The header block markup.
+	 * @return string Modified header content.
+	 */
+	public static function replace_site_identity( $content ) {
+		$has_logo_block  = has_block( 'core/site-logo', $content );
+		$has_title_block = has_block( 'core/site-title', $content );
+		$logo_pattern    = '#<!-- wp:site-logo(?:\s+(\{[^>]*\}))?\s+/-->#';
+
+		if ( has_custom_logo() ) {
+			if ( ! $has_logo_block ) {
+				$logo_width = absint( get_theme_mod( 'logo_width', 120 ) );
+				return preg_replace(
+					'#<!-- wp:site-title(?:\s+\{[^>]*\})?\s+/-->#',
+					'<!-- wp:site-logo {"width":' . $logo_width . '} /-->',
+					$content,
+					1
+				) ?? $content;
+			}
+
+			// Update the existing logo in place; a separate Site Title stays intact.
+			return preg_replace_callback(
+				$logo_pattern,
+				static function ( $matches ) {
+					$attributes = json_decode( $matches[1] ?? '{}', true );
+					if ( ! is_array( $attributes ) ) {
+						return $matches[0];
+					}
+					$attributes['width'] = absint( get_theme_mod( 'logo_width', $attributes['width'] ?? 120 ) );
+					return get_comment_delimited_block_content( 'core/site-logo', $attributes, '' );
+				},
+				$content,
+				1
+			) ?? $content;
+		}
+
+		// Only a logo-only header needs a title fallback when no logo is selected.
+		if ( $has_logo_block && ! $has_title_block ) {
+			return preg_replace( $logo_pattern, '<!-- wp:site-title {"level":0} /-->', $content, 1 ) ?? $content;
+		}
+		return $content;
+	}
+
+	/**
 	 * Applies logo, navigation ref, width, position, and style replacements to header content.
 	 *
 	 * @param string   $content The header block markup.
@@ -1132,30 +1227,7 @@ class Twentig_Customizer_Updater {
 	 * @return string Modified header content.
 	 */
 	private function replace_header_content( $content, $nav_ref = null ) {
-		if ( has_custom_logo() ) {
-			$logo_width = absint( get_theme_mod( 'logo_width', 120 ) );
-			if ( ! str_contains( $content, 'wp:site-logo' ) ) {
-				$content = str_replace(
-					'<!-- wp:site-title {"level":0} /-->',
-					'<!-- wp:site-logo {"width":' . $logo_width . '} /-->',
-					$content
-				);
-			} else {
-				$content = preg_replace(
-					'/<!-- wp:site-logo\b[^>]*?\s*\/-->/',
-					'<!-- wp:site-logo {"width":' . $logo_width . '} /-->',
-					$content,
-					1
-				);
-			}
-		} elseif ( str_contains( $content, 'wp:site-logo' ) ) {
-			$content = preg_replace(
-				'/<!-- wp:site-logo\b[^>]*?\s*\/-->/',
-				'<!-- wp:site-title {"level":0} /-->',
-				$content,
-				1
-			);
-		}
+		$content = self::replace_site_identity( $content );
 
 		if ( $nav_ref && ! str_contains( $content, 'wp:navigation {"ref"' ) ) {
 			$content = str_replace(
@@ -1280,17 +1352,17 @@ class Twentig_Customizer_Updater {
 		$selected_footer = get_theme_mod( 'footer_layout', 'default' );
 
 		if ( 'custom' === $selected_footer && ! $raw_content ) {
-			return $block_content;
+			return self::replace_footer_copyright( $block_content );
 		}
 
 		$pattern_content = 'custom' === $selected_footer ? $block_content : $this->get_pattern_content( 'footer-' . $selected_footer );
 		$pattern_content = $this->replace_footer_content( $pattern_content );
 
 		if ( $raw_content ) {
-			return $pattern_content;
+			return self::replace_footer_copyright( $pattern_content );
 		}
 
-		$rendered = do_blocks( $pattern_content );
+		$rendered = self::replace_footer_copyright( do_blocks( $pattern_content ) );
 		$result   = preg_replace_callback(
 			'/(<footer[^>]*>).*?<\/footer>/s',
 			function ( $matches ) use ( $rendered ) {
@@ -1362,17 +1434,6 @@ class Twentig_Customizer_Updater {
 			}
 		}
 
-		$result = preg_replace_callback(
-			'/© \d{4}\./',
-			function () {
-				return sprintf( '© %s %s.', esc_html( gmdate( 'Y' ) ), esc_html( get_bloginfo( 'name' ) ) );
-			},
-			$content
-		);
-		if ( null !== $result ) {
-			$content = $result;
-		}
-
 		if ( str_contains( $content, 'wp:social-links' ) ) {
 			$social_links = $this->get_social_links();
 			$regex  = '/(<ul\s+class="wp-block-social-links[^"]*">).*?(<\/ul>)/s';
@@ -1389,6 +1450,25 @@ class Twentig_Customizer_Updater {
 		}
 
 		return $content;
+	}
+
+	/**
+	 * Updates the copyright owner and year, retaining the trailing Twentig credit.
+	 *
+	 * @param string $content Raw footer block markup or rendered footer HTML.
+	 * @return string Modified footer content.
+	 */
+	public static function replace_footer_copyright( $content ) {
+		$copyright      = esc_html( trim( wp_date( 'Y' ) . ' ' . get_bloginfo( 'name' ) ) );
+		$twentig_credit = '\.\s+[^.<]*(?:<a\b[^>]*>\s*Twentig\s*</a>|Twentig)(?=[\s.]*</p>)';
+		return preg_replace_callback(
+			'#(<p\b[^>]*>\s*)(?:©|&copy;)\s+\d{4}\b[^<]*?(?=' . $twentig_credit . '|\.?\s*</p>)#i',
+			static function ( $matches ) use ( $copyright ) {
+				return $matches[1] . '&copy; ' . $copyright;
+			},
+			$content,
+			1
+		) ?? $content;
 	}
 
 	/**

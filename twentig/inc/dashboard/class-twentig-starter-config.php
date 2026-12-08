@@ -35,6 +35,10 @@ class Twentig_Starter_Config {
 		if ( ! is_string( $title ) ) {
 			return self::error();
 		}
+		$visibility = self::validate_customizer_visibility( $starter['options']['customizer_visibility'] ?? array() );
+		if ( false === $visibility ) {
+			return self::error();
+		}
 		$result = array(
 			'theme'     => get_stylesheet(),
 			'type'      => $type,
@@ -42,6 +46,8 @@ class Twentig_Starter_Config {
 			'portfolio' => $has_portfolio,
 			'presets'   => array(),
 		);
+		$result['customizer_visibility']      = $visibility;
+		$result['disable_transparent_header'] = wp_validate_boolean( $starter['options']['disable_transparent_header'] ?? false );
 		foreach ( $presets as $key => $settings ) {
 			if ( sanitize_key( $key ) !== $key || ! is_array( $settings ) ) {
 				return self::error();
@@ -81,7 +87,7 @@ class Twentig_Starter_Config {
 				$result[ $key ] = sanitize_text_field( $options[ $key ] );
 			}
 		}
-		foreach ( array( 'portfolio', 'spacing' ) as $key ) {
+		foreach ( array( 'portfolio', 'spacing', 'disable_transparent_header' ) as $key ) {
 			if ( array_key_exists( $key, $options ) ) {
 				if ( ! is_scalar( $options[ $key ] ) ) {
 					return self::error();
@@ -99,6 +105,12 @@ class Twentig_Starter_Config {
 		if ( array_key_exists( 'theme_mods', $options ) ) {
 			$result['theme_mods'] = self::validate_theme_mods( $options['theme_mods'] );
 			if ( false === $result['theme_mods'] ) {
+				return self::error();
+			}
+		}
+		if ( array_key_exists( 'customizer_visibility', $options ) ) {
+			$result['customizer_visibility'] = self::validate_customizer_visibility( $options['customizer_visibility'] );
+			if ( false === $result['customizer_visibility'] ) {
 				return self::error();
 			}
 		}
@@ -161,6 +173,30 @@ class Twentig_Starter_Config {
 		}
 
 		return self::save( $config, $starter );
+	}
+
+	/** Validates the optional list of visible Customizer sections. */
+	private static function validate_customizer_visibility( $visibility ) {
+		if ( ! is_array( $visibility ) ) {
+			return false;
+		}
+
+		if ( ! array_key_exists( 'sections', $visibility ) ) {
+			return array();
+		}
+
+		$sections = $visibility['sections'];
+		if ( ! is_array( $sections ) ) {
+			return false;
+		}
+
+		foreach ( $sections as $id ) {
+			if ( ! is_string( $id ) || '' === $id ) {
+				return false;
+			}
+		}
+
+		return array( 'sections' => array_values( $sections ) );
 	}
 
 	/** Accepts only Twentig Customizer settings, including layout choices. */

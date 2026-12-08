@@ -34,7 +34,7 @@ function twentig_filter_site_logo_block( $block_content, $block ) {
 	}
 
 	$style = sprintf(
-		'@media (max-width:767px) { .wp-block-site-logo.%1$s img{ width:%2$dpx; height:auto; } }',
+		'@media (width <= 767px) { .wp-block-site-logo.%1$s img{ width:%2$dpx; height:auto; } }',
 		esc_attr( $logo_class ),
 		$width
 	);

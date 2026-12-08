@@ -2,14 +2,14 @@
 Contributors: twentig
 Donate link: https://twentig.com/donate/
 Tags: block editor, blocks, wordpress blocks, patterns, portfolio
-Requires at least: 6.9
-Tested up to: 7.1
+Requires at least: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.6
+Stable tag: 2.1.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Supercharge the WordPress block editor with enhanced core blocks, hundreds of block patterns, professional starter sites, and portfolio tools.
+Supercharge the WordPress block editor with enhanced core blocks, block patterns, starter sites, and portfolio tools. For Ipsum or any block theme.
 
 == Description ==
 
@@ -22,6 +22,8 @@ Twentig gives you simple, powerful tools to design a professional website with t
 With starter sites, enhanced WordPress core blocks, block patterns, and portfolio tools, you’ve got everything you need to create a stunning website that looks great on every device.
 
 For the best experience, pair the Twentig plugin with [Twentig One](https://twentig.com/twentig-one/) — our free block theme built for WordPress Full Site Editing. Lightweight and beautifully designed, it gives you a professional foundation right out of the box.
+
+If you prefer to build with a WordPress default theme, Twentig also extends the new Ipsum theme (formerly Twenty Twenty-Seven) and Twenty Twenty-Five.
 
 ### Starter sites
 
@@ -46,7 +48,7 @@ Additional starter sites for Twentig One are available to download from our webs
 * [Cambon](https://twentig.com/starter-site/cambon/) — Photography portfolio
 * [Sagan](https://twentig.com/starter-site/sagan/) — Personal & CV
 
-Twentig also includes starter sites for the Twenty Twenty-Five and Twenty Twenty-Four themes.
+Twentig also includes starter sites for Ipsum, the new WordPress default theme, as well as for Twenty Twenty-Five and Twenty Twenty-Four.
 
 ### Enhanced WordPress blocks
 
@@ -74,7 +76,7 @@ Twentig extends the following WordPress blocks:
 * **Cover:** stretched link (make the cover fully clickable), shape, hover effect
 * **Media & Text:** styles (shadow, overlap, hard shadow), responsive layout, stretched link, full height
 * **Video:** autoplay when in view, minimal controls
-* **Icon:** 1,000+ curated Material Symbols.
+* **Icon:** Choose from 1,000+ curated Material Symbols. Find the right icon faster with keyword search.
 
 #### Text blocks
 
@@ -155,9 +157,19 @@ Twentig provides all the WordPress tools you need to create a portfolio website 
 
 **Portfolio starter sites.** Start with a professionally designed Portfolio starter site crafted for the Twentig One theme to get your portfolio up and running fast, then personalize it with our Onboarding Customizer.
 
-### Twenty Twenty-Five and other WordPress default themes
+### Ipsum, Twenty Twenty-Five and other WordPress default themes
 
 In addition to enhanced blocks, block patterns, and portfolio tools, Twentig extends the following WordPress default themes:
+
+#### Ipsum, the new WordPress default theme
+
+Starter sites for the Ipsum theme:
+
+* [Classic Blog](https://demo.twentig.com/ipsum-classic-blog/)
+* [Visual Blog](https://demo.twentig.com/ipsum-visual-blog/)
+* [Minimal Blog](https://demo.twentig.com/ipsum-minimal-blog/)
+* [Resume](https://demo.twentig.com/ipsum-resume/)
+* [Business](https://demo.twentig.com/ipsum-business/)
 
 #### Twenty Twenty-Five and Twenty Twenty-Four
 
@@ -288,6 +300,20 @@ No, we do not recommend using the Gutenberg plugin on a production site, as it i
 9. **Personalize your buttons.** Add icons to make your buttons more engaging and open videos in a lightbox.
 
 == Changelog ==
+
+= 2.1.1 =
+Release date: December 9, 2026
+
+* Fix: Disables the page crossfade in the Business starter site for Ipsum.
+
+= 2.1 =
+Release date: December 8, 2026
+
+* New: Adds five starter sites for the Ipsum theme (Classic Blog, Visual Blog, Minimal Blog, Resume, and Business).
+* New: Adds keyword search for Material Symbols in the Icon block on WordPress 7.2.
+* Enhancement: Adds Justified and Carousel to the Gallery layout switcher in WordPress 7.2 and improves compatibility with the new Grid layout.
+* Enhancement: Updates the Twentig and Portfolio admin menu icons to use WordPress 7.2’s SVG icon support.
+* Enhancement: Improves starter site imports and post-import setup.
 
 = 2.0.6 =
 Release date: October 15, 2026

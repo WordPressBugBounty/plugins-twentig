@@ -99,7 +99,7 @@ class Twentig_Portfolio {
 				'capability_type' => 'page',
 				'hierarchical'    => false,
 				'menu_position'   => 5,
-				'menu_icon'       => 'dashicons-portfolio',
+				'menu_icon'       => function_exists( 'wp_is_valid_icon_name' ) ? 'twentig-admin/portfolio' : 'dashicons-portfolio',
 				'show_in_rest'    => true,
 				'taxonomies'      => array( 'portfolio_category', 'portfolio_tag' ),
 				'supports'        => $supports,

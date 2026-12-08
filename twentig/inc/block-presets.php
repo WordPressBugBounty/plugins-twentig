@@ -95,6 +95,7 @@ function twentig_get_block_css_classes() {
 			'tw-align-baseline'    => __( 'Align items baseline.', 'twentig' ),
 		),
 		'core/columns'               => array(
+			'tw-align-baseline'   => __( 'Align items baseline.', 'twentig' ),
 			'tw-stretched-blocks' => __( 'Make the blocks inside the columns (Image, Group, Cover) the same height.', 'twentig' ),
 			'tw-justify-center'   => __( 'Center the columns horizontally.', 'twentig' ),
 		),

@@ -17,6 +17,7 @@ function twentig_gallery_fits_screen( $attributes ) {
 	$layout = $attributes['twLayout'] ?? '';
 
 	return ! empty( $attributes['twFitScreen'] ) &&
+		'grid' !== ( $attributes['layout']['type'] ?? null ) &&
 		'justified' !== $layout &&
 		( 'carousel' === $layout || 1 === (int) ( $attributes['columns'] ?? 3 ) );
 }
@@ -92,7 +93,7 @@ function twentig_get_gallery_classes( $attributes ) {
 		$classes[] = 'tw-gutter-' . sanitize_html_class( $attributes['twGutter'] );
 	}
 
-	if ( ! empty( $attributes['twColumnWidth'] ) ) {
+	if ( 'grid' !== ( $attributes['layout']['type'] ?? null ) && ! empty( $attributes['twColumnWidth'] ) ) {
 		$classes[] = 'tw-cols-' . sanitize_html_class( $attributes['twColumnWidth'] );
 	}
 

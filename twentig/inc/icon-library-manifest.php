@@ -13,4225 +13,5281 @@ return array(
 	'4k' => array(
 		'label'    => '4k',
 		'filePath' => '4k.svg',
+		'keywords' => array('4000','4K','4k','alphabet','alphanumeric','character','cinema','content','definition','digit','digital','display','film','font','graphic','high resolution','indicator','label','letters','media','movie','numbers','pixel','pixels','playback','quality','quality setting','resolution','screen','streaming','symbol','technology','television','text','type','ultra hd','video'),
 	),
 	'360' => array(
 		'label'    => '360',
 		'filePath' => '360.svg',
+		'keywords' => array('360','360 degrees','around','arrow','av','camera','circle','circular','complete','control','degree','digital','direction','full view','immersive','interactive','movement','multimedia','navigation','panoramic','perspective','photo','rotate','rotation','sphere','spin','turn','user interface','video','view','virtual reality','visual','vr','web'),
 	),
 	'accessibility' => array(
 		'label'    => 'Accessibility',
 		'filePath' => 'accessibility.svg',
+		'keywords' => array('access','accessibility','accessible','aid','assistance','barrier-free','body','disability','disabled','easy access','feature','figure','handicap','help','human','inclusion','inclusive','inclusivity','mobility','navigation','options','people','person','pictogram','ramp','services','setting','special needs','support','symbol','universal','wheelchair'),
 	),
 	'accessible' => array(
 		'label'    => 'Accessible',
 		'filePath' => 'accessible.svg',
+		'keywords' => array('accessibility','accessible','assistance','body','disability','disabled','easy access','facilities','figure','handicap','handicapped','healthcare','help','human','information','international symbol','medical','mobility','mobility impaired','parking','people','person','public access','ramp','services','sign','support','symbol','toilet','transport','wheelchair'),
 	),
 	'account_balance' => array(
 		'label'    => 'Account Balance',
 		'filePath' => 'account_balance.svg',
+		'keywords' => array('account','accounting','balance','bank','banking','bill','building','business','card','cash','coin','columns','commerce','courthouse','credit','currency','dollars','economic','federal','finance','financial','financial institution','government','institution','investment','loan','money','mortgage','online','pay','payment','pillars','prosperity','savings','structure','transaction','treasury','wealth'),
 	),
 	'account_balance_wallet' => array(
 		'label'    => 'Account Balance Wallet',
 		'filePath' => 'account_balance_wallet.svg',
+		'keywords' => array('account','assets','balance','bank','banking','bill','budget','card','cash','coin','commerce','credit','credit card','currency','dollar','dollars','economics','economy','expense','finance','finances','financial','funds','income','investment','money','online','pay','payment','purse','rectangle','revenue','savings','square','transaction','wallet','wealth'),
 	),
 	'account_box' => array(
 		'label'    => 'Account Box',
 		'filePath' => 'account_box.svg',
+		'keywords' => array('account','account icon','accounts','avatar','box','bust','contact','contact icon','face','figure','head','human','identity','individual','login','man','member','outline','people','person','person outline','person symbol','profile','register','shape','shoulders','sign in','sign up','silhouette','square','thumbnail','user','user icon','user profile'),
 	),
 	'account_circle' => array(
 		'label'    => 'Account Circle',
 		'filePath' => 'account_circle.svg',
+		'keywords' => array('account','account circle','account details','account icon','account management','account settings','avatar','bust','circle','face','filled account','full account','head','human','login','my account','people','person','person icon','personal','personal information','personal mode','profile','profile icon','shoulders','sign in','thumbnail','user','user icon','user profile','user settings'),
 	),
 	'account_tree' => array(
 		'label'    => 'Account Tree',
 		'filePath' => 'account_tree.svg',
+		'keywords' => array('account','account structure','analytics','branches','chart','connect','connected','connections','corporate structure','data','diagram','flow','graph','grouped','hierarchy','infographic','layers','levels','linked','management','mapping','measure','metrics','nested','network','nodes','organization','organizational chart','outline','process','project structure','relationships','square','statistics','structure','system','team structure','tracking','tree','tree structure','visual hierarchy'),
 	),
 	'add' => array(
 		'label'    => 'Add',
 		'filePath' => 'add.svg',
+		'keywords' => array('+','add','addition','append','arithmetic','attach','combine','create','cross','expand','grow','increase','insert','join','mathematical symbol','merge','more','new','plus','positive','sum','symbol','total','two lines'),
 	),
 	'add_box' => array(
 		'label'    => 'Add Box',
 		'filePath' => 'add_box.svg',
+		'keywords' => array('action','add','addition','border','box','build','button','construct','container','content','control','create','element','empty','feature','form','frame','function','geometric','geometry','insert','item','new','new square','object','outline','plus','shape','square','stroke','symbol'),
 	),
 	'add_circle' => array(
 		'label'    => 'Add Circle',
 		'filePath' => 'add_circle.svg',
+		'keywords' => array('+','action','add','append','button','circle','circular','content','control','counter','create','data','document','element','entry','file','form','generate','increase','insert','item','list','make','new','option','outline','plus','point','record','round','row','tool'),
 	),
 	'ads_click' => array(
 		'label'    => 'Ads Click',
 		'filePath' => 'ads_click.svg',
+		'keywords' => array('ads','ads click','advertisement','analytics','arrow','browser','button','call to action','campaign','click','clicks','conversion','cursor','destination','digital','engagement','finger','interaction','internet','link','marketing','measurement','network','online','performance','pointer','promotion','reach','select','tap','target','touch','tracking','traffic','web'),
 	),
 	'agender' => array(
 		'label'    => 'Agender',
 		'filePath' => 'agender.svg',
+		'keywords' => array('agender','circle','community','cross','diversity','equality','female','gender','gender neutral','genderfree','genderless','human','icon','identity','inclusion','lgbt','lgbtq+','line','male','neutral','non-binary','people','person','plus','profile','pronoun','representation','self identification','sex','slash','social','symbol','user'),
 	),
 	'agriculture' => array(
 		'label'    => 'Agriculture',
 		'filePath' => 'agriculture.svg',
+		'keywords' => array('agriculture','automobile','botanical','car','cars','crop','cultivate','cultivation','farm','farming','farming tools','field','gardening','grain','ground','grow','growth','harvest','land','line','maps','nature','outline','plant','planting','rake','rural','seeding','seeds','simplified','tool','tractor','transport','travel','truck','vehicle','wheat','yield'),
 	),
 	'air' => array(
 		'label'    => 'Air',
 		'filePath' => 'air.svg',
+		'keywords' => array('abstract','air','atmospheric','blowing','breath','breeze','climate','cooling','current','element','environment','environmental','flow','fragrance','fresh','heating','hvac','line','lines','motion','movement','quality','scent','smell','stream','swirl','swoosh','ventilation','wave','waves','weather','wind'),
 	),
 	'airline_seat_recline_extra' => array(
 		'label'    => 'Airline Seat Recline Extra',
 		'filePath' => 'airline_seat_recline_extra.svg',
+		'keywords' => array('airline','airplane','aviation','body','booking','chair','comfort','comfortable','extra','feet','flight','flying','holiday','human','journey','leg','legroom','leisure','lounge','passenger','people','person','plane','premium','recline','relax','relaxation','reservation','seat','sitting','space','transport','transportation','travel','trip','upgrade','vacation'),
 	),
 	'airline_seat_recline_normal' => array(
 		'label'    => 'Airline Seat Recline Normal',
 		'filePath' => 'airline_seat_recline_normal.svg',
+		'keywords' => array('airline','airline diagram','airline layout','airplane','body','chair','comfort','comfortable','diagram','economy class','extra','feet','flight','human','journey','layout','leg','legroom','normal','normal position','passenger','passenger seat','people','person','recline','recline normal','relax','seat','seating','seating arrangement','sitting','space','standard seat','transport','travel','travel icon','upright position','upright seat','vehicle'),
 	),
 	'airline_stops' => array(
 		'label'    => 'Airline Stops',
 		'filePath' => 'airline_stops.svg',
+		'keywords' => array('airline','airplane','airport','arrow','aviation','circles','connection','destination','destination.','direction','dots','flight','itinerary','journey','journey stops','layover','line','location','maps','navigation','path','place','plane','points','points of interest','route','stops','transit','transportation','travel','travel plans','travel route','trip'),
 	),
 	'airplane_ticket' => array(
 		'label'    => 'Airplane Ticket',
 		'filePath' => 'airplane_ticket.svg',
+		'keywords' => array('admit','air','air ticket','aircraft','airplane','airplane ticket','airplanes','airport','boarding','boarding pass','booking','document','dotted line','entry','flight','flight ticket','flights','fly','flying','identification','journey','maps','paper','pass','perforations','plane','plane ticket','planes','rectangle','reservation','scan','show','signal','stub','tear line','ticket','transport','transportation','travel','travel document','trip','vacation'),
 	),
 	'airport_shuttle' => array(
 		'label'    => 'Airport Shuttle',
 		'filePath' => 'airport_shuttle.svg',
+		'keywords' => array('airport','arrival','automobile','baggage','bus','car','cars','commercial','commute','delivery','departure','direction','driving','drop off','four wheels','ground transport','journey','luggage','maps','mini','passenger','pick up','public','public transport','rectangle','road','round edges','shuttle','terminal','transit','transport','transportation','travel','trip','truck','van','vehicle','wheels'),
 	),
 	'airwave' => array(
 		'label'    => 'Airwave',
 		'filePath' => 'airwave.svg',
+		'keywords' => array('air','airware','airwave','audio','audio settings','audio waves','blowing','breeze','broadcast','climate','communication','connection','curved lines','data transmission','equalizer','flow','frequency','home','internet signal','modem','music','nest','network','parallel lines','radio waves','router','signal','signal lines','sound','sound waves','thermostat','three lines','transmission','volume','wave','wave lines','waves','weather','wind'),
 	),
 	'alarm' => array(
 		'label'    => 'Alarm',
 		'filePath' => 'alarm.svg',
+		'keywords' => array('access','adjust','alarm','alert','appointment','bell','calendar','circle','clock','control','countdown','date','deadline','future','hands','history','indicator','manage','mark','notification','point','reminder','ring','schedule','setting','sound','time','timer','wake up','watch'),
 	),
 	'album' => array(
 		'label'    => 'Album',
 		'filePath' => 'album.svg',
+		'keywords' => array('album','archive','artist','artwork','audio','bundle','bvb','catalog','cd','collection','compilation','computer','cover','data','disk','documents','file','folder','gallery','group','index','layer','library','lines','media','music','organization','photos','pictures','playlist','record','series','set','sound','square','stack','storage','track','volume'),
 	),
 	'all_inclusive' => array(
 		'label'    => 'All Inclusive',
 		'filePath' => 'all_inclusive.svg',
+		'keywords' => array('abstract','all','boundless','complete','comprehensive','concept','connected','continuous','cycle','encompassing','endless','eternal','everything','figure eight','forever','full','global','inclusive','infinite','infinity','lemniscate','loop','math','mobius','neverending','strip','sustainability','sustainable','symbol','totality','unbroken','universal','unlimited','whole'),
 	),
 	'alt_route' => array(
 		'label'    => 'Alt Route',
 		'filePath' => 'alt_route.svg',
+		'keywords' => array('alt','alternate','alternate routes','alternative','arrows','bifurcate','branching','change','choice','choices','dash','dashed','detour','different','direction','directions','diversion','itinerary','journey','map','mapping','maps','multiple routes','navigation','options','other','path','road','route','route options','routes','selection','split','street','switch','symbol','transit','transportation','travel','variety','way'),
 	),
 	'alternate_email' => array(
 		'label'    => 'Alternate Email',
 		'filePath' => 'alternate_email.svg',
+		'keywords' => array('@','address','address book','alternate','alternate contact','alternate email','communicate','communication','contact','contact form','correspondence','email','email address','email client','envelope','inbox','inbox icon','letter','mail','message','messaging','outline','outline email','outline envelope','outline mail','receive','receive message','send','send message','stroke','tag'),
 	),
 	'altitude' => array(
 		'label'    => 'Altitude',
 		'filePath' => 'altitude.svg',
+		'keywords' => array('altitude','analytics','arrow','ascending','bar','bar chart','bars','chart','data','direction','elevation','graph','growing','growth','height','increase','indicator','level','line','measure','metrics','mountains','performance','positive','progress','rise','sea','trend','up','vertical'),
 	),
 	'amp_stories' => array(
 		'label'    => 'Amp Stories',
 		'filePath' => 'amp_stories.svg',
+		'keywords' => array('accelerated mobile pages','amp','articles','bars','collection','content','display','feed','group','lines','list','media','multiple','navigation','news','rectangular','rectangular bars','sections','segments','sequence','series','social media','stack','stacked','stories','timeline','vertical','view'),
 	),
 	'analytics' => array(
 		'label'    => 'Analytics',
 		'filePath' => 'analytics.svg',
+		'keywords' => array('analysis','analytics','assessment','bar','bar chart','bars','business','chart','dashboard','data','diagram','economic','finance','graph','growth','infographic','information','insights','intelligence','measure','measurement','metrics','performance','progress','rectangular bars','report','results','sales','statistics','survey','tracking','trends','vertical bars','visualization'),
 	),
 	'anchor' => array(
 		'label'    => 'Anchor',
 		'filePath' => 'anchor.svg',
+		'keywords' => array('anchor','attachment','base','boat','chain','connection','fishing','fixed','foundation','google','harbor','heavy','hold','hook','link','logo','maritime','metal','mooring','nautical','navigation','ocean','port','reference','reliable','sailing','sea','security','ship','solid','stability'),
 	),
 	'android' => array(
 		'label'    => 'Android',
 		'filePath' => 'android.svg',
+		'keywords' => array('alien','android','antenna','application','brand','bugdroid','character','developer','device','digital','eyes','google','head','logo','mascot','mobile','operating system','os','platform','robot','smart','smartphone','software','system','tech','technology','toy'),
 	),
 	'animation' => array(
 		'label'    => 'Animation',
 		'filePath' => 'animation.svg',
+		'keywords' => array('active','activity','activity indicator','animation','busy','circle','circles','concentric','continuous','dynamic','film','flow','fluid','indicator','loading','loading spinner','looping','motion','movement','processing','progress','progress indicator','refreshing','rings','sequence','spinning','status','video','visualizer','wait','waiting','working'),
 	),
 	'apartment' => array(
 		'label'    => 'Apartment',
 		'filePath' => 'apartment.svg',
+		'keywords' => array('accommodation','address','apartment','architecture','area','block','building','business','city','commercial','company','complex','downtown','estate','flat','home','house','housing','lines','location','navigation','office','outline','places','property','real','real estate','rectangle','region','residence','residential','shelter','silhouette','skyscraper','square','structure','tower','units','urban','windows','workplace'),
 	),
 	'apparel' => array(
 		'label'    => 'Apparel',
 		'filePath' => 'apparel.svg',
+		'keywords' => array('accessory','apparel','attire','blouse','closet','clothes','clothing','clothing tag','coat','dress','ecommerce','fabric','fashion','garment','item','jacket','outfit','pants','personal','price tag','retail','shirt','shop','shopping','store','style','tailoring','tee','textile','top','uniform','wardrobe','wear'),
 	),
 	'approval' => array(
 		'label'    => 'Approval',
 		'filePath' => 'approval.svg',
+		'keywords' => array('accept','accepted','acknowledge','affirmative','agree','agreement','apply','approval','approvals','approve','certificate','certification','check','checkmark','complete','confirm','correct','disapproval','done','drive','file','finished','impression','ink','mark','okay','okey dokey','permission','permitted','positive','postage','right','stamp','success','tick','true','valid','validated','verified','yes'),
 	),
 	'apps' => array(
 		'label'    => 'Apps',
 		'filePath' => 'apps.svg',
+		'keywords' => array('3x3 grid','access','all','all apps','application','applications','apps','circles','collection','components','dashboard','desktop','display','dots','features','functions','general','grid','home','icons','interface','launcher','launchpad','menu','mobile','navigation','nine squares','options','programs','quick access','services','settings','shortcut','software','squares','system','tiles','ui','ux'),
 	),
 	'architecture' => array(
 		'label'    => 'Architecture',
 		'filePath' => 'architecture.svg',
+		'keywords' => array('architecture','art','blueprint','building','city','city building','cityscape','compass','construction','design','draw','drawing','dwelling','engineering','exterior','facade','geometric','home','house','housing','monument','plan','property','real estate','residential','residential building','shelter','skyscraper','structure','tool','town','urban','urban building','village'),
 	),
 	'archive' => array(
 		'label'    => 'Archive',
 		'filePath' => 'archive.svg',
+		'keywords' => array('archive','archive box','backup','bin','box','categorize','collection','container','data','document','file','filing','folder','history','inbox','library','mail','manage','memory','organization','organize','past','record','rectangular','repository','retrieve','save','sort','storage','store','symbol','system'),
 	),
 	'arrow_back' => array(
 		'label'    => 'Arrow Back',
 		'filePath' => 'arrow_back.svg',
+		'keywords' => array('DISABLE_IOS','app','application','arrow','back','back button','backward','chevron','components','direction','directional','disable_ios','escape','exit','go back','history','indicator','interface','last','lead back','left','move','navigation','past','pointer','previous','prior','reply','retreat','return','reverse','revert','screen','site','step back','turn back','ui','undo','ux','way back','web','website'),
 	),
 	'arrow_downward' => array(
 		'label'    => 'Arrow Downward',
 		'filePath' => 'arrow_downward.svg',
+		'keywords' => array('app','application','arrow','collapse','components','continue','descending','direction','down','download','downward','dropdown','expand','export','flow','forward','indicate','install','interface','list','menu','minimize','move','navigation','next','next step','pointer','reveal','save','screen','scroll','show more','site','sort','symbol','transfer','ui','ux','web','website'),
 	),
 	'arrow_forward' => array(
 		'label'    => 'Arrow Forward',
 		'filePath' => 'arrow_forward.svg',
+		'keywords' => array('advance','app','application','arrow','arrows','button','components','continue','control','direction','entry','expand','forward','go','graphic','indicator','interface','link','media','more','move','navigate','navigation','next','open','play','pointer','proceed','progress','progression','right','rightward','screen','simple','site','submit','ui','ux','web','website'),
 	),
 	'arrow_outward' => array(
 		'label'    => 'Arrow Outward',
 		'filePath' => 'arrow_outward.svg',
+		'keywords' => array('access','app','application','arrow','arrows','components','connection','diagonal','direct','direction','exit','exit button','expand','external','follow link','forward','go to','interface','launch','launch link','leave','link','movement','navigate','navigation','new tab','new window','open','open link','outbound','outward','pointer','redirect','right','screen','share','show more','site','ui','ux','view more','web','website'),
 	),
 	'arrow_selector_tool' => array(
 		'label'    => 'Arrow Selector Tool',
 		'filePath' => 'arrow_selector_tool.svg',
+		'keywords' => array('action','adjust','angle','arrow','arrows','choose','click','control','cursor','design','direction','editor','element','graphic','indicate','left','line','manipulate','mouse','move','movement','navigation','option','pick','point','pointer','pointing','right','select','selection','selector','shape','symbol','tool','triangle','up'),
 	),
 	'arrow_upward' => array(
 		'label'    => 'Arrow Upward',
 		'filePath' => 'arrow_upward.svg',
+		'keywords' => array('above','app','application','arrow','ascend','components','direction','elevate','expand','export','go up','grow','increase','indicator','interface','move','movement','navigate','navigation','pointer','reorder','return','screen','scroll','scroll up','send','share','site','sort','sort ascending','superior','to top','top','ui','up','upload','upward','ux','web','website'),
 	),
 	'article' => array(
 		'label'    => 'Article',
 		'filePath' => 'article.svg',
+		'keywords' => array('article','blog','content','description','doc','document','documentation','editorial','feed','file','horizontal lines','information','layout','lines','news','newsletter','note','page','paper','post','publishing','read','report','rounded square','sheet','square','summary','text','writing'),
 	),
 	'assignment' => array(
 		'label'    => 'Assignment',
 		'filePath' => 'assignment.svg',
+		'keywords' => array('agenda','assignment','checklist','class','clipboard','course','deliverable','doc','document','duty','education','file','form','homework','learning','list','manage','memo','note','organize','page','paper','plan','project','report','school','sheet','submission','task','text','to do','work','writing'),
 	),
 	'assignment_ind' => array(
 		'label'    => 'Assignment Ind',
 		'filePath' => 'assignment_ind.svg',
+		'keywords' => array('account','apply','assignment','badge','card','clipboard','data','details','doc','document','enroll','face','file','form','graphic','icon','id','identification','ind','individual','information','membership','paper','people','person','profile','record','register','shape','sheet','symbol','ui element','user'),
 	),
 	'assignment_turned_in' => array(
 		'label'    => 'Assignment Turned in',
 		'filePath' => 'assignment_turned_in.svg',
+		'keywords' => array('accepted','approve','approved','assignment','box','check','checklist','checkmark','clipboard','complete','completed','doc','document','documentation','done','file','finished','in','line','lines','mark','ok','paper','progress','project','rectangle','report','select','square','submission','task','tick','to do list','turn','turned in','validate','validated','verified','work','yes'),
 	),
 	'assistant_navigation' => array(
 		'label'    => 'Assistant Navigation',
 		'filePath' => 'assistant_navigation.svg',
+		'keywords' => array('ai','arrow','artificial intelligence','assistant','assistant navigation','chatbot','destination','direction','direction arrow','discover','explore','find','guidance','guide','help','intelligent','journey','locate','location','map','maps','marker','navigation','path','pin','pinpoint','place','pointer','route','stop','straight','support','travel','up','virtual assistant'),
 	),
 	'asterisk' => array(
 		'label'    => 'Asterisk',
 		'filePath' => 'asterisk.svg',
+		'keywords' => array('abstract','annotation','asterisk','character','comment','eight points','emphasis','five points','font','footnote','geometry','important','lines','mandatory','mark','math','multiplication','note','placeholder','points','radial','radial lines','reference','required','seven points','shape','six points','special','star','symbol','text','type','wildcard'),
 	),
 	'attach_file' => array(
 		'label'    => 'Attach File',
 		'filePath' => 'attach_file.svg',
+		'keywords' => array('add','append','attach','attachment','binding','chain','choose','clip','communication','connect','correspondence','data','document','email','fastener','file','input','insert','link','mail','media','message','office','paper','paperclip','record','report','secure','select','send','share','upload'),
 	),
 	'attach_money' => array(
 		'label'    => 'Attach Money',
 		'filePath' => 'attach_money.svg',
+		'keywords' => array('add money','amount','attach','banking','bill','business','buy','card','cash','circle','coin','commerce','connect','cost','credit','currency','dollar sign','dollars','economy','exchange','finance','financial','funds','income','investment','link','monetization','money','on','online','pay','payment','price','profit','purchase','revenue','sell','shopping','symbol','transaction','value','wealth'),
 	),
 	'attachment' => array(
 		'label'    => 'Attachment',
 		'filePath' => 'attachment.svg',
+		'keywords' => array('add file','attach','attachment','clip','communication','compose','connect','connect file','document','document icon','document management','email','file','image','insert document','insert file','link','office','office supplies','paperclip','paperclip icon','productivity','send','share','share document','upload document','upload file'),
 	),
 	'attractions' => array(
 		'label'    => 'Attractions',
 		'filePath' => 'attractions.svg',
+		'keywords' => array('Ferris wheel','activity','amusement','amusement park','attractions','circle','destination','entertainment','event','excitement','ferris','fun','geometry','holiday','landmark','leisure','lines','maps','park','place','places','pleasure','recreation','ride','spot','theme park','thrill','tourism','travel','trip','vacation','view','wheel'),
 	),
 	'attribution' => array(
 		'label'    => 'Attribution',
 		'filePath' => 'attribution.svg',
+		'keywords' => array('account','attribute','attribution','author','body','cc','circle','community','content','copyright','copywriter','creative commons','credit','human','icon','intellectual property','label','legal','letters','license','licensing','marker','media','open source','people','permission','person','profile','rights','sharing','source','stamp','symbol','text','usage','user','video','youtube'),
 	),
 	'auto_towing' => array(
 		'label'    => 'Auto Towing',
 		'filePath' => 'auto_towing.svg',
+		'keywords' => array('accident','assistance','auto','automobile','breakdown','car','cars','chain','delivery','direction','driving','emergency','hauling','help','hook','lift','logistics','maps','moving','pulling','recovery','rescue','road','roadside','service','support','tow','tow truck','towing','transport','transportation','travel','truck','vehicle'),
 	),
 	'automation' => array(
 		'label'    => 'Automation',
 		'filePath' => 'automation.svg',
+		'keywords' => array('abstract','ai','artificial intelligence','auto','automation','automations','circles','configuration','connect','connection','control','data flow','diagram','dots','flow','geometric','graph','intelligence','lines','linked','linking','logic','magic','management','mapping','network','node','nodes','process','process flow','relationship','structure','system','technology','workflow','workspace'),
 	),
 	'autorenew' => array(
 		'label'    => 'Autorenew',
 		'filePath' => 'autorenew.svg',
+		'keywords' => array('action','around','arrow','arrows','autorenew','cache','cached','circle','circular','circular arrow','content','continuous','curved arrow','cycle','data','direction','endless','inprogress','load','loading refresh','loop','media','navigation','playback','process','redo','refresh','refresh data','refresh page','reload','renew','repeat','repeat playlist','repeat song','restart','rotate','synchronize','turn','update'),
 	),
 	'avg_time' => array(
 		'label'    => 'Avg Time',
 		'filePath' => 'avg_time.svg',
+		'keywords' => array('analytics','assessment','average','average time','clock','countdown','data','duration','efficiency','elapsed time','evaluation','fitness','health','hourglass','interval','measure','measurement','metrics','monitor','performance','period','planning','process','productivity','reporting','sand','sand timer','schedule','statistics','stopwatch','time','timer','timing','waiting','wellness'),
 	),
 	'award_star' => array(
 		'label'    => 'Award Star',
 		'filePath' => 'award_star.svg',
+		'keywords' => array('achievement','award','badge','certified','emblem','excellence','gamification','guarantee','loyalty','medal','octagram','premium','prize','quality','rank','rating','reward','seal','star','starburst','status','success','victory','vip','winner'),
 	),
 	'baby_changing_station' => array(
 		'label'    => 'Baby Changing Station',
 		'filePath' => 'baby_changing_station.svg',
+		'keywords' => array('accessibility','amenities','babies','baby','bathroom','body','care','changing','changing station','child','children','diaper','facilities','family','father','health','human','hygiene','infant','kids','lavatory','location','medical','mother','nappy','newborn','nursery','parent','parent and child room','parents room','people','person','pictogram','place','public restrooms','rest area','restroom','services','sign','station','symbol','toddler','toilets','w.c.','wc','young'),
 	),
 	'back_hand' => array(
 		'label'    => 'Back Hand',
 		'filePath' => 'back_hand.svg',
+		'keywords' => array('anatomy','appendage','back','back of hand','backhand','body part','fingers','five','five fingers','gesture','hand','high five','human','index finger','knuckles','limb','middle finger','open','open hand','palm','palm facing away','person','pinky','raised','ring finger','stop','talk to the hand','thumb','wave'),
 	),
 	'backpack' => array(
 		'label'    => 'Backpack',
 		'filePath' => 'backpack.svg',
+		'keywords' => array('adventure','back','backpack','bag','book','bookbag','camping','camping bag','carry','college','daypack','education','gear','hiking','hiking bag','journey','knapsack','luggage','outdoor','pack','rucksack','satchel','school','storage','supplies','travel','travel bag','trip','vacation'),
 	),
 	'badge' => array(
 		'label'    => 'Badge',
 		'filePath' => 'badge.svg',
+		'keywords' => array('accolade','account','achievement','approval','avatar','award','badge','card','certificate','certified','champion','crest','distinction','emblem','employee','endorsed','excellence','face','guarantee','honor','human','id','id card','identification','mark','merit','name','official','people','person','premium','prize','profile','quality','recognition','reward','seal','security','stamp','star','symbol','token','user','verified','warranty','winner','work'),
 	),
 	'badminton' => array(
 		'label'    => 'Badminton',
 		'filePath' => 'badminton.svg',
+		'keywords' => array('activity','athlete','athletic','badminton','ball','bat','birdie','competitive','court','entertainment','equipment','exercise','feather','fun','game','hobby','indoor','leisure','lose','match','net','outdoor','play','player','racket','recreation','score','shuttlecock','social','sport','sports','tennis','tournament','win'),
 	),
 	'bakery_dining' => array(
 		'label'    => 'Bakery Dining',
 		'filePath' => 'bakery_dining.svg',
+		'keywords' => array('baked goods','bakery','baking','bread','breakfast','brunch','cafe','catering','croissant','cuisine','dessert','dining','eat','food','food service','ingredient','meal','menu','oven','pastry','patisserie','restaurant','savory','serving','snack','sweet','table','treat'),
 	),
 	'balance' => array(
 		'label'    => 'Balance',
 		'filePath' => 'balance.svg',
+		'keywords' => array('balance','compare','compare and contrast','court','courthouse','decision','equal','equality','equilibrium','equity','fair','horizontal line','impartiality','judgment','justice','law','legal','measure','measurement','object','parity','proportion','scale','scales','stability. equilibrium','steadiness','symbol','symmetry','two pans','two sides','vertical line','weighing','weight'),
 	),
 	'bar_chart' => array(
 		'label'    => 'Bar Chart',
 		'filePath' => 'bar_chart.svg',
+		'keywords' => array('analysis','analytics','bar','bar chart','bars','business','chart','columns','dashboard','data','data analysis','diagram','finance','financial data','graph','growth','growth icon','infographic','information','measure','metrics','performance','progress','quantitative','report','report icon','statistics','statistics icon','tracking','trends','visual representation','visualization'),
 	),
 	'bar_chart_4_bars' => array(
 		'label'    => 'Bar Chart 4 Bars',
 		'filePath' => 'bar_chart_4_bars.svg',
+		'keywords' => array('analysis','analytics','bar chart','bars','business','chart','compare','comparison','data','diagram','finance','fitbit','fitness','graph','growth','health dashboard','health metric dashboard','health monitoring','increase','infographic','information','measure','measurement','metric','metrics','oxygen','performance','progress','rectangle','report','results','statistics','success','tracking','trend','vertical','visualization'),
 	),
 	'barefoot' => array(
 		'label'    => 'Barefoot',
 		'filePath' => 'barefoot.svg',
+		'keywords' => array('anatomy','bare','barefoot','body part','comfort','feet','floor','foot','footmark','footprint','footstep','footsteps','freedom','ground','health','human','human foot','impression','liberation','limb','line art','movement','natural','organic','outline','relaxation','running','shape','silhouette','simplicity','sole','stepping','toes','trace','walking'),
 	),
 	'bathtub' => array(
 		'label'    => 'Bathtub',
 		'filePath' => 'bathtub.svg',
+		'keywords' => array('amenity','appliance','bath','bathing','bathroom','bathtub','bubbles','clean','comfort','domestic','element','fixture','graphic','home','hotel','house','human','hygiene','icon','leisure','outline','person','plumbing','relaxation','sanitation','shape','shower','soak','spa','symbol','therapy','travel','tub','wash','water','wellness'),
 	),
 	'battery_android_0' => array(
 		'label'    => 'Battery Android 0',
 		'filePath' => 'battery_android_0.svg',
+		'keywords' => array('android','bar','battery','battery indicator','battery level','cell','cell phone','charge','charge level','dead','device','electronic','empty','energy','indicator','level','low','mobile','phone','power','power source','power status','rectangle','status','tablet','technology','vertical','zero'),
 	),
 	'battery_android_frame_4' => array(
 		'label'    => 'Battery Android Frame 4',
 		'filePath' => 'battery_android_frame_4.svg',
+		'keywords' => array('alert','android','battery','battery icon','battery level','cell','charge','charging','device','electric','electronics','energy','full battery','gauge','indicator','information','mobile','notification','phone','plus sign','power','rectangle','rounded corners','settings','status bar','system','technology'),
 	),
 	'battery_android_frame_full' => array(
 		'label'    => 'Battery Android Frame Full',
 		'filePath' => 'battery_android_frame_full.svg',
+		'keywords' => array('android','bar','battery','capacity','cell','charge','charged','charging','complete','device','electrical','energy','filled','full','health','indicator','level','loaded','meter','mobile','power','rectangle','smartphone','status','symbol','technology'),
 	),
 	'battery_charging_90' => array(
 		'label'    => 'Battery Charging 90',
 		'filePath' => 'battery_charging_90.svg',
+		'keywords' => array('90','almost full','battery','battery icon','bolt','cell','charge','charge icon','charge indicator','charge level','charging','device','electric','electric charge','energy','energy level','energy status','full','indicator','instant','laptop','level','lightning','low','mobile','nine zero','percentage','phone','power','power level','power status','status','tablet','thunderbolt'),
 	),
 	'beach_access' => array(
 		'label'    => 'Beach Access',
 		'filePath' => 'beach_access.svg',
+		'keywords' => array('access','activity','beach','coastal','coastline','destination','getaway','holiday','leisure','ocean','outdoors','parasol','places','recreation','relax','relaxation','resort','sand','sea','shade','summer','sun','sunny','sunshade','tourism','travel','trip','tropical','umbrella','vacation'),
 	),
 	'bed' => array(
 		'label'    => 'Bed',
 		'filePath' => 'bed.svg',
+		'keywords' => array('apartment','bed','bedroom','bedtime','blanket','comfort','double','dreaming','dwelling','full','furniture','home','hospital','hostel','hotel','house','inn','king','lodging','mattress','motel','nap','night','pillow','pillows','queen','relax','residence','rest','room','siesta','size','sleep','sleeping'),
 	),
 	'bedtime' => array(
 		'label'    => 'Bedtime',
 		'filePath' => 'bedtime.svg',
+		'keywords' => array('astronomy','bedtime','calm','celestial','celestial bodies','clear','clear night','clear sky','climate','cosmos','crescent moon','dark','evening','evening sky','galaxy','home','lunar','midnight','moon','nest','night','nightime','nocturnal','peaceful','quiet','quiet time','relaxation','rest','security','silent','sleep','slumber','space','stars','thermostat','time','weather'),
 	),
 	'beenhere' => array(
 		'label'    => 'Beenhere',
 		'filePath' => 'beenhere.svg',
+		'keywords' => array('acknowledgement','approve','archive','arrival','been','beenhere','bookmark','check','check-in','checked','complete','confirmed','destination','done','favorite','geo','geographic','here','label','landmark','library','location','map','mark','marker','navigation','ok','pin','place','point','position','previously','read','reading','remember','ribbon','save','seen','select','spot','tag','tick','tourism','travel','trip','validate','verified','visited','visited place','yes'),
 	),
 	'bigtop_updates' => array(
 		'label'    => 'Bigtop Updates',
 		'filePath' => 'bigtop_updates.svg',
+		'keywords' => array('alarm','alert','announcement','badge','bell','bigtop','bigtop updates','bulletin','chimes','communication','connection','inbox','indicator','internet','mailbox','message','network','new','news','notice','notification','ping','reminder','ring','signal','status','subscribe','subscription','updates','wifi','wireless'),
 	),
 	'biotech' => array(
 		'label'    => 'Biotech',
 		'filePath' => 'biotech.svg',
+		'keywords' => array('analysis','beaker','biology','biotech','chemical','chemistry','data','development','discovery','dna','experiment','flask','futuristic','genetics','healthcare','innovation','laboratory','liquid','medicine','microscope','molecular','progress','research','science','solution','technology','test','tube'),
 	),
 	'blender' => array(
 		'label'    => 'Blender',
 		'filePath' => 'blender.svg',
+		'keywords' => array('appliance','base','beverage preparation','blades','blend','blender','container','cook','cooking','drink','electric','electric mixer','food','food preparation','food processing','home','home appliance','jug','juicer','kitchen','kitchen gadget','liquid','machine','mixing','mixing machine','object','preparing drinks','preparing food','shake','smoothie','vitamix'),
 	),
 	'blind' => array(
 		'label'    => 'Blind',
 		'filePath' => 'blind.svg',
+		'keywords' => array('abstract','accessibility','accessible','assist','blind','blinds','blinds down','block','body','cane','closed blinds','cover','curtain','darkness','decoration','disability','geometry','handicap','help','home','horizontal lines','human','interior','light','mobility','obscure','parallel','parallel lines','person','privacy','shades','stripes','sunblock','vertical lines','walk','walker','window','window blinds','window covering','window shades'),
 	),
 	'block' => array(
 		'label'    => 'Block',
 		'filePath' => 'block.svg',
+		'keywords' => array('alert','avoid','ban','block','cancel','circle','close','control','diagonal','disable','disturb','do not disturb','entry','exclude','exit','forbidden','interrupt','limit','line','mute','no','notification','off','preference','prohibited','quiet','quit','remove','restricted','setting','silent','slash','state','status','stop','unavailable'),
 	),
 	'bolt' => array(
 		'label'    => 'Bolt',
 		'filePath' => 'bolt.svg',
+		'keywords' => array('alert','bolt','charge','current','danger','electric','electricity','energy','fast','flash','graphic','icon','instant','lightning','power','quick','shape','speed','storm','surge','symbol','thunderbolt','urgent','warning','weather','zap'),
 	),
 	'bomb' => array(
 		'label'    => 'Bomb',
 		'filePath' => 'bomb.svg',
+		'keywords' => array('alarm','alert','atomic','attack','blast','blasts','bomb','boom','breach','burst','bursts','crisis','critical','critical error','danger','danger symbol','destruction','disaster','emergency','error','explode','explosion','explosive','failure','hazard','issue','loud','mine','problem','risk','sabotage','security','security risk','threat','threat icon','urgent','urgent alert','warning','warning sign'),
 	),
 	'book' => array(
 		'label'    => 'Book',
 		'filePath' => 'book.svg',
+		'keywords' => array('academic','academy','book','book icon','bookmark','class','class icon','course','education','education icon','favorite','knowledge','knowledge icon','label','learning','learning icon','library','literature','literature icon','novel','open book','open book icon','read','reading','reading icon','reading material','remember','ribbon','save','school','school icon','study','tag','textbook','university','university icon'),
 	),
 	'book_2' => array(
 		'label'    => 'Book 2',
 		'filePath' => 'book_2.svg',
+		'keywords' => array('academic','book','bookmark','content','document icon','documentation','education','education icon','favorite','information','knowledge','knowledge icon','label','learn','learn icon','library','library icon','literature','open book','pages','paper','read','reading','reading icon','rectangular','reference','remember','ribbon','save','school','sheets','study','study icon','tag','two pages'),
 	),
 	'bookmark' => array(
 		'label'    => 'Bookmark',
 		'filePath' => 'bookmark.svg',
+		'keywords' => array('app','archive','article','book','bookmark','browser','collection','content','corner','document','favorite','file','fold','guide','keep','label','library','mark','mobile','organize','page','pin','read','reading','remember','ribbon','save','site','tag','tutorial','web page'),
 	),
 	'bookmark_star' => array(
 		'label'    => 'Bookmark Star',
 		'filePath' => 'bookmark_star.svg',
+		'keywords' => array('archive','best','bookmark','browser','collection','content','document','favorite','file','flag','highlight','important','indicator','item','keep','label','library','line','list','mark','marker','navigation','outline','pin','point','ranking','rate','rating','read','reading','remember','ribbon','save','selection','shape','star','symbol','tag','toggle','ui element','web'),
 	),
 	'bookmarks' => array(
 		'label'    => 'Bookmarks',
 		'filePath' => 'bookmarks.svg',
+		'keywords' => array('bookmark','bookmarks','browser','collection','document','favorite','favorites','file','flag','highlighted','important','label','layers','library','list','management','marker','multiple','navigation','organize','paper','read','reading','remember','ribbon','save','saved','shape','stack','tag','triangular','web'),
 	),
 	'books_movies_and_music' => array(
 		'label'    => 'Books Movies and Music',
 		'filePath' => 'books_movies_and_music.svg',
+		'keywords' => array('archive','art','audio','book','books','catalog','categories','collection','content','culture','database','digital','education','entertainment','genres','icons','knowledge','learning','leisure','library','listening','media','movies','multimedia','music','physical','play','reading','recreation','resources','symbols','video','watching'),
 	),
 	'box' => array(
 		'label'    => 'Box',
 		'filePath' => 'box.svg',
+		'keywords' => array('abstract','basic','blank','border','box','closed box','component','concept','container','delivery','element','empty','form','frame','graphic','item','metaphor','minimal','object','outline','package','parcel','post','postal','product','rectangle','representation','shape','shipment','shipping','simple','square','storage','structure','symbol'),
 	),
 	'boy' => array(
 		'label'    => 'Boy',
 		'filePath' => 'boy.svg',
+		'keywords' => array('account','avatar','body','boy','bust','character','child','gender','head','human','male','man','minimal','outline','people','person','profile','profile picture','shoulders','silhouette','simple','social','symbol','user','young person'),
 	),
 	'brand_awareness' => array(
 		'label'    => 'Brand Awareness',
 		'filePath' => 'brand_awareness.svg',
+		'keywords' => array('alert','analysis','analytics','announcement','arrow','audio','awareness','brand','business','chart','control','data','finance','graph','growth','increase','insights','line chart','marketing','metrics','monitoring','music','news','performance','positive','progress','reporting','results','rise','sound','speaker','statistics','tracking','trend','tv','upward','visualization','volume'),
 	),
 	'brand_family' => array(
 		'label'    => 'Brand Family',
 		'filePath' => 'brand_family.svg',
+		'keywords' => array('A','abstract','alphabet','bond','brand','branding','character','circle','circular','collective','community','concept','connection','corporate','family','font','fonts','format','graphic','group','identity','illustration','letters','logo','members','network','organization','outline','people','relationships','representation','ring','shape','styles','symbol','team','tester','text','type','typefaces','unity'),
 	),
 	'breakfast_dining' => array(
 		'label'    => 'Breakfast Dining',
 		'filePath' => 'breakfast_dining.svg',
+		'keywords' => array('bakery','bread','breakfast','brunch','butter','catering','circle','cooking','cuisine','culinary','delicious','diner','dining','dish','eat','edible','egg','food','fried egg','kitchen','meal','menu','morning','nutrition','order','plate','protein','restaurant','round','serving','sunny side up','tasty','toast','yolk'),
 	),
 	'brick' => array(
 		'label'    => 'Brick',
 		'filePath' => 'brick.svg',
+		'keywords' => array('block','brick','build','building','building block','cement','component','construction','element','establish','foundation','games','house','item','kids','masonry','material','module','mortar','object','part','piece','rectangle','segment','solid','square','stone','structure','sturdy','texture','tile','toy','unit','wall'),
 	),
 	'brightness_medium' => array(
 		'label'    => 'Brightness Medium',
 		'filePath' => 'brightness_medium.svg',
+		'keywords' => array('adjustment','auto','brightness','circle','configuration','control','dial','display','glow','illumination','interface','level','light','medium','mobile','monitor','options','phone','radial','rays','screen','setting','sun','visibility','visual'),
 	),
 	'browse_activity' => array(
 		'label'    => 'Browse Activity',
 		'filePath' => 'browse_activity.svg',
+		'keywords' => array('actions','activity','activity feed','browse','browsing','chronological','desktop','device','display','entries','events','feed','flow','hardware','history','history list','journey','list','log','log entries','monitor','notification','order','past','path','progress','recent','record','screen','scroll','sequence','star','stream','timeline','trail','update'),
 	),
 	'brunch_dining' => array(
 		'label'    => 'Brunch Dining',
 		'filePath' => 'brunch_dining.svg',
+		'keywords' => array('bistro','breakfast','brunch','cafe','champagne','cuisine','cutlery','dining','dining room','diningware','drink','eat','eatery','eating','food','fork','knife','lunch','meal','mealtime','nourish','repast','reservation','restaurant','setting','silverware','spoon','table','utensils'),
 	),
 	'brush' => array(
 		'label'    => 'Brush',
 		'filePath' => 'brush.svg',
+		'keywords' => array('art','artist','artistic','bristle','brush','color','creative','design','designer','draw','drawing','drawing tool','edit','editing','editor','fill','graphics','handle','illustration','instrument','line','object','paint','painter','painting','painting tool','shape','stroke','style','tip','tool','tools'),
 	),
 	'bucket_check' => array(
 		'label'    => 'Bucket Check',
 		'filePath' => 'bucket_check.svg',
+		'keywords' => array('accepted','approval','bucket','capacity','check','checkmark','complete','confirm','confirmation','container','correct','done','enter','filled','full','indicator','inventory','list','mark','measure','ok','okay','order','pail','quantity','review','select','sign','status','success','task','tick','verification','volume','yes'),
 	),
 	'bug_report' => array(
 		'label'    => 'Bug Report',
 		'filePath' => 'bug_report.svg',
+		'keywords' => array('alert','animal','application','bug','case','circle','communicate','complaint','creature','debugging','document','error','feedback','file','fix','help','insect','issue','message','note','notify','paper','problem','report','software','submit','support','system','testing','ticket','troubleshooting','virus','warning'),
 	),
 	'build' => array(
 		'label'    => 'Build',
 		'filePath' => 'build.svg',
+		'keywords' => array('adjust','adjustment','build','building','configuration','construction','control','engineering','equipment','fix','fixing','gear','general','hardware','home','industrial','instrument','machinery','maintenance','mechanical','nest','options','repair','service','settings','spanner','tool','toolkit','tools','utility','work','wrench'),
 	),
 	'build_circle' => array(
 		'label'    => 'Build Circle',
 		'filePath' => 'build_circle.svg',
+		'keywords' => array('adjust','build','circle','cog','configuration','construct','contained','create','development','engineer','fix','gear','machinery','maintenance','mechanical','options','outlined','preferences','repair','round','settings','setup','spanner','technical','tool','wrench'),
 	),
 	'bungalow' => array(
 		'label'    => 'Bungalow',
 		'filePath' => 'bungalow.svg',
+		'keywords' => array('accommodation','architecture','building','bungalow','buy','chimney','construction','cottage','dwelling','estate','home','home icon','house','house icon','housing','lodging','maps','place','property','property listing','real','real estate','rent','residence','residential','roof','shelter','simple house','small house','stay','structure','traveling','windows'),
 	),
 	'bus_railway' => array(
 		'label'    => 'Bus Railway',
 		'filePath' => 'bus_railway.svg',
+		'keywords' => array('arrow','automobile','bus','car','cars','city','commute','direction','directions','journey','line','map','maps','mass transit','metropolitan','navigation','point of interest','public','public transport','rail','railway','route','schedule','station','stop','subway','timetable','town','train','tram','transit','transport','transportation','travel','trolley','urban','vehicle'),
 	),
 	'business_center' => array(
 		'label'    => 'Business Center',
 		'filePath' => 'business_center.svg',
+		'keywords' => array('accessory','assets','bag','baggage','belongings','box','briefcase','business','career','carrying','case','center','commerce','container','corporate','goods','handle','holding','item','job','luggage','object','office','personal','places','portfolio','professional','purse','rectangle','storage','strap','suitcase','travel','work'),
 	),
 	'cabin' => array(
 		'label'    => 'Cabin',
 		'filePath' => 'cabin.svg',
+		'keywords' => array('accommodation','architecture','basic','building','cabin','camping','cottage','country','door','dwelling','escape','estate','getaway','home','house','lodging','log','log cabin','maps','nature','outdoors','place','property','real','real estate','rectangle','residence','residential','roof','rural','shelter','simple','square','stay','structure','travel','traveling','triangle','vacation','walls','windows','wood'),
 	),
 	'cable' => array(
 		'label'    => 'Cable',
 		'filePath' => 'cable.svg',
+		'keywords' => array('analog','cable','communication','component','connect','connection','connector','cord','data','device','digital','electrical','electricity','electronic','electronics','hardware','input','line','link','network','network cable','optic','output','plug','port','power','signal','socket','technology','transfer','transmit','usb','wire'),
 	),
 	'cached' => array(
 		'label'    => 'Cached',
 		'filePath' => 'cached.svg',
+		'keywords' => array('access','around','arrows','cache','cached','circle','cloud','connection','data','database','directory','download','files','folder','information','inprogress','load','loading refresh','loop','memory','network','offline','processing','refresh','reload','renew','retrieve','rotate','save','server','storage','store','sync','synchronize','system','two arrows','update'),
 	),
 	'cake' => array(
 		'label'    => 'Cake',
 		'filePath' => 'cake.svg',
+		'keywords' => array('anniversary','baked','baked goods','bakery','birthday','cake','candle','candles','celebration','confection','delicious','dessert','edible','event','festive','food','frosting','happy birthday','holiday','occasion','party','pastries','pastry','patisserie','slice','snack','social','special occasion','sugar','sweet','treat'),
 	),
 	'calculate' => array(
 		'label'    => 'Calculate',
 		'filePath' => 'calculate.svg',
+		'keywords' => array('+','-','=','addition','arithmetic','calculate','calculator','count','counting','digits','division','equals','equation','filled','finance calculator','geometry','keypad','line','math','math operations','multiplication','number pad','numbers','numpad','object','result','shape','solid','subtraction','sum','symbol','technology','tool','total'),
 	),
 	'calendar_meal' => array(
 		'label'    => 'Calendar Meal',
 		'filePath' => 'calendar_meal.svg',
+		'keywords' => array('agenda','appointment','booking','breakfast','calendar','date','day','diet','dining','dinner','eat','event','flatware','food','fork','healthy eating','knife','log','lunch','meal','menu','month','nutrition','organizer','plan','planning','plate','reservation','restaurant','schedule','seasonal','time','today','tracking'),
 	),
 	'calendar_month' => array(
 		'label'    => 'Calendar Month',
 		'filePath' => 'calendar_month.svg',
+		'keywords' => array('agenda','appointment','button','calendar','clock','date','day','duration','element','event','icon','interface','lines','month','navigation','organise','period','plan','record','rectangle','schedule','square','symbol','time','today','widget'),
 	),
 	'calendar_today' => array(
 		'label'    => 'Calendar Today',
 		'filePath' => 'calendar_today.svg',
+		'keywords' => array('agenda','appointment','booking','calendar','calendaricon','calendartoday','daily','date','dating','day','diary','event','grid','lines','month','monthly','organizer','plan','planning','punctual','rectangle','reminder','schedule','square','time','today','todaycalendar','week','year','yearly'),
 	),
 	'call' => array(
 		'label'    => 'Call',
 		'filePath' => 'call.svg',
+		'keywords' => array('audio','business','call','cell','communication','connect','connection','contact','contact us','customer service','device','dial','directory','emergency','handset','hardware','help','incoming','local phone','mobile','office','outgoing','phone','phone alt','receiver','ring','speak','support','talk','telecommunication','telephone','voice'),
 	),
 	'camera' => array(
 		'label'    => 'Camera',
 		'filePath' => 'camera.svg',
+		'keywords' => array('aperture','button','camera','capture','capture device','device','digital','electronic','film','glyph','graphic','icon','image','instant','lens','media','optic','photo','photography','picture','record','recording','shoot','shutter','snapshot','symbol','tool','ui element','video','viewfinder','visual'),
 	),
 	'camera_roll' => array(
 		'label'    => 'Camera Roll',
 		'filePath' => 'camera_roll.svg',
+		'keywords' => array('album','browse photos','camera','camera roll','collection','digital photos','film','gallery','image','image collection','image gallery','images','library','media','memories','mobile','photo','photo album','photo collection','photo storage','photography','photography collection','photos','pictures','roll','saved photos','smartphone','view photos','visual media'),
 	),
 	'camera_video' => array(
 		'label'    => 'Camera Video',
 		'filePath' => 'camera_video.svg',
+		'keywords' => array('aperture','button','cam','camcorder','camera','capture','cinema','desk','device','electronic','film','filming','hardware','image','lens','live','media','motion','movie','multimedia','photography','picture','playback','production','record','recording','rectangle','reel','rounded corners','shoot','stream','technology','video','videography','visual','webcam'),
 	),
 	'campaign' => array(
 		'label'    => 'Campaign',
 		'filePath' => 'campaign.svg',
+		'keywords' => array('achievement','action','advertisement','alert','announcement','banner','campaign','celebration','concept','curve','direction','emblem','event','flag','goal','line','loud','marketing','megaphone','microphone','milestone','navigation','notification','object','pennant','point','progress','promotion','shape','speaker','success','symbol','triangle','victory','wave','wind'),
 	),
 	'camping' => array(
 		'label'    => 'Camping',
 		'filePath' => 'camping.svg',
+		'keywords' => array('activity','adventure','camp','camping','destination','exploration','forest','hike','holiday','leisure','location','mountain','nature','outdoor','peak','recreation','shelter','site','tent','tourism','travel','triangle','vacation','wilderness'),
 	),
 	'cancel' => array(
 		'label'    => 'Cancel',
 		'filePath' => 'cancel.svg',
+		'keywords' => array('abort','action','block','button','cancel','circle','clear','close','cross','delete','deny','deselect','discard','dismiss','error','exit','failure','forbidden','highlight off','invalid','negative','quit','reject','remove','revoke','round','stop','turn off','unselect','x'),
 	),
 	'candle' => array(
 		'label'    => 'Candle',
 		'filePath' => 'candle.svg',
+		'keywords' => array('anniversary','birthday','candelabra','candle','candlestick','celebration','dark','decoration','emergency','fire','flame','glow','heat','holiday','ideology','illumination','light','lighting','memorial','night','power out','religion','romantic','spiritual','stick','torch','tribute','vertical','warmth','wax','wick','worship'),
 	),
 	'cannabis' => array(
 		'label'    => 'Cannabis',
 		'filePath' => 'cannabis.svg',
+		'keywords' => array('agriculture','botany','bud','cannabis','cbd','cultivation','drug','drugs','green','growth','harvest','hemp','herbal','illegal','indica','leaf','legal','marijuana','medical','medicinal','natural','nature','organic','plant','plant life','recreation','sativa','smoke','thc','weed'),
 	),
 	'card_membership' => array(
 		'label'    => 'Card Membership',
 		'filePath' => 'card_membership.svg',
+		'keywords' => array('access','account','bill','bookmark','card','cash','certificate','club','club card','coin','commerce','cost','credit','currency','document','dollars','enrollment','entry pass','finance','id','identification','identity','login','loyalty','loyalty card','membership','money','online','pass','pay','payment','permit','premium','profile','rectangle','registration','shape','shopping','sign up','square','subscription','user','vip'),
 	),
 	'cards_stack' => array(
 		'label'    => 'Cards Stack',
 		'filePath' => 'cards_stack.svg',
+		'keywords' => array('abstract','archive','arrangement','bundle','business','card','cards','collection','content','data','deck','documents','elements','files','finance','game','group','grouped','information','items','journal','layering','layers','list','management','multiple','objects','organize','organized','pile','prints','records','set','stack','store','text'),
 	),
 	'cards_star' => array(
 		'label'    => 'Cards Star',
 		'filePath' => 'cards_star.svg',
+		'keywords' => array('best','bookmark','card','cards star','collection','deck','favorite','game','group','highlight','important','layered','list','loyalty','mark','multiple','overlapping','play','point','polygon','premium','prints','quality','ranking','rate','rating','rectangle','reward','save','scratchcard','set','shape','square','stack','star'),
 	),
 	'carpenter' => array(
 		'label'    => 'Carpenter',
 		'filePath' => 'carpenter.svg',
+		'keywords' => array('build','building','career','carpenter','construct','construction','craft','create','cutting','employee','figure','fix','handyman','individual','job','labor','manual labor','occupation','outline','person','profession','repair','saw','silhouette','skill','tool','tools','trade','woodworking','work','worker'),
 	),
 	'casino' => array(
 		'label'    => 'Casino',
 		'filePath' => 'casino.svg',
+		'keywords' => array('bet','betting','cards','casino','casino chip','chance','chip','chips','dice','dots','entertainment','fortune','fun','gamble','gambling','game','games','gaming','jackpot','leisure','luck','machine','money','places','play','poker','prize','recreation','reward','risk','roulette','slot','success','tokens','vegas','wager','win'),
 	),
 	'castle' => array(
 		'label'    => 'Castle',
 		'filePath' => 'castle.svg',
+		'keywords' => array('abode','ancient','architecture','battlement','building','castle','domain','dwelling','establishment','estate','fairytale','fort','fortress','historical','home','housing','kingdom','landmark','lodging','mansion','medieval','monument','palace','protected','residence','royal','security','stronghold','structure','tower','turrets'),
 	),
 	'category' => array(
 		'label'    => 'Category',
 		'filePath' => 'category.svg',
+		'keywords' => array('categories','category','chain','chains','chart','charts','circle','circles','collection','concept','concepts','connection','connections','diagram','diagrams','flow','hierarchical','hierarchy','idea','ideas','items','link','links','network','networks','orb','orbs','organization','organize','product','relate','related','relationship','relationships','shapes','sort','square','structure','structures','three circles','tree','trees','triangle'),
 	),
 	'celebration' => array(
 		'label'    => 'Celebration',
 		'filePath' => 'celebration.svg',
+		'keywords' => array('achievement','activity','award','birthday','burst','celebration','confetti','congratulations','emblem','event','excitement','explode','festive','fireworks','fun','glitter','glyph','graphic','happy','joy','light','magic','party','reward','shape','sparkle','special','star','success','surprise','symbol','victory'),
 	),
 	'cell_tower' => array(
 		'label'    => 'Cell Tower',
 		'filePath' => 'cell_tower.svg',
+		'keywords' => array('5g','antenna','broadcast','building','casting','cell','cell tower','cellular','communication','connection','connectivity','data','gsm','infrastructure','internet','lte','mast','mobile','network','radio','radio tower','signal','station','structure','technology','telecommunications','tower','transmission','transmission tower','transmitting','wireless'),
 	),
 	'chair' => array(
 		'label'    => 'Chair',
 		'filePath' => 'chair.svg',
+		'keywords' => array('balcony','bedroom','chair','comfort','couch','decoration','dining','furniture','garden','graphic','home','house','illustration','indoors','item','living','living room','lounge','lounging','loveseat','object','office','outline','patio','pictogram','relax','rest','room','seat','seating','simple','sofa','symbol'),
 	),
 	'change_circle' => array(
 		'label'    => 'Change Circle',
 		'filePath' => 'change_circle.svg',
+		'keywords' => array('alter','around','arrow','arrows','change','circle','circular','cycle','direction','exchange','flow','loop','modification','movement','navigation','ongoing','process','progress','refresh','reload','renew','repeat','replace','rotate','round','status','switch','transition','update'),
 	),
 	'charger' => array(
 		'label'    => 'Charger',
 		'filePath' => 'charger.svg',
+		'keywords' => array('adapter','batteries','battery','bolt','cable','charge','charger','charging','circle','connect','connection','connector','device','electric','electric vehicle','electricity','electronics','energy','ev','fast','input','instant','lightning','nest','offline','outlet','plug','port','power','power up','refill','replenish','source','supply','technology','thunderbolt','top up','wire'),
 	),
 	'chart_data' => array(
 		'label'    => 'Chart Data',
 		'filePath' => 'chart_data.svg',
+		'keywords' => array('analysis','analytics','area chart','arrow','bar chart','bar graph','business','chart','dashboard','data','data visualization','diagram','figures','finance','graph','growth','health','infographic','information','line','line graph','measure','measurement','metrics','numbers','performance','plot','presentation','progress','report','results','statistics','summary','tracking','trend','up','visual data'),
 	),
 	'chat' => array(
 		'label'    => 'Chat',
 		'filePath' => 'chat.svg',
+		'keywords' => array('alert','bubble','chat','comment','communicate','communication','connect','contact','conversation','dialogue','discussion','feedback','help','im','inbox','instant message','message','messaging','messenger','new','notification','receive','send','sms','social','speak','speech','support','talk','text'),
 	),
 	'chat_bubble' => array(
 		'label'    => 'Chat Bubble',
 		'filePath' => 'chat_bubble.svg',
+		'keywords' => array('bubble','chat','chat outline','chatbox','comment','communicate','communication','communication bubble','contact','conversation','dialog','dialogue','discuss','feedback','forum','help','interaction','message','message outline','messaging','new message','notification','social','speak','speech','speech outline','support','talk','text','texting','thoughts'),
 	),
 	'check' => array(
 		'label'    => 'Check',
 		'filePath' => 'check.svg',
+		'keywords' => array('!','DISABLE_IOS','acceptance','achievement','alert','apply','approve','attention','caution','check','checkmark','complete','completion','confirm','confirmation','correct','danger','disable_ios','done','enter','error','exclamation','final','finished','good','input','mark','notification','ok','okay','option','right','select','selection','submit','success','task','tick','validated','verified','verify','yes'),
 	),
 	'check_box' => array(
 		'label'    => 'Check Box',
 		'filePath' => 'check_box.svg',
+		'keywords' => array('activate','agree','approved','binary','box','button','check','check box','checkbox','checked','choice','complete','component','confirm','consent','control','done','enable','false','field','form','input','list','mark','marked','ok','option','select','selected','selection','square','task','tick','toggle','true','ui','yes'),
 	),
 	'check_box_outline_blank' => array(
 		'label'    => 'Check Box Outline Blank',
 		'filePath' => 'check_box_outline_blank.svg',
+		'keywords' => array('blank','boundary','box','button','check','checkbox','choice','component','control','dash','dashed','data entry','deselect','deselected','empty','field','form','frame','inactive','input','list','mark','option','outline','pending','preference','rectangle','select','selection','setting','square','task','tick','todo','toggle','ui','unchecked','unselected','widget'),
 	),
 	'check_circle' => array(
 		'label'    => 'Check Circle',
 		'filePath' => 'check_circle.svg',
+		'keywords' => array('accept','approval','approve','check','checkmark','circle','complete','completion','confirm','confirmation','correct','done','filled','finished','indicator','mark','ok','option','outline','passed','select','selection','status','success','task','tick','true','valid','validate','validation','verified','yes'),
 	),
 	'check_circle_filled' => array(
 		'label'    => 'Check Circle Filled',
 		'filePath' => 'check_circle_filled.svg',
+		'keywords' => array('accept','approval','approve','check','checkmark','circle','complete','completion','confirm','confirmation','correct','done','filled','finished','indicator','mark','ok','option','outline','passed','select','selection','status','success','task','tick','true','valid','validate','validation','verified','yes'),
 	),
 	'checklist' => array(
 		'label'    => 'Checklist',
 		'filePath' => 'checklist.svg',
+		'keywords' => array('align','alignment','approve','check','check marks','checked','checklist','checkmark','complete','completed','doc','done','edit','editing','editor','entries','finished','format','item','items','line','lines','list','list items','mark','notes','ok','organization','planning','productivity','project management','select','sheet','spreadsheet','square','squares','task','task list','text','tick','tick mark','tick marks','ticks','to do list','type','validate','verified','writing','yes'),
 	),
 	'checkroom' => array(
 		'label'    => 'Checkroom',
 		'filePath' => 'checkroom.svg',
+		'keywords' => array('apparel','bag','boutique','changing room','checkroom','cloakroom','closet','clothes','clothing','coat check','dressing room','facility','fashion','fitting room','garment','hanger','hanging','hotel','location','luggage','place','reception','retail','service','shop','storage','store','travel','visitor','wardrobe'),
 	),
 	'cheer' => array(
 		'label'    => 'Cheer',
 		'filePath' => 'cheer.svg',
+		'keywords' => array('achievement','achievement icon','applaud','award','award icon','celebrate','celebration','celebration icon','cheer','confetti','confetti burst','congratulations','encourage','exciting','festive','festive elements','festive icon','happiness','happy','hype','joy','joy icon','party','party elements','party icon','stars','success','success icon','win','winning','winning icon'),
 	),
 	'chef_hat' => array(
 		'label'    => 'Chef Hat',
 		'filePath' => 'chef_hat.svg',
+		'keywords' => array('baker','baking','baking hat','cap','chef','chef uniform','chef\'s hat','cook','cooking','cooking hat','cooking icon','cuisine','culinary','culinary arts','dining','eat','food','food icon','food preparation','food service','gastronomy','hat','kitchen','kitchen professional','meal','menu','professional','professional chef','recipe','restaurant','restaurant industry','toque','uniform'),
 	),
 	'chess' => array(
 		'label'    => 'Chess',
 		'filePath' => 'chess.svg',
+		'keywords' => array('abstract','activity','bishop','board','board game','challenge','chess','chess piece','competition','entertainment','game','google play','king','knight','leisure','logic','mental','moves','pawn','piece','planning','play','puzzle','queen','recreation','rook','sport','square','strategy','tactic','thinking','victory'),
 	),
 	'chess_bishop' => array(
 		'label'    => 'Chess Bishop',
 		'filePath' => 'chess_bishop.svg',
+		'keywords' => array('abstract','bishop','board','board game','chess','chess piece','competition','diagonal','entertainment','game','game piece','google play','graphic','hobby','icon','illustration','intellectual','leisure','mind game','movement','piece','player','sport','strategy','symbol','tabletop'),
 	),
 	'chess_king' => array(
 		'label'    => 'Chess King',
 		'filePath' => 'chess_king.svg',
+		'keywords' => array('activity','board','board game','challenge','champion','chess','chess piece','competition','cross','crown','game','game piece','google play','head','hobby','king','leader','leisure','logic','mental','monarch','move','outline','piece','playing piece','power','royalty','shape','silhouette','sport','strategy','symbol','top'),
 	),
 	'chess_knight' => array(
 		'label'    => 'Chess Knight',
 		'filePath' => 'chess_knight.svg',
+		'keywords' => array('animal','board','board game','challenge','chess','chess piece','competition','game','game icon','game piece','google play','head','horse','knight','l-shape','leisure','mental','movement','opponent','piece','player','profile','profile view','side view','sport','strategy','strategy game','thinking'),
 	),
 	'chess_pawn' => array(
 		'label'    => 'Chess Pawn',
 		'filePath' => 'chess_pawn.svg',
+		'keywords' => array('attack','board','board game','chess','chess piece','competition','filled','game','game piece','google play','move','object','pawn','piece','play','representation','shape','silhouette','simple','solid','strategy','symbol','tabletop game'),
 	),
 	'chess_queen' => array(
 		'label'    => 'Chess Queen',
 		'filePath' => 'chess_queen.svg',
+		'keywords' => array('bishop','board','board game','checkmate','chess','chess piece','crown','design','figure','game','google play','graphic','icon','imperial','king','knight','monarch','object','pawn','piece','queen','representation','rook','royalty','shape','silhouette','strategy','symbol'),
 	),
 	'chess_rook' => array(
 		'label'    => 'Chess Rook',
 		'filePath' => 'chess_rook.svg',
+		'keywords' => array('ancient','attack','bishop','board','board game','castle','challenge','checkmate','chess','chess piece','competition','defense','file','game','gaming','google play','history','king','knight','move','pawn','piece','play','queen','rank','recreation','rook','sport','square','strategy','strategy game','tower','victory'),
 	),
 	'child_care' => array(
 		'label'    => 'Child Care',
 		'filePath' => 'child_care.svg',
+		'keywords' => array('babies','baby','care','carriage','child','childcare','children','cradle','crib','crèche','daycare','face','family','guardian','high chair','infant','kids','monitor','newborn','nursery','parenting','protection','responsibility','safety','security','stroller','supervised','supervision','toddler','watch','young','youth'),
 	),
 	'child_friendly' => array(
 		'label'    => 'Child Friendly',
 		'filePath' => 'child_friendly.svg',
+		'keywords' => array('access','age','age rating','baby','body','care','carriage','child','children','content','control','demographic','family','figure','filter','friendly','head','infant','kid','kids','newborn','parent','parent filter','person','profile','protection','restriction','safe','secure','silhouette','stroller','toddler','user','young','youth'),
 	),
 	'child_hat' => array(
 		'label'    => 'Child Hat',
 		'filePath' => 'child_hat.svg',
+		'keywords' => array('accessory','apparel','babies','baby','brim','brimmed','cap','care','casual','child','children','clothing','clothing item','curved','dome','fabric','face','folded','hat','head covering','head protection','headwear','infant','kid','kids','newborn','nursery','rounded','safety','seam','semicircular','soft','textile','toddler','toddlers','young'),
 	),
 	'church' => array(
 		'label'    => 'Church',
 		'filePath' => 'church.svg',
+		'keywords' => array('architecture','building','cathedral','ceremony','chapel','christian','christianity','church','community','cross','event','faith','funeral','gathering','holy place','ideology','landmark','location','place of worship','pointer','prayer','religion','religious building','sacred','sacred place','sanctuary','service','spiritual','steeple','temple','wedding','worship'),
 	),
 	'circle' => array(
 		'label'    => 'Circle',
 		'filePath' => 'circle.svg',
+		'keywords' => array('active','angle','bullet','button','circle','circular','complete','disc','dot','empty','eye','fish','focus','full','geometry','graphic','image','indicator','lens','mark','moon','orb','outline','panorama','photo','photography','picture','point','progress','radio','record','round','select','shape','solid','sphere','status','stop','target','whole','wide'),
 	),
 	'circle_filled' => array(
 		'label'    => 'Circle Filled',
 		'filePath' => 'circle_filled.svg',
+		'keywords' => array('active','angle','bullet','button','circle','circular','complete','disc','dot','empty','eye','fish','focus','full','geometry','graphic','image','indicator','lens','mark','moon','orb','outline','panorama','photo','photography','picture','point','progress','radio','record','round','select','shape','solid','sphere','status','stop','target','whole','wide'),
 	),
 	'circles_ext' => array(
 		'label'    => 'Circles Ext',
 		'filePath' => 'circles_ext.svg',
+		'keywords' => array('abstract','abstract pattern','circle pattern','circles','circles_ext','design','detail','enlarge','exit','expand','expanded','ext','extend','extension','focus','full','full screen','geometric','geometric shape','geometry','icon','maximize','pattern','radial','radial pattern','screen','shape','ui icon','view','zoom'),
 	),
 	'cleaning' => array(
 		'label'    => 'Cleaning',
 		'filePath' => 'cleaning.svg',
+		'keywords' => array('angled','bar','bleach','bottle','bristles','broom','chores','clean','cleaner','cleaning','clear','debris','domestic','dust','equipment','handle','home','household','housekeeping','hygiene','implement','janitorial','liquid','maintenance','remove','sanitation','sanitize','service','slanted','spray','straw','sweep','sweepings','task','tidy','tidying','tools','work'),
 	),
 	'cleaning_bucket' => array(
 		'label'    => 'Cleaning Bucket',
 		'filePath' => 'cleaning_bucket.svg',
+		'keywords' => array('bucket','chore','cleaning','container','domestic','floor cleaning','glyph','handle','home','housework','hygiene','icon','janitorial','liquid','maintenance','mop','pail','sanitation','service','shape','supplies','symbol','tools','utility','wash','water'),
 	),
 	'cleaning_services' => array(
 		'label'    => 'Cleaning Services',
 		'filePath' => 'cleaning_services.svg',
+		'keywords' => array('broom','care','chore','clean','cleaning','commercial','domestic','dust','floor','home','house','housekeeping','hygiene','janitorial','maintenance','mop','organized','polish','professional','refresh','residential','sanitation','scrub','service','services','sparkle','squeaky clean','sweep','tidy','wash'),
 	),
 	'close' => array(
 		'label'    => 'Close',
 		'filePath' => 'close.svg',
+		'keywords' => array('abort','action','alert','cancel','cancel button','clear','close','confirmation','cross','delete','delete button','dialog close','dismiss','error','exit','exit button','interface control','modal close','multiply','notification','remove','remove item','stop','times','warning','window close','x','x mark'),
 	),
 	'close_small' => array(
 		'label'    => 'Close Small',
 		'filePath' => 'close_small.svg',
+		'keywords' => array('cancel','clear','close','cross','decline','delete','denied','dismiss','end','error','exit','failure','forbidden','little','mini','minus','multiplication sign','negative','no','quit','reject','remove','shut down','small','stop','tiny','turn off','wrong','x','x mark'),
 	),
 	'closed_caption' => array(
 		'label'    => 'Closed Caption',
 		'filePath' => 'closed_caption.svg',
+		'keywords' => array('accessibility','accessible','alphabet','audio','box','button','caption','captions','cc','character','closed','closed captions','controls','decoder','disabled','font','language','letters','line','listen','media','movies','off','player','read','rectangle','settings','slash','speech','spoken','subtitle','subtitles','switch','symbol','text','toggle','translation','tv','type','video'),
 	),
 	'cloud' => array(
 		'label'    => 'Cloud',
 		'filePath' => 'cloud.svg',
+		'keywords' => array('air','atmosphere','climate','cloud','cloudy','connection','environment','filled','forecast','graphic','icon','internet','meteorology','minimal','nature','network','outline','overcast','queue','rain','round','rounded','shape','simple','sky','snow','solid','symbol','temperature','ui','ui element','upload','weather','white'),
 	),
 	'co_present' => array(
 		'label'    => 'Co Present',
 		'filePath' => 'co_present.svg',
+		'keywords' => array('arrow','broadcast','broadcasting','cast','co-present','collaboration','conference','digital','display','meeting','online','person','present','presentation','profile','projection','rectangle','remote','screen','screen sharing','share','sharing','site','slides','streaming','togather','user','video','video call','view','web','webcam','website','window'),
 	),
 	'code' => array(
 		'label'    => 'Code',
 		'filePath' => 'code.svg',
+		'keywords' => array('algorithm','application','backend','brackets','build','code','coding','commands','compile','computer','console','css','develop','developer','development','editor','engineer','engineering','frontend','function','html','language','logic','markup','platform','programmer','programming','script','software','source','syntax','technology','terminal','variable','web'),
 	),
 	'code_blocks' => array(
 		'label'    => 'Code Blocks',
 		'filePath' => 'code_blocks.svg',
+		'keywords' => array('algorithm','block','blocks','brackets','build','builder','code','coding','component','connect','construct','css','data','develop','developer','development','editor','engineer','engineering','flow','function','html','ide','logic','modular','module','platform','programming','script','scripting','sequence','snippet','statement','structure','syntax','visual programming','workflow'),
 	),
 	'code_off' => array(
 		'label'    => 'Code Off',
 		'filePath' => 'code_off.svg',
+		'keywords' => array('angle brackets','block','brackets','cancel','code','coding','css','deactivate','develop','developer','developer tools','disable','disabled','disallow','editing','enabled','engineer','engineering','error','exclude','forbidden','function','html','invalid','less than greater than','markup','no','off','on','platform','programming','remove','restrict','script','slash','source','stop','syntax','toggle off','unavailable'),
 	),
 	'code_xml' => array(
 		'label'    => 'Code Xml',
 		'filePath' => 'code_xml.svg',
+		'keywords' => array('angle brackets','brackets','code','code editor','coding','computer','css','data','data management','develop','developer','developer tools','development','document','editor','element','engineer','engineering','file','format','html','internet','language','markup','platform','programming','script','software','source code','structure','syntax','tags','web','web development','xml'),
 	),
 	'coffee' => array(
 		'label'    => 'Coffee',
 		'filePath' => 'coffee.svg',
+		'keywords' => array('barista','beverage','break','breakfast','cafe','cafe culture','cafe menu','caffeine','chocolate','coffee','coffee cup','cup','diner','drink','energy','food','hot','hot beverage','hot drink','kitchen','liquid','menu item','morning','mug','plate','refreshments','restaurant','set','steam','steaming','tea','warm'),
 	),
 	'coffee_maker' => array(
 		'label'    => 'Coffee Maker',
 		'filePath' => 'coffee_maker.svg',
+		'keywords' => array('appliance','appliances','automation','beverage','breakfast','brew','cafe','caffeine','coffee','coffee maker','cooking','cup','domestic','drink','drip coffee','electric','equipment','food and drink','home','hot drink','household','kitchen','machine','maker','morning','mug','object','pour over','preparation','restaurant','service'),
 	),
 	'cognition' => array(
 		'label'    => 'Cognition',
 		'filePath' => 'cognition.svg',
+		'keywords' => array('abstract','analysis','analytics','body','brain','cognitive','concept','data','education','glyph','head','health','healthcare','human','idea','ideas','illustration','intelligence','knowledge','learning','medical','memory','mental','mind','outline','people','person','psychology','science','shape','stroke','symbol','thinking','thought','thoughts','understanding','wisdom'),
 	),
 	'cognition_2' => array(
 		'label'    => 'Cognition 2',
 		'filePath' => 'cognition_2.svg',
+		'keywords' => array('ai','analysis','artificial intelligence','body','brain','cognitive','comprehension','computing','concept','connection','data','digital','head','health','human','idea','ideas','intelligence','knowledge','learning','memory','mental','mind','network','neural','people','person','process','processing','psychology','science','smart','symbol','thinking','thought','thoughts','understanding'),
 	),
 	'collections_bookmark' => array(
 		'label'    => 'Collections Bookmark',
 		'filePath' => 'collections_bookmark.svg',
+		'keywords' => array('album','archive','bookmark','books','categorized','collection','collections','documents','favorite','gallery','grouped','journal','knowledge','label','library','list','literature','multiple','notebook','notes','organize','paper','piled','read','reading','reading list','readings','record','records','reference','register','remember','ribbon','save','stack','tab','tag'),
 	),
 	'colorize' => array(
 		'label'    => 'Colorize',
 		'filePath' => 'colorize.svg',
+		'keywords' => array('adjustments','appearance','art','brush','color','color fill','color options','color palette','color picker','color settings','color swatches','color wheel','colorize','colors','customization','design','drawing','dropper','extract','eye','filters','hues','image editing','paint','painting','palette','photo editing','picker','rainbow','shades','spectrum','style','swatches','tints','tool','visual effects'),
 	),
 	'colors' => array(
 		'label'    => 'Colors',
 		'filePath' => 'colors.svg',
+		'keywords' => array('adjust','appearance','art','brightness','brush','bucket','color','color picker','colors','creativity','customization','design','doc','drawing','drop','edit','editing','editor','fill','gradient','graphic design','hue','modify','options','paint','palette','saturation','select','settings','sheet','spectrum','spreadsheet','stroke','style','swatch','text','theme','tool','type','visual','writing'),
 	),
 	'comedy_mask' => array(
 		'label'    => 'Comedy Mask',
 		'filePath' => 'comedy_mask.svg',
+		'keywords' => array('acting','amused','anonymous','art','broadway','carnival','character','cheerful','comedic mask','comedy','culture','drama','emotion','entertainment','event','expression','face','funny','grin','happy','jovial','joyful','laughter','lighthearted','mask','masks','movie','musical','performance','places','play','privacy','private','protect','protection','security','show','smile','stage','standup','theater','theatre','theatre mask','theatrical','tour','traditional','watch'),
 	),
 	'comment' => array(
 		'label'    => 'Comment',
 		'filePath' => 'comment.svg',
+		'keywords' => array('add','add comment','balloon','bubble','chat','comment','communicate','communication','conversation','create','create comment','dialogue','discussion','feedback','insert','message','new','new comment','outline','plus','rectangle','reply','respond','speech','square','square bubble','talk','text','text bubble','write comment'),
 	),
 	'communication' => array(
 		'label'    => 'Communication',
 		'filePath' => 'communication.svg',
+		'keywords' => array('alert','balloon','bubble','cartoon','chat','chat bubble','chatbox','comic','comment','comment box','communication','conversation','dialogue','feedback','forum','indicator','message','messaging','nest','new message','notification','people','point','pointy','sms','speaking','speech','speech bubble','square','tail','talk','text message'),
 	),
 	'communities' => array(
 		'label'    => 'Communities',
 		'filePath' => 'communities.svg',
+		'keywords' => array('abstract','circle','communication','communication icon','communities','community','community group','connection','connection icon','filled','filled icon','group','group icon','groups','member group','members','members icon','network','network icon','organization','organization icon','people','people icon','shape','share','social','social network','symbol','team','team icon','user group','user icon','users'),
 	),
 	'commute' => array(
 		'label'    => 'Commute',
 		'filePath' => 'commute.svg',
+		'keywords' => array('automobile','car','commute','destination','direction','directions','driving','guidance','journey','location','location pin','map','maps','marker','mobility','navigation','path','pin','place','pointer','position','public','public transport','road','route','spot','street','train','transit','transportation','travel','trip','vehicle','way'),
 	),
 	'compare_arrows' => array(
 		'label'    => 'Compare Arrows',
 		'filePath' => 'compare_arrows.svg',
+		'keywords' => array('alternative','arrow','arrows','balance','bidirectional','change','choices','collide','compare','cross','data transfer','direction','exchange','flow','horizontal','left','left and right','move','opposing arrows','opposite','options','parallel arrows','pressure','push','reciprocal','right','swap','switch','symmetry','sync','synchronize','together','toggle','transfer','two','x-axis'),
 	),
 	'component_exchange' => array(
 		'label'    => 'Component Exchange',
 		'filePath' => 'component_exchange.svg',
+		'keywords' => array('arrows','bidirectional','change','circulation','component','connection','connectivity','data exchange','direction','exchange','file transfer','flow','left and right arrows','linked','move','networking','opposing arrows','part','process','replace','share','shift','swap','switch','trade','transfer','transfer data','two arrows','update','workflow'),
 	),
 	'compost' => array(
 		'label'    => 'Compost',
 		'filePath' => 'compost.svg',
+		'keywords' => array('bin','bio','biomass','compost','compostable','composting','container','decomposable','decompose','decomposition','earth','eco','ecology','environment','environmental','food scraps','garbage','garden','gardening','green','leaf','leafs','natural','nature','organic','organic waste','plant','recycle','recycling','reduce','reuse','rot','sustainability','sustainable','trash','waste'),
 	),
 	'computer' => array(
 		'label'    => 'Computer',
 		'filePath' => 'computer.svg',
+		'keywords' => array('Android','OS','accessory','chrome','communication','computer','computing','data','desk','desktop','device','digital','display','electronic','electronic device','gadget','hardware','iOS','internet','laptop','mac','monitor','network','notebook','office','pc','peripheral','personal computer','screen','server','system','technology','technology device','web','window','work','workstation'),
 	),
 	'concierge' => array(
 		'label'    => 'Concierge',
 		'filePath' => 'concierge.svg',
+		'keywords' => array('alert','assistance','attendant','bag','bag cart','bell','bellboy','check-in','concierge','delivery','doorman','figure','fingers','gesture','hand','hat','help','hospitality','hotel','human','information','local','luggage','notify','outline','person','porter','room','service','suitcase','support','symbol','transportation','travel','trip','uniform','welcome'),
 	),
 	'confirmation_number' => array(
 		'label'    => 'Confirmation Number',
 		'filePath' => 'confirmation_number.svg',
+		'keywords' => array('access','account','admission','authorization','booking','code','confirmation','credential','digits','entertainment','entry','event','identifier','key','lock','login','number','numbers','order','pass','password','pin','receipt','reference','reservation','secret','secure','sequence','symbol','ticket','token','unique','validation','verification'),
 	),
 	'connect_without_contact' => array(
 		'label'    => 'Connect Without Contact',
 		'filePath' => 'connect_without_contact.svg',
+		'keywords' => array('broadcast','communicating','communication','connect','connection','connectivity','contact','contactless','data','distance','link','network','pairing','people','proximity','radio','rf','ripples','sharing','signal','social','socialize','sync','synchronization','technology','transfer','transmission','waves','wireless','without'),
 	),
 	'construction' => array(
 		'label'    => 'Construction',
 		'filePath' => 'construction.svg',
+		'keywords' => array('build','builder','building','carpenter','construction','developing','development','engineer','engineering','equipment','fix','fixing','hammer','handyman','improvement','in progress','industrial','industry','maintain','maintenance','renovate','renovation','repair','site','site work','technical','technician','tools','tradesman','tradesperson','under construction','work','worker','working','wrench'),
 	),
 	'contact_support' => array(
 		'label'    => 'Contact Support',
 		'filePath' => 'contact_support.svg',
+		'keywords' => array('?','ask','assistance','bubble','bubble icon','chat','chat bubble','chatbot','comment','communicate','communication','communication icon','contact','conversation','customer service','dialog','dialog box','faq','help','help icon','info','information','interaction','mark','message','messaging','punctuation','query','question','question icon','question mark','service','speech','speech bubble','support','support icon','symbol','talk'),
 	),
 	'contacts' => array(
 		'label'    => 'Contacts',
 		'filePath' => 'contacts.svg',
+		'keywords' => array('account','accounts','address book','avatar','avatars','call','cell','communication','connect','connection','contact','contacts','directory','face','figures','friends','group','human','humans','info','information','list','management','member','members','mobile','network','people','person','phone','profile','profiles','silhouette','social','team','user','users'),
 	),
 	'content_cut' => array(
 		'label'    => 'Content Cut',
 		'filePath' => 'content_cut.svg',
+		'keywords' => array('action','audio','blade','clip','content','copy','craft','cut','divide','doc','document','edit','file','media','office','paper','paste','remove','scissors','segment','separate','shape','sharp','snip','text','tool','trim','utensil','video'),
 	),
 	'content_paste' => array(
 		'label'    => 'Content Paste',
 		'filePath' => 'content_paste.svg',
+		'keywords' => array('action','add','application','attach','button','clip','clipboard','content','control','copy','cut','data','doc','document','edit','entry','file','fill','form','function','insert','memo','multiple','notes','office','paper','paste','productivity','record','report','sheet','text','tool','write'),
 	),
 	'contract' => array(
 		'label'    => 'Contract',
 		'filePath' => 'contract.svg',
+		'keywords' => array('arrows','collapse','compress','condense','contract','corners','dimensions','display','doc','document','exit fullscreen','four arrows','frame','inwards','less','list','minimize','narrow','normal view','page','paper','paperwork','record','reduce','reduce size','resize','restore down','scale','screen','shrink','size','smaller','square','transaction','view','window','windowed mode','zoom out'),
 	),
 	'contract_edit' => array(
 		'label'    => 'Contract Edit',
 		'filePath' => 'contract_edit.svg',
+		'keywords' => array('administration','agreement','agreement editing','business','compose','contract','contract modification','contract signing','corner','create','diagonal line','doc','document','document management','draft','edit','editing','file','file editing','form','form editing','input','lease','legal','line','list','modify','office','page','paper','paperwork','pen','pencil','record','rectangle','shape','sign','signature','square','transaction','write','writing'),
 	),
 	'contrast' => array(
 		'label'    => 'Contrast',
 		'filePath' => 'contrast.svg',
+		'keywords' => array('adjust','adjustment','balance','black','bright','brightness','contrast','control','dark','dark theme','dim','display','dynamic range','edit','editing','effect','enhance','exposure','filter','graphic','grayscale','highlights','image','images','levels','light','modify','photo','photography','picture','pictures','screen','settings','shadows','slider','tone','visual','white'),
 	),
 	'conversation' => array(
 		'label'    => 'Conversation',
 		'filePath' => 'conversation.svg',
+		'keywords' => array('chat','chat bubble','chat symbol','comment','comment symbol','communication','communication icon','communication symbol','conversation','dialog','direct message','disabled','discussion','discussion symbol','dm','enabled','face','human','message','message icon','message symbol','mouth','off','offline','on','person','read','read aloud','slash','social','speech','speech bubble','speech symbol','talk','talk bubble','talking','text','text symbol','typing','writing','writing symbol'),
 	),
 	'conversion_path' => array(
 		'label'    => 'Conversion Path',
 		'filePath' => 'conversion_path.svg',
+		'keywords' => array('ads','analysis','analytics','attribution','chart','connecting','conversion','customer journey','data','diagram','diagrammatic','dots','flow','funnel','graph','journey','line','marketing','measure','metric','path','performance','process','progress','report','sales','sequence','stages','steps','symbolic','track','user flow','visualization'),
 	),
 	'cookie' => array(
 		'label'    => 'Cookie',
 		'filePath' => 'cookie.svg',
+		'keywords' => array('alert','baked goods','biscuit','chocolate chip cookie','circle','circle with dots','circular','compliance','consent','cookie','cookies','crumbs','data','dessert','dotted circle','food','gdpr','notification','options','preferences','privacy','privacy settings','round','settings','snack','sweet','tracking','treat','wafer','website data'),
 	),
 	'cooking' => array(
 		'label'    => 'Cooking',
 		'filePath' => 'cooking.svg',
+		'keywords' => array('boiling','braiser','cast iron','chef','cook','cookery','cooking','cooktop','cookware','cuisine','culinary','dining','dish','dutch oven','eating','eating habits','food','food preparation','gastronomy','gourmet','healthy eating','heat','home','house','induction','ingredient','kitchen','meal','meals','menu','nest','nutrition','oven','pan','pot','prepare','recipe','restaurant','serve','steam','stockpot','stove','stovetop'),
 	),
 	'copyright' => array(
 		'label'    => 'Copyright',
 		'filePath' => 'copyright.svg',
+		'keywords' => array('agreement','alphabet','attribution','brand','c','character','circle','copyright','credit','disclaimer','emblem','font','identifier','identity','intellectual property','label','legal','letter c','letters','licensing','logo','mark','notice','owner','ownership','property','protection','registered','rights','seal','signature','stamp','surrounding circle','symbol','text'),
 	),
 	'coronavirus' => array(
 		'label'    => 'Coronavirus',
 		'filePath' => 'coronavirus.svg',
+		'keywords' => array('19','bacteria','biohazard','biology','cell','circle','contagious','coronavirus','covid','covid-19','disease','epidemic','germ','germs','global','health','healthcare','illness','infection','medical','microbe','outbreak','pandemic','pathogen','points','research','science','sick','sickness','social','sphere','spikes','virus'),
 	),
 	'corporate_fare' => array(
 		'label'    => 'Corporate Fare',
 		'filePath' => 'corporate_fare.svg',
+		'keywords' => array('abstract','architecture','banking','building','business','city','company','corporate','estate','fare','finance','full','government','graphic','headquarters','icon','institution','law','line','office','organization','place','real','real estate','rectangle','residence','residential','shape','shelter','skyscraper','solid','structure','symbol','tower','urban'),
 	),
 	'cottage' => array(
 		'label'    => 'Cottage',
 		'filePath' => 'cottage.svg',
+		'keywords' => array('abode','accommodation','architecture','beach','building','cabin','cottage','countryside','door','dwelling','dwelling place','estate','home','house','housing','lake','lodge','lodging.','maps','place','property','real','rectangle','residence','residential','roof','rural','shelter','simple house','small house','square','stay','structure','traveling','triangle','village','wall','window'),
 	),
 	'counter_0' => array(
 		'label'    => 'Counter 0',
 		'filePath' => 'counter_0.svg',
+		'keywords' => array('0','analytics','beginning','circle','count','counter','data','digit','empty','figure','indicator','initial','looks','measurement','none','null','number','numbers','numerical','placeholder','quantity','rating','score','start','statistics','symbol','tally','value','zero','zero state'),
 	),
 	'counter_1' => array(
 		'label'    => 'Counter 1',
 		'filePath' => 'counter_1.svg',
+		'keywords' => array('1','circle','count','counter 1','digit','digit 1','first','identifier','index','indicator','item 1','list item 1','looks','marker','measurement','metric','number','number 1','numbers','numeral','one','ordinal','position','quantity 1','score','single','status','symbol','tally','value'),
 	),
 	'counter_2' => array(
 		'label'    => 'Counter 2',
 		'filePath' => 'counter_2.svg',
+		'keywords' => array('2','alert','amount','badge','circle','circular','count','counter','digit','index','level','looks','measurement','notification','number','number badge','number two','numbers','numeral','numeric','position','progress','quantity','rank','rating','score','stage','status','step','symbol','two','value'),
 	),
 	'counter_3' => array(
 		'label'    => 'Counter 3',
 		'filePath' => 'counter_3.svg',
+		'keywords' => array('3','amount','calculation','circle','count','counter','digit','display','enumeration','figure','index','looks','measurement','metric','number','numbers','numeral','numeric','position','quantity','rank','rating','score','statistic','symbol','tally','three','total','value'),
 	),
 	'counter_4' => array(
 		'label'    => 'Counter 4',
 		'filePath' => 'counter_4.svg',
+		'keywords' => array('4','amount','circle','count','counter','counting','data','digit','digit 4','four','index','information','item count','looks','number','number 4','number of items','numbers','numeric','numerical','position','progress','progress indicator','quantity','ranking','score','sequential','statistic','symbol','tally','total','value'),
 	),
 	'counter_5' => array(
 		'label'    => 'Counter 5',
 		'filePath' => 'counter_5.svg',
+		'keywords' => array('5','amount','calculation','circle','count','counter','data','digit','display','figure','five','indicator','item','level','looks','measurement','number','number five','numbers','numeral','numeric','position','progress','quantity','result','score','stage','statistics','step','symbol','tally','value','volume'),
 	),
 	'counter_6' => array(
 		'label'    => 'Counter 6',
 		'filePath' => 'counter_6.svg',
+		'keywords' => array('6','amount','circle','count','counter','counter 6','data','digit','enumeration','figure','glyph','item','list','looks','measurement','metric','number','number six','numbering','numbers','numerical','order','position','quantity','rank','sequence','six','sixth','sixths','statistic','symbol','tally','total','value','volume'),
 	),
 	'counter_7' => array(
 		'label'    => 'Counter 7',
 		'filePath' => 'counter_7.svg',
+		'keywords' => array('7','circle','count','count 7','counter','counter 7','digit','digit 7','figure','figure 7','indicator','label','looks','marker','mathematical','number','number 7','numbers','numeral','numeral 7','numeric','quantity','quantity 7','score','score 7','seven','symbol','symbolic','value','value 7'),
 	),
 	'counter_8' => array(
 		'label'    => 'Counter 8',
 		'filePath' => 'counter_8.svg',
+		'keywords' => array('8','amount','app','arithmetic','circle','count','counter','data','digit','display','eight','figure','glyph','indicator','information','input','looks','math','mathematics','number','numbers','numeral','octagonal','output','quantity','score','shape','statistic','symbol','tally','total','ui','value','web'),
 	),
 	'counter_9' => array(
 		'label'    => 'Counter 9',
 		'filePath' => 'counter_9.svg',
+		'keywords' => array('9','badge','circle','count','count value','counter','counter number','digit','display','figure','indicator','integer','looks','measurement','metric','nine','notification count','number','numbers','numeral','numerical','progress','quantity','rank','rating','score','single digit','statistic','symbol','tally','total','value','whole number'),
 	),
 	'credit_card' => array(
 		'label'    => 'Credit Card',
 		'filePath' => 'credit_card.svg',
+		'keywords' => array('account','account information','amex','balance','bank','banking','bill','buy','card','cash','checkout','chip','coin','commerce','cost','credit','credit card','currency','discover','dollars','e-commerce','finance','financial','funding','mastercard','money','online','pay','payment','plastic','price','purchase','rectangle','secure','shopping','spend','stripe','symbol','transaction','visa','wallet'),
 	),
 	'crisis_alert' => array(
 		'label'    => 'Crisis Alert',
 		'filePath' => 'crisis_alert.svg',
+		'keywords' => array('!','alarm','alert','attention','bullseye','caution','crisis','critical','danger','emergency','error','errors','exclamation','exclamation point','feedback','hazard','important','information','issues','mark','mistakes','note','notification','problems','risks','safety','security','sign','status','symbol','system','target','threat','triangle','urgent','warning'),
 	),
 	'crowdsource' => array(
 		'label'    => 'Crowdsource',
 		'filePath' => 'crowdsource.svg',
+		'keywords' => array('aggregation','assembly','business','collaboration','collection','collective','community','compilation','connection','contribute','crowd','crowdsource','data','funding','funds','gathering','global','group','information','input','intelligence','internet','investment','knowledge','logo','network','payment','people','pooling','public','resource','share','source','users'),
 	),
 	'crown' => array(
 		'label'    => 'Crown',
 		'filePath' => 'crown.svg',
+		'keywords' => array('achievement','award','best','bonus','challenge','crown','exclusive','high','king','leaderboard','level','member','membership','premium','queen','rank','ranking','reward','royalty','special','success','tiara','top','trend','trending','unique','unlock','upgrade','victory','vip','winner'),
 	),
 	'cruelty_free' => array(
 		'label'    => 'Cruelty Free',
 		'filePath' => 'cruelty_free.svg',
+		'keywords' => array('animal','animal friendly','animal testing','animal welfare','beauty','bunny','care','cosmetics','cruelty','cruelty free','eco','ethical','ethical products','ethical shopping','free','humane','ingredients','jump','jumping','leaping','leaping bunny','nature','no animal testing','personal care','rabbit','responsible','social','sustainability','sustainable','testing','toiletries','vegan','vegetarian'),
 	),
 	'currency_bitcoin' => array(
 		'label'    => 'Currency Bitcoin',
 		'filePath' => 'currency_bitcoin.svg',
+		'keywords' => array('bill','bitcoin','blockchain','card','cash','circle','coin','commerce','cost','credit','crypto','cryptocurrency','currency','digital','digital asset','digital currency','dollar','dollars','economics','finance','financial symbol','franc','investment','letter b','money','online','online payment','oval','pay','payment','price','shopping','stripes','symbol','trading','two lines','virtual currency','wealth'),
 	),
 	'currency_pound' => array(
 		'label'    => 'Currency Pound',
 		'filePath' => 'currency_pound.svg',
+		'keywords' => array('accounting','alphabet','banking','bill','british pound','budget','card','cash','coin','commerce','cost','credit','currency','dollar','dollars','economics','exchange','finance','financial','gbp','great britain','letter','money','online','pay','payment','pound','price','shopping','sign','sterling','symbol','transaction','typography','united kingdom','value','wealth'),
 	),
 	'cycle' => array(
 		'label'    => 'Cycle',
 		'filePath' => 'cycle.svg',
+		'keywords' => array('arrow','arrows','backward','circular arrows','connection','connectivity','continuous','cycle','diagram','direction','endless','flow','forward','history','load','loading','loop','navigation','perpetual','process','progress','recurrent','recycle','recycling','refresh','reiterate','reload','renew','repeat','restart','reuse','rotate','sequence','turn','two arrows','unending','workflow'),
 	),
 	'cyclone' => array(
 		'label'    => 'Cyclone',
 		'filePath' => 'cyclone.svg',
+		'keywords' => array('air','airflow','alert','atmosphere','chaos','circular motion','climate','crisis','cyclone','danger','destruction','disaster','dynamic','force','forecast','funnel','hurricane','movement','natural','natural disaster','nature','powerful','rain','spinning','spiral','storm','tornado','twister','vortex','warning','water','weather','weather icon','wind','winds','windstorm'),
 	),
 	'dangerous' => array(
 		'label'    => 'Dangerous',
 		'filePath' => 'dangerous.svg',
+		'keywords' => array('alarming','alert','attention','be careful','broken','caution','critical','danger','dangerous','error','exclamation','fix','flag','forbidden','halt','hazard','important','issue','mark','no','note','notification','point','pointy','problem','restricted','risk','sharp','sign','stop','symbol','triangle','update','urgent','warning','watch out','wrong','x'),
 	),
 	'dashboard' => array(
 		'label'    => 'Dashboard',
 		'filePath' => 'dashboard.svg',
+		'keywords' => array('administration','analytics','cards','chart','circle','control','dashboard','data','dial','display','format','gauge','graph','grid','indicator','layout','management','measurement','meter','metrics','monitor','needle','overview','panel','performance','pointer','progress','rectangle','report','round','shapes','speed','speedometer','square','statistics','summary','tachometer','view','web','website'),
 	),
 	'dashboard_customize' => array(
 		'label'    => 'Dashboard Customize',
 		'filePath' => 'dashboard_customize.svg',
+		'keywords' => array('adjust','arrange','blocks','boxes','cards','change','configure','control','customize','dashboard','edit','format','grid','layout','management','modify','modules','options','organize','panel','personalize','preferences','rectangle','reorganize','settings','setup','shapes','square','squares','tailor','tiles','view','web','website','widget'),
 	),
 	'data_exploration' => array(
 		'label'    => 'Data Exploration',
 		'filePath' => 'data_exploration.svg',
+		'keywords' => array('analysis','analytics','arrow','bi','business intelligence','chart','curve','dashboard','data','data exploration','data visualization','diagram','discovery','exploration','explore','graph','growth','increase','infographic','information','insight','investigate','knowledge','line','line graph','measure','metrics','report','research','statistics','study','tracking','trends','visualization'),
 	),
 	'data_table' => array(
 		'label'    => 'Data Table',
 		'filePath' => 'data_table.svg',
+		'keywords' => array('analytics','app','application','arrangement','business','cells','chart','column','columns','components','content','data','database','design','diagram','display','document','entries','file','finance','grid','information','interface','layout','manage','mobile','monitor','numbers','organize','phone','present','report','row','rows','screen','sheet','site','spreadsheet','statistics','structure','table','tablet','text','ui','ux','view','web','website','window'),
 	),
 	'database' => array(
 		'label'    => 'Database',
 		'filePath' => 'database.svg',
+		'keywords' => array('access','analytics','archive','bar','bars','chart','cloud','coin','computer','computing','connect','data','data center','database','diagram','digital','files','graph','information','internet','it','manage','management','measure','metrics','network','organize','records','repository','server','server rack','stack','statistics','storage','store','system','technology','tracking'),
 	),
 	'database_search' => array(
 		'label'    => 'Database Search',
 		'filePath' => 'database_search.svg',
+		'keywords' => array('administration','analytics','archive','backup','bar','bars','chart','cloud','coin','computer','data','database','diagram','digital','document','entry','explore','file','filter','find','glass','graph','information','internet','it','look','magnify','magnifying','magnifying glass','management','measure','metrics','network','online','organize','query','record','retrieve','search','see','server','statistics','storage','store','system','technology','tracking'),
 	),
 	'dataset' => array(
 		'label'    => 'Dataset',
 		'filePath' => 'dataset.svg',
+		'keywords' => array('archive','cloud','collection','columns','data','data entry','data management','database','dataset','digital','digital data','document','electronic data','entry','file','flat data','grid','information','list','management','organized data','record','records','rows','server','spreadsheet','storage','structured data','table'),
 	),
 	'deck' => array(
 		'label'    => 'Deck',
 		'filePath' => 'deck.svg',
+		'keywords' => array('aligned','angled','bridge','cards','cards deck','chairs','collection','deck','deck of cards','depth','diagonal','entertainment','gambling','game','group','home','house','layered','layered squares','layers','multiple','organized','outdoors','outside','overlapping','patio','perspective','pile','playing cards','poker','rectangle','set','social','solitaire','square','stack','terrace','umbrella','yard'),
 	),
 	'delete' => array(
 		'label'    => 'Delete',
 		'filePath' => 'delete.svg',
+		'keywords' => array('action','basket','bin','can','cancel','clean up','clear','control','delete','delete content','delete file','destroy','discard','dispose','dustbin','edit','eliminate','empty','erase','garbage','get rid of','junk','management','obliterate','outline','recycle','remove','remove item','trash','waste'),
 	),
 	'delivery_truck_speed' => array(
 		'label'    => 'Delivery Truck Speed',
 		'filePath' => 'delivery_truck_speed.svg',
+		'keywords' => array('automobile','car','cargo','cars','courier','delivery','delivery vehicle','distribution','express','fast','fast shipping','freight','haul','letters','local','logistics','mail','maps','motion','moving','moving truck','office','package','parcel','post','postal','quick','quick delivery','road','send','shipment','shipping','shopping','speed','speedy','stamp','transit','transport','transportation','travel','truck','van','vehicle','wheels'),
 	),
 	'dentistry' => array(
 		'label'    => 'Dentistry',
 		'filePath' => 'dentistry.svg',
+		'keywords' => array('appointment','canine','care','checkup','clean','clinic','crown','dental','dentist','dentistry','extraction','filling','health','healthcare','hospital','hygiene','implant','incisor','medical','molar','mouth','oral','orthodontics','root canal','smile','teeth','tooth','treatment'),
 	),
 	'deployed_code' => array(
 		'label'    => 'Deployed Code',
 		'filePath' => 'deployed_code.svg',
+		'keywords' => array('3d','algorithm','angle bracket','application','bracket','build','code','coding','command','commit','create','cube','deploy','deployed','deployment','developer','development','dimension','greater than sign','install','installed','language','less than sign','line','package','packet','programming','project','publish','push','release','repository','script','software','source code','text','version control','web development'),
 	),
 	'description' => array(
 		'label'    => 'Description',
 		'filePath' => 'description.svg',
+		'keywords' => array('article','content','data','description','details','doc','document','draft','drive','earmark','file','folded corner','folder','folders','format','info','information','lines','list','note','notes','office','page','paper','read','report','sheet','slide','summary','template','text','work','write','writing'),
 	),
 	'design_services' => array(
 		'label'    => 'Design Services',
 		'filePath' => 'design_services.svg',
+		'keywords' => array('architecture','art','build','compose','create','design','draft','drafting','draw','drawing','edit','editing','education','engineering','geometry','graphic','illustration','implements','input','instrument','learn','line','measure','object','office','pen','pencil','ruler','school','service','services','shape','sketch','stationery','tools','triangle','work','write','writing'),
 	),
 	'desk' => array(
 		'label'    => 'Desk',
 		'filePath' => 'desk.svg',
+		'keywords' => array('business','computer desk','desk','education','equipment','flat surface','four legs','furniture','home office','indoor','interior','learning','line art','minimal','object','office','organization','planning','productivity','rectangular','silhouette','simple','storage','study','table','work','workspace'),
 	),
 	'desktop_mac' => array(
 		'label'    => 'Desktop Mac',
 		'filePath' => 'desktop_mac.svg',
+		'keywords' => array('Android','OS','all-in-one','base','chrome','computer','computing','desktop','device','digital','display','electronic','hardware','home','iOS','imac','mac','macintosh','modern','monitor','office','pc','personal computer','rectangle','screen','setup','stand','technology','web','window','work','workstation'),
 	),
 	'desktop_windows' => array(
 		'label'    => 'Desktop Windows',
 		'filePath' => 'desktop_windows.svg',
+		'keywords' => array('Android','OS','cast','chrome','computer','desktop','device','digital','display','electronic','hardware','home','iOS','mac','mirroring','monitor','office','pc','presentation','rectangular','remote','screen','sharing','technology','television','tv','web','window','windows','work','workstation'),
 	),
 	'detector_alarm' => array(
 		'label'    => 'Detector Alarm',
 		'filePath' => 'detector_alarm.svg',
+		'keywords' => array('alarm','alert','attention','bell','carbon monoxide detector','co','critical','danger','detector','emergency','fire alarm','home','icon','indicator','nest','notification','outline','protect','protection','ring','safety','security','sensor','signal','simple','siren','smoke','smoke detector','sound','symbol','system','urgent','warning'),
 	),
 	'device_thermostat' => array(
 		'label'    => 'Device Thermostat',
 		'filePath' => 'device_thermostat.svg',
+		'keywords' => array('adjust','automation','celsius','circle','climate','comfort','control','cooling','device','dial','energy','environment','fahrenheit','gauge','heating','home automation','hvac','indicator','instrument','lines','measure','meter','monitor','regulator','settings','smart home','system','temp','temperature','thermometer','thermostat','weather'),
 	),
 	'devices' => array(
 		'label'    => 'Devices',
 		'filePath' => 'devices.svg',
+		'keywords' => array('Android','OS','cast','communication','computer','connect','connection','connectivity','data transfer','desktop','device','devices','display','hardware','iOS','laptop','link','mobile','monitor','multiple devices','network','phone','remote control','screen','screen mirroring','sharing','smartphone','streaming','sync','synchronize','tablet','technology','transfer','watch','wearable','web'),
 	),
 	'devices_other' => array(
 		'label'    => 'Devices Other',
 		'filePath' => 'devices_other.svg',
+		'keywords' => array('Android','OS','ar','audio','casting','casting devices','cell','chrome','communication','computer','connection','connectivity','desktop','device','devices','digital','display','electronics','gadget','gadgets','hardware','iOS','ipad','mac','media','mirroring','mobile','monitor','multiple devices','network','other','other devices','peripherals','phone','screen','screensharing','smart devices','sync','tablet','technology','video','virtual_reality','vr','watch','wearables','window'),
 	),
 	'diamond' => array(
 		'label'    => 'Diamond',
 		'filePath' => 'diamond.svg',
+		'keywords' => array('award','brilliant','clean','crystal','cut','diamond','exclusive','expensive','facet','fashion','gem','gems','geometric','jewel','jewelry','logo','luxury','pointed','polygon','precious','premium','prize','quality','retail','shape','sharp','simple','special','stone','valuable','valuables','value'),
 	),
 	'diamond_shine' => array(
 		'label'    => 'Diamond Shine',
 		'filePath' => 'diamond_shine.svg',
+		'keywords' => array('bright','brilliant','clean','crystal','diamond','effect','exclusive','expensive','faceted','fashion','gem','gems','geometry','glitter','highlight','jewel','jewelry','logo','luxury','point','precious','premium','prize','quality','retail','reward','rich','shape','shine','sparkle','special','star','treasure','valuable','valuables','wealth'),
 	),
 	'digital_wellbeing' => array(
 		'label'    => 'Digital Wellbeing',
 		'filePath' => 'digital_wellbeing.svg',
+		'keywords' => array('analysis','app','app limits','app usage','application','bar chart','bars','chart','data','device usage','digital','digital health','digital wellbeing','graph','health','healthy','heart','measurement','metrics','monitor','person','phone control','phone stats','phone usage','productivity','screen time','screen time limit','self-control','statistics','stats','time management','tracking','usage limit','usage stats','wellbeing','wellness'),
 	),
 	'dinner_dining' => array(
 		'label'    => 'Dinner Dining',
 		'filePath' => 'dinner_dining.svg',
+		'keywords' => array('beverage','breakfast','cafe','cooking','cuisine','culinary','cutlery','dining','dining room','dinner','drink','eat','eating','fine dining','food','fork','gourmet','kitchen','knife','lunch','meal','menu','pasta','place setting','reservation','restaurant','serving','silverware','snack','spaghetti','table','utensils'),
 	),
 	'directions' => array(
 		'label'    => 'Directions',
 		'filePath' => 'directions.svg',
+		'keywords' => array('address','arrow','compass','course','destination','directions','exploring','finding','gps','guidance','guide','itinerary','journey','locate','location','map','maps','mobility','move','moving','navigation','path','position','right','roadmap','route','sign','street','traffic','transport','travel','turn','wayfinding'),
 	),
 	'directions_bike' => array(
 		'label'    => 'Directions Bike',
 		'filePath' => 'directions_bike.svg',
+		'keywords' => array('activity','bicycle','bike','cycling','direction','directions','exercise','fitness','green transport','health','human','journey','map','maps','mobility','navigation','outdoor','path','person','public','recreation','ride','riding','road','route','sport','street','transport','transportation','travel','two wheels','urban','vehicle','workout'),
 	),
 	'directions_boat' => array(
 		'label'    => 'Directions Boat',
 		'filePath' => 'directions_boat.svg',
+		'keywords' => array('automobile','boat','boating','car','cars','cruise','direction','directions','ferry','journey','lake','maps','marine','maritime','nautical','navigation','ocean','path','public','recreation','river','route','sailing','sea','ship','tourism','transport','transportation','travel','trip','vehicle','vessel','water'),
 	),
 	'directions_bus' => array(
 		'label'    => 'Directions Bus',
 		'filePath' => 'directions_bus.svg',
+		'keywords' => array('automobile','bus','car','cars','commute','directions','filled','journey','maps','navigation','passenger','public','public transport','rectangle','ride','road','rounded corners','route','solid','street','transportation','travel','vehicle','wheel','window'),
 	),
 	'directions_car' => array(
 		'label'    => 'Directions Car',
 		'filePath' => 'directions_car.svg',
+		'keywords' => array('auto','automobile','automotive','car','car symbol','cars','destination','direction','directions','drive','drive time','driving','estimated time','eta','journey','maps','mobility','navigate','navigation','passenger vehicle','public','road','route','sedan','time','transport','transport symbol','transportation','travel','travel time','trip','vehicle','vehicle icon'),
 	),
 	'directions_run' => array(
 		'label'    => 'Directions Run',
 		'filePath' => 'directions_run.svg',
+		'keywords' => array('activity','athlete','beginning','body','destination','directions','exercise','figure','fitness','human','jogging','location','map','maps','marathon','movement','navigation','path','people','person','pin','point','race','route','run','running','silhouette','sports','sprint','start','track','training','walk','walking'),
 	),
 	'directions_walk' => array(
 		'label'    => 'Directions Walk',
 		'filePath' => 'directions_walk.svg',
+		'keywords' => array('activity','assist','body','direction','directions','exercise','figure','find','fitness','foot','go','guide','human','jogging','journey','lead','locate','map','maps','move','movement','navigation','outdoor','path','pedestrian','people','person','point a to point b','route','run','steps','stick figure','travel','walk','walking'),
 	),
 	'discover_tune' => array(
 		'label'    => 'Discover Tune',
 		'filePath' => 'discover_tune.svg',
+		'keywords' => array('adjust','administration','audio','configuration','configure','control','customize','discover','edit','editing','equalization','equalizer','fader','faders','filter','find','find tunes','gear','level','levels','lever','levers','manage','music','options','setting','settings','sound','specifications','spectrum','streaming','streams','tune','tunes','tuning','volume'),
 	),
 	'display_group' => array(
 		'label'    => 'Display Group',
 		'filePath' => 'display_group.svg',
+		'keywords' => array('Android','OS','application','arch','audience','avatars','broadcast','change','chrome','circle','classroom','collaboration','communication','community','conference','desktop','details','device','display','frame','gear','group','hardware','iOS','info','information','lecture','mac','meeting','monitor','online learning','options','people','personal','presentation','remote work','screen','service','settings','sharing','social','team','together','users','video call','virtual','web','webinar','window'),
 	),
 	'diversity_1' => array(
 		'label'    => 'Diversity 1',
 		'filePath' => 'diversity_1.svg',
+		'keywords' => array('account','avatar','characters','circle','collaboration','collective','committee','community','crowd','diverse','diversity','faces','family','figures','friends','group','groups','head','heart','humans','identity','inclusion','individuals','multiple','network','people','person','persons','population','profile','representation','silhouette','social','team','team building','together','users'),
 	),
 	'diversity_2' => array(
 		'label'    => 'Diversity 2',
 		'filePath' => 'diversity_2.svg',
+		'keywords' => array('avatars','collaboration','committee','community','diverse','diversity','equal','equality','faces','family','figures','friends','group','groups','heads','heart','human','humans','inclusion','interconnected','multicultural','multiracial','network','outlines','people','persons','population','profiles','relationships','representation','shapes','social','team','together','users','variety'),
 	),
 	'diversity_3' => array(
 		'label'    => 'Diversity 3',
 		'filePath' => 'diversity_3.svg',
+		'keywords' => array('committee','community','community icon','crowd','culture','different','different people','diverse','diversity','diversity icon','ethnicity','family','friends','group','group icon','groups','humans','inclusion','mixed','network','people','people icon','persons','profile','social','team','team members','user group','users','users icon','varied'),
 	),
 	'docs' => array(
 		'label'    => 'Docs',
 		'filePath' => 'docs.svg',
+		'keywords' => array('archive','article','attachment','content','data','doc','docs','document','documentation','dog-ear','draft','drive','file','folded corner','folder','folders','information','letter','manuscript','memo','note','office','page','paper','reading','rectangle','report','rounded','sheet','slide','symbol','text','writing'),
 	),
 	'document_search' => array(
 		'label'    => 'Document Search',
 		'filePath' => 'document_search.svg',
+		'keywords' => array('archive','browse','business','data','doc','document','drive','explore','file','filter','find','folder','folders','form','glass','information','interface element','investigate','library','locate','look','look up','loupe','magnify','magnifying','magnifying glass','office','page','paper','record','report','research','review','scan','search','see','sheet','slide','technology','utility','writing'),
 	),
 	'domain' => array(
 		'label'    => 'Domain',
 		'filePath' => 'domain.svg',
+		'keywords' => array('address','apartment','architecture','building','business','circle','communication','concept','connection','domain','estate','global','globe','home','icon','internet','link','navigation','network','online','place','real','representation','residence','residential','round','shelter','sphere','symbol','technology','ui','url','web','web address','website','world','www'),
 	),
 	'domino_mask' => array(
 		'label'    => 'Domino Mask',
 		'filePath' => 'domino_mask.svg',
+		'keywords' => array('accessory','anonymity','anonymous','carnival','character','costume','detective','disguise','domino mask','eye holes','eye mask','eyes','face','facial covering','google play','hero','identity','mask','masks','masquerade mask','oval','party','performance','privacy','roleplay','secret identity','shape','spy','superhero','superhero mask','theater','villain'),
 	),
 	'done_all' => array(
 		'label'    => 'Done All',
 		'filePath' => 'done_all.svg',
+		'keywords' => array('achievement','all','all done','approval','approve','approved','check','checked','checkmarks','complete','completion','confirmation','confirmed','correct','done','double check','finished','indicator','layers','list','mark','message','multiple','ok','process','read','select','sent','stack','status','success','task','task complete','tick','tick marks','two checks','valid','validate','validation','verified','workflow','yes'),
 	),
 	'donut_large' => array(
 		'label'    => 'Donut Large',
 		'filePath' => 'donut_large.svg',
+		'keywords' => array('activity','activity indicator','analytics','chart','circle','complete','completed','data','diagram','display','donut','donut large','fill','filled circle','full','fullscreen','graph','infographic','inprogress','large','large circle','loading','loading indicator','measure','metrics','pie','pie chart','progress','progress indicator','ring','screen','show','statistics','status','status indicator','tracking','visualization','visualize'),
 	),
 	'door_front' => array(
 		'label'    => 'Door Front',
 		'filePath' => 'door_front.svg',
+		'keywords' => array('access','access point','building','close','closed','door','doorway','dwelling','entrance','entry','entry point','exit','front','front door','gateway','handle','home','house','leave','open','opening','passage','portal','property','rectangle','rectangle with handle','security','shelter','structure','threshold','way','welcome'),
 	),
 	'door_open' => array(
 		'label'    => 'Door Open',
 		'filePath' => 'door_open.svg',
+		'keywords' => array('access','aperture','clock','device','door','egress','entrance','entry','escape','exit','gateway','home','leave','line','logoff','logout','nest','open','opening','outline','outside','passage','portal','rectangle','shape','simple','square','threshold'),
 	),
 	'downhill_skiing' => array(
 		'label'    => 'Downhill Skiing',
 		'filePath' => 'downhill_skiing.svg',
+		'keywords' => array('abstract','activity','athlete','athletic','body','downhill','entertainment','exercise','figure','graphic','hobby','human','icon','line','mountain','outdoor','outline','people','person','recreation','shape','silhouette','ski social','skier','skiing','slope','snow','sport','sports','symbol','travel','vacation','winter'),
 	),
 	'download' => array(
 		'label'    => 'Download',
 		'filePath' => 'download.svg',
+		'keywords' => array('acquire','action','app','application','archive','arrow','bar','button','cloud','computer','control','data','document','down','download','downloads','drive','file','get','incoming','install','internet','line','move','network','obtain','pointed','receive','save','storage','symbol','transfer','underscore','upload'),
 	),
 	'download_done' => array(
 		'label'    => 'Download Done',
 		'filePath' => 'download_done.svg',
+		'keywords' => array('arrow','arrow and check','arrows','check','checkmark','complete','completed download','completed file download','confirmation','document','document and check','done','down','down arrow','down arrow and check','download','download complete','download done','download finished','download successful','downloads','drive','file','file download complete','file download done','file download finished','file download successful','finished','finished download','finished file download','install','installed','ok','paper','paper and check','success','successful download','successful file download','tick','upload'),
 	),
 	'downloading' => array(
 		'label'    => 'Downloading',
 		'filePath' => 'downloading.svg',
+		'keywords' => array('arrow','circle','cloud','cloud download','data','down','down arrow','download','download data','download file','download indicator','downloading','downloading progress','downloads','file transfer','indicator','install','internet','internet download','loading','network','pending','processing','progress','progress bar','queue','receive','retrieve','status','syncing','transfer','transfer data','transfer file','upload','waiting','web download'),
 	),
 	'draft' => array(
 		'label'    => 'Draft',
 		'filePath' => 'draft.svg',
+		'keywords' => array('attachment','blank','data','doc','document','dog-ear','draft','drive','editor','empty','file','file manager','folded corner','folder','folders','insert','note','office','outline','page','paper','record','rectangle','report','sheet','slide','storage','template','text','writing'),
 	),
 	'drafts' => array(
 		'label'    => 'Drafts',
 		'filePath' => 'drafts.svg',
+		'keywords' => array('archive','communication','composing','creating','data','document','draft','drafts','email','envelope','file','folder','holding','inbox','incomplete','letters','list','mail','memo','message','note','paper','pending','read','saved','stack','stationery','storage','text','unfiled','unfinished','unsent','writing'),
 	),
 	'draw' => array(
 		'label'    => 'Draw',
 		'filePath' => 'draw.svg',
+		'keywords' => array('art','artist','compose','crayon','create','creative','curve','design','doodle','dot','draft','draw','edit','editing','form','freehand','graphic','hand drawn','illustration','ink','input','line','marker','modify','outline','pen','pencil','point','scribble','shape','sketch','tool','write','writing'),
 	),
 	'drone' => array(
 		'label'    => 'Drone',
 		'filePath' => 'drone.svg',
+		'keywords' => array('aerial','aerial vehicle','air','aircraft','automation','camera','civilian','control','delivery','drone','flight','flying','military','monitoring','navigation','photography','propeller','remote','remote piloted vehicle','robotics','rotor','sky','surveillance','survey','technology','uas','uav','unmanned aerial vehicle','video'),
 	),
 	'drone_2' => array(
 		'label'    => 'Drone 2',
 		'filePath' => 'drone_2.svg',
+		'keywords' => array('aerial','aerial photography','aerial video','air','aircraft','aviation','camera','delivery','drone','flying','flying camera','future','innovation','machine','navigation','photography','propellers','quadcopter','remote control','robot','sky','surveillance','technology','transport','travel','uas','uav','unmanned','vehicle','video'),
 	),
 	'e911_emergency' => array(
 		'label'    => 'E911 Emergency',
 		'filePath' => 'e911_emergency.svg',
+		'keywords' => array('911','accident','alert','ambulance','assistance','bell','call','communication','connect','contact','critical','danger','dialing','digits','distress','emergency','fire','help','incident','keypad','medical','number','phone','police','rescue','ringing','safety','security','siren','sos','support','telephone','urgent','warning'),
 	),
 	'ecg_heart' => array(
 		'label'    => 'Ecg Heart',
 		'filePath' => 'ecg_heart.svg',
+		'keywords' => array('cardio','cardiology','chart','clinic','clinical','diagnostics','diagram','doc','doctor','ecg','electrocardiogram','emergency','fitbit','graph','health','health data','health monitor','healthcare','heart','heart rate','heart rhythm','heartbeat','hospital','line','medical','medical device','medical line','monitor','nurse','pulse','rate','rhythm','signal','vital signs','vital stats','waveform'),
 	),
 	'eco' => array(
 		'label'    => 'Eco',
 		'filePath' => 'eco.svg',
+		'keywords' => array('biodegradable','carbon footprint','conservation','earth','eco','eco friendly','ecological','ecology','economical','environment','environmental','footprint','globe','green','leaf','leaves','natural','nature','organic','planet','plant','recycle','recycling','renewable','resources','save the planet','sustainability','sustainable','world'),
 	),
 	'edit' => array(
 		'label'    => 'Edit',
 		'filePath' => 'edit.svg',
+		'keywords' => array('action','alter','author','change','compose','control','create','document','edit','editing','form','glyph','input','mode','mode_edit','mode_edit_outline','modify','new','outline','pen','pencil','revise','shape','stroke','text','tool','update','write','writing'),
 	),
 	'editor_choice' => array(
 		'label'    => 'Editor Choice',
 		'filePath' => 'editor_choice.svg',
+		'keywords' => array('accept','agreement','approval','approve','approved','award','badge','champion','check','check mark','choice','chosen','circle','complete','completed','completion','confirmation','confirmed','done','editor\'s pick','featured','first','increase','indicator','mark','ok','plus','preference','prize','recommended','reward','ribbon','right','select','selected','selection','sport','symbol','task','tick','trophy','validation','verified','vote','win','winner','yes'),
 	),
 	'egg' => array(
 		'label'    => 'Egg',
 		'filePath' => 'egg.svg',
+		'keywords' => array('animal','boiled','breakfast','broken','brunch','cooking','cracked','delicate','delicious','diet','egg','farm','food','fragile','fresh','fried','healthy','ingredient','kitchen','meal','nature','nutrition','organic','oval','ovum','poultry','protein','raw','scrambled','shell','source'),
 	),
 	'egg_alt' => array(
 		'label'    => 'Egg Alt',
 		'filePath' => 'egg_alt.svg',
+		'keywords' => array('agriculture','bake','break','breakfast','brunch','carton','cook','cooking','crack','cuisine','easter','egg','farm','food','fresh','holiday','ingredient','kitchen','livestock','menu','natural','object','organic','oval','poultry','protein','raw','shape','shell','symbol','white'),
 	),
 	'elderly' => array(
 		'label'    => 'Elderly',
 		'filePath' => 'elderly.svg',
+		'keywords' => array('account','account icon','account representation','age','avatar','body','cane','community','demographic','elderly','figure','head and shoulders','human','identity','individual','member','old','old person','older','people','person','portrait','profile','profile icon','profile picture','profile representation','profile view','representation','senior','silhouette','user','user icon','user representation'),
 	),
 	'electric_bolt' => array(
 		'label'    => 'Electric Bolt',
 		'filePath' => 'electric_bolt.svg',
+		'keywords' => array('alert','battery','bolt','charging','current','danger','dynamic','electric','electric bolt','electric current','electrical','electricity','energy','fast','flash','high voltage','instant','intense','lightning','nest','performance','power','quick','rapid','speed','storm','sudden','thunderbolt','urgent','voltage','warning','weather','zap'),
 	),
 	'elevation' => array(
 		'label'    => 'Elevation',
 		'filePath' => 'elevation.svg',
+		'keywords' => array('above','arrangement','arranging','depth','elevated','fitness','foreground','front','group','grouping','health','hierarchical','hierarchy','hill','hills','incline','inclines','layer','layers','material','materials','mountain','mountains','order','ordering','overlay','overlaying','perspective','raise','shadow','shadows','stack','stacking','surface','surfaces','visual depth','z-index'),
 	),
 	'elevator' => array(
 		'label'    => 'Elevator',
 		'filePath' => 'elevator.svg',
+		'keywords' => array('abstract','access','architecture','arrows','body','building','button','construction','control','destination','direction','down','elevator','floors','human','indicator','indoor','interface','levels','lift','machinery','movement','navigation','people','person','pointer','simplified','symbol','technology','transport','travel','triangles','up','vertical'),
 	),
 	'emergency' => array(
 		'label'    => 'Emergency',
 		'filePath' => 'emergency.svg',
+		'keywords' => array('alarm','alert','assistance','asterisk','attention','bell','clinic','critical','cross','crucial','danger','distress','emergency','first aid','hazard','health','healthcare','heartbeat','help','hospital','important','maps','medical','notification','notify','plus','pulse','safety','security','signal','siren','symbol','urgent','warning'),
 	),
 	'emoji_food_beverage' => array(
 		'label'    => 'Emoji Food Beverage',
 		'filePath' => 'emoji_food_beverage.svg',
+		'keywords' => array('beverage','break','cafe','caffeine','ceramic','coffee','cup','curve','dining','drink','emoji','food','handle','hot drink','kitchen','liquid','morning','mug','plate','refreshments','relax','restaurant','saucer','set','steam','steam lines','tea'),
 	),
 	'emoji_nature' => array(
 		'label'    => 'Emoji Nature',
 		'filePath' => 'emoji_nature.svg',
+		'keywords' => array('animal','bee','botany','branch','bug','daisy','earth','ecology','ecosystem','emoji','environment','environmental','flora','floral','flower','foliage','forestry','garden','gardening','green','growth','insect','ladybug','leaf','leaf symbol','leaves','natural','nature','nature conservation','organic','outdoor','park','petals','plant','spring','sprout','stem','summer','twig'),
 	),
 	'emoji_objects' => array(
 		'label'    => 'Emoji Objects',
 		'filePath' => 'emoji_objects.svg',
+		'keywords' => array('avatar','bulb','cartoon','character','chat','cheerful','circle','communication','creative','emoji','emoticon','expression','face','feeling','happy','idea','joy','light','message','objects','positive','reaction','round','smile','smiley','solution','thinking'),
 	),
 	'emoji_people' => array(
 		'label'    => 'Emoji People',
 		'filePath' => 'emoji_people.svg',
+		'keywords' => array('accounts','arm','assembly','audience','avatars','body','community','contacts','crowd','directory','emoji','employees','figures','friends','gathering','greeting','group','human','individuals','members','membership','multitude','network','outlines','people','person','profile','profiles','representation','roster','silhouettes','social','staff','team','users','waving'),
 	),
 	'enable' => array(
 		'label'    => 'Enable',
 		'filePath' => 'enable.svg',
+		'keywords' => array('alert','arrow','ban','blocked','cancelled','circle','circle and slash','cross','deactive','diagonal line','disable','disabled','down','enable','error','forbidden','inactive','no','not allowed','off','permission denied','pixel','restricted','settings','slash','stop','strike through','turned off','unavailable','warning'),
 	),
 	'energy' => array(
 		'label'    => 'Energy',
 		'filePath' => 'energy.svg',
+		'keywords' => array('alert','battery','bolt','charge','charging','current','danger','electric','electricity','energy','environment','flash','force','generator','green','hazard','high voltage','jolt','light','lightning','low battery','notification','power','power up','shock','spark','speed','strength','surge','thunderbolt','turbine','voltage','warning','windmill','zap'),
 	),
 	'energy_program_saving' => array(
 		'label'    => 'Energy Program Saving',
 		'filePath' => 'energy_program_saving.svg',
+		'keywords' => array('battery','bolt','charge','configuration','cost','efficiency','electric','electrical','electricity','electricity bill','energy','energy saving','grid','lightning','mode','options','plan','power','power saving','preferences','program','program setting','reduce','save','saving','settings','smart home','thunderbolt','utility','zap'),
 	),
 	'engineering' => array(
 		'label'    => 'Engineering',
 		'filePath' => 'engineering.svg',
+		'keywords' => array('adjustment','automation','body','building','cog','cogs','cogwheel','configuration','construction','control','customize','development','engineering','fix','fixing','function','gear','gears','hat','helmet','human','industrial','industry','machinery','maintenance','management','mechanics','operation','options','people','person','process','repair','setting','settings','setup','system','technical','technology','tools','worker'),
 	),
 	'equal' => array(
 		'label'    => 'Equal',
 		'filePath' => 'equal.svg',
+		'keywords' => array('abstract','algebra','answer','arithmetic','balance','calculate','calculation','calculator','comparison','conclusion','count','education','equal','equality','equals','equals sign','equation','equivalent','geometry','horizontal lines','identical','lines','math','mathematical symbol','mathmatical','operation','output','parallel lines','result','same','science','sum','symbol','technical','two lines'),
 	),
 	'error' => array(
 		'label'    => 'Error',
 		'filePath' => 'error.svg',
+		'keywords' => array('!','alert','attention','bug','caution','circle','critical','danger','error','exception','exclamation','failure','important','information','invalid','issue','mark','message','mistake','notification','outline','problem','round','security','status','stop','symbol','system','trouble','validation','warning','wrong'),
 	),
 	'escalator_warning' => array(
 		'label'    => 'Escalator Warning',
 		'filePath' => 'escalator_warning.svg',
+		'keywords' => array('alert','attention','body','broken','building','caution','child','danger','downward movement','escalator','exclamation mark','facility','filled','forbidden','hazard','human','kid','maintenance','mechanical stairs','moving stairs','no entry','notification','out of order','outlined','parent','people','person','prohibited','public transport','restricted','safety','sign','symbol','triangle','upward movement','warning'),
 	),
 	'euro' => array(
 		'label'    => 'Euro',
 		'filePath' => 'euro.svg',
+		'keywords' => array('banking','bill','card','cash','coin','commerce','cost','credit','currency','currency symbol','dollars','economics','euro','europe','european','european currency','euros','exchange','finance','financial symbol','glyph','horizontal lines','international currency','line','monetary','money','money symbol','online','pay','payment','price','shape','shopping','stroke','symbol','trade','value','wealth'),
 	),
 	'event' => array(
 		'label'    => 'Event',
 		'filePath' => 'event.svg',
+		'keywords' => array('add','add event','add invitation','add to calendar','agenda','appointment','booking','calendar','daily','date','day','event','insert invitation','invitation','invite','mark','meeting','month','monthly','new event','new invitation','organizing','planning','plus','range','remember','reminder','reservation','schedule','schedule event','square','time','today','week','weekly'),
 	),
 	'event_available' => array(
 		'label'    => 'Event Available',
 		'filePath' => 'event_available.svg',
+		'keywords' => array('agenda','appointment','approve','availability','availability icon','available','booked','booking','calendar','calendar icon','check','check icon','checkmark','complete','confirmed','confirmed appointment','confirmed event','date','date available','date confirmed','date icon','done','event','event icon','event planning','mark','ok','plan','reminder','schedule','scheduled date','scheduled event','select','tick','time','validate','verified','yes'),
 	),
 	'event_busy' => array(
 		'label'    => 'Event Busy',
 		'filePath' => 'event_busy.svg',
+		'keywords' => array('appointment','blocked','booked','busy','calendar','cancel','clear','close','cross','date','event','exit','fill','full','glyph','holiday','lines','mark','meeting','no','out of office','outlined','remove','schedule','solid','square','stop','stroke','time','time off','unavailable','vacation','x','x mark'),
 	),
 	'event_list' => array(
 		'label'    => 'Event List',
 		'filePath' => 'event_list.svg',
+		'keywords' => array('agenda','appointment','boxes','bullet list','calendar','camerazilla','checkbox','checklist','chronological','date','event list','events','itinerary','lines','list','list item','list of items','list view','lists','meeting','ordered list','plan','reminder','schedule','task','text lines','timeline','to do','unordered list','vertical list'),
 	),
 	'event_repeat' => array(
 		'label'    => 'Event Repeat',
 		'filePath' => 'event_repeat.svg',
+		'keywords' => array('agenda','always','appointment','around','calendar','constant','continuous','cycle','daily','date','day','event','event repeat','frequency','infinite','inprogress','load','loading refresh','loop','meeting','month','monthly','perpetual','planner','recurrence','recurring','redo','renew','repeat','revisit','rotate','schedule','schedule management','task','time','turn','weekly','yearly'),
 	),
 	'event_seat' => array(
 		'label'    => 'Event Seat',
 		'filePath' => 'event_seat.svg',
+		'keywords' => array('allocation','arrangement','assign','assigned','available','booking','chair','choice','cinema','concert','empty','event','furniture','location','occupied','place','plan','position','reservation','row','seat','seating','section','selection','sit','sports','spot','stadium','taken','theater','ticket','venue'),
 	),
 	'event_upcoming' => array(
 		'label'    => 'Event Upcoming',
 		'filePath' => 'event_upcoming.svg',
+		'keywords' => array('agenda','appointment','arrow','booking','calendar','celebration','date','datetime','day','deadline','event','event management','future','grid','month','organizer','planner','planning','rectangle','reminder','reminders','reservation','right','schedule','square','ticketing','time','timeline','timeline events','upcoming','upcoming events','year'),
 	),
 	'exclamation' => array(
 		'label'    => 'Exclamation',
 		'filePath' => 'exclamation.svg',
+		'keywords' => array('!','alert','alert symbol','attention','caution','caution triangle','critical','crucial','danger','error','essential','exclamation','failed','failure','hazard','high','important','indicator','information','information symbol','issue','mark','notice','notification','point','problem','problem triangle','required','sign','symbol','triangle','warning','warning triangle'),
 	),
 	'exercise' => array(
 		'label'    => 'Exercise',
 		'filePath' => 'exercise.svg',
+		'keywords' => array('active','activity','agility','athlete','athletics','body','bodybuilding','calisthenics','center','conditioning','drill','dumbbell','energy','exercise','exercise routine','fit','fitbit','fitness','flexibility','gym','health','hobby','movement','performance','physical activity','places','practice','recreation','regimen','shape','sport','sports','stamina','strength','training','vitality','weights','wellness','workout'),
 	),
 	'exit_to_app' => array(
 		'label'    => 'Exit to App',
 		'filePath' => 'exit_to_app.svg',
+		'keywords' => array('abandon','access','account','app','application','arrow','block','box','close','components','depart','design','door','exit','export','forward','gate','interface','layout','leave','line','log off','logout','mobile','monitor','move','navigate','navigation','out','output','outside','phone','portal','quit','rectangle','right arrow','screen','session','sign out','site','square','tablet','to','ui','user','ux','web','website','window'),
 	),
 	'expand' => array(
 		'label'    => 'Expand',
 		'filePath' => 'expand.svg',
+		'keywords' => array('arrow','arrows','aspect ratio','bigger','compress','content','corner','diagonal','enlarge','expand','four arrows','four directions','frame','full screen','fullscreen','grow','increase','maximize','move','multimedia','open','outward','outward arrows','push','scale','screen','stretch','together','view','view area','window','zoom'),
 	),
 	'experiment' => array(
 		'label'    => 'Experiment',
 		'filePath' => 'experiment.svg',
+		'keywords' => array('analysis','beaker','biology','bottle','bulb','chemical','chemistry','conical','container','curve','discovery','education','experiment','flask','glass','invention','lab','laboratory','learning','liquid','medical','neck','pharmacy','reaction','research','round','science','solution','study','test tube','tube'),
 	),
 	'explore' => array(
 		'label'    => 'Explore',
 		'filePath' => 'explore.svg',
+		'keywords' => array('adventure','browse','compass','curiosity','destination','direction','discover','discovery','east','explore','find','globe','guide','investigate','journey','location','map','maps','marker','navigate','navigation','needle','new','north','path','pin','roam','search','seek','sightseeing','south','travel','uncharted','wander','west','world'),
 	),
 	'explore_nearby' => array(
 		'label'    => 'Explore Nearby',
 		'filePath' => 'explore_nearby.svg',
+		'keywords' => array('adventure','area','around','city','current location','destination','direction','discover','district','explore','find','gps','journey','local','locartion','locate','location','map','marker','navigation','nearby','pin','place','point of interest','proximity','regional','search','spot','street','surroundings','travel','vicinity','wander'),
 	),
 	'explosion' => array(
 		'label'    => 'Explosion',
 		'filePath' => 'explosion.svg',
+		'keywords' => array('atomic','badge','bang','blast','blasts','boom','burst','bursts','comic','decoration','disaster','discount','effect','eight pointed star','emblem','explode','explosion','explosive','flash','geometric','impact','loud','mine','octagram','offer','ornament','polygon','pop','power','promo','sale','shape','shockwave','spark','star','starburst','sticker'),
 	),
 	'extension' => array(
 		'label'    => 'Extension',
 		'filePath' => 'extension.svg',
+		'keywords' => array('addon','app','browser-extension','compatibility','component','connect','connection','extended','extension','feature','fit','game','integration','interlocking','jigsaw','logic','modular','module','piece','plugin','plugin add','problem-solving','puzzle','shape','software','solve','system','tool','utility'),
 	),
 	'eyeglasses_2' => array(
 		'label'    => 'Eyeglasses 2',
 		'filePath' => 'eyeglasses_2.svg',
+		'keywords' => array('accessory','bridge','circle','clear','enlarge','eyeglasses','eyes','fashion','focus','frame','glasses','help','learn','lens','lenses','look','magnify','observe','optical','readability','reading','see','sight','specs','spectacles','study','sunglasses','temple','view','vision','wear','zoom'),
 	),
 	'face' => array(
 		'label'    => 'Face',
 		'filePath' => 'face.svg',
+		'keywords' => array('access','account','authentication','authorized','biometric','biometric scan','emoji','eyes','face','faceid','head','human','identification','identity','lock','log','login','logout','passcode','people','person','personal','portrait','private','profile','protected','recognition','safe','scan','secure','security','social','thumbnail','unlock','user','verify'),
 	),
 	'face_3' => array(
 		'label'    => 'Face 3',
 		'filePath' => 'face_3.svg',
+		'keywords' => array('account','avatar','avatar 3','avatar icon','emoji','eyes','face','features','figure','head','human','lock','log','login','logout','male','man','mouth','nose','people','person','person 3','person icon','portrait','profile','profile 3','profile icon','recognition','security','social','thumbnail','unlock','user','user 3','user icon','young'),
 	),
 	'fact_check' => array(
 		'label'    => 'Fact Check',
 		'filePath' => 'fact_check.svg',
+		'keywords' => array('accuracy','accurate','approval','approve','audit','authentic','authenticity','certification','certify','check','complete','confirm','confirmation','correct','correctness','data','document','done','evidence','fact','fact check','information','list','mark','ok','quality','reliability','reliable','review','select','tick','true','truth','validate','validation','verification','verified','verify','yes'),
 	),
 	'factory' => array(
 		'label'    => 'Factory',
 		'filePath' => 'factory.svg',
+		'keywords' => array('architecture','assembly','automation','building','business','chimney','commerce','construction','development','economy','energy','fabrication','facility','factory','industrial','industry','infrastructure','manufacturing','plant','power','processing','production','smokestack','structure','warehouse'),
 	),
 	'falling' => array(
 		'label'    => 'Falling',
 		'filePath' => 'falling.svg',
+		'keywords' => array('accident','alert','body','caution','collapse','danger','decline','decrease','descending','dive','downward','downward motion','drop','emergency','error','failure','fall','falling','gravity','human','lower','notification','people','person','plummet','rapid decline','reduce','risk','status','steep','stumble','warning'),
 	),
 	'family_group' => array(
 		'label'    => 'Family Group',
 		'filePath' => 'family_group.svg',
+		'keywords' => array('assembly','audience','avatars','circle','circles','cluster','collection','community','connections','family','figures','gathering','group','head','heads','home','house','human','humans','individuals','members','network','people','person','persons','profiles','public','relationships','silhouette','social','team','team members','users'),
 	),
 	'family_history' => array(
 		'label'    => 'Family History',
 		'filePath' => 'family_history.svg',
+		'keywords' => array('ancestors','ancestry','chart','connect','connections','data','descendents','diagram','family','filled','flow','genealogy','generations','graph','group','health','heritage','history','infographic','lineage','outline','past','pedigree','people','record','relationships','roots','solid','stroke','timeline','tree'),
 	),
 	'family_home' => array(
 		'label'    => 'Family Home',
 		'filePath' => 'family_home.svg',
+		'keywords' => array('architecture','basic','building','button','door','dwelling','estate','family','family home','flat','geometric','home','house','lineal','link','navigation','outline','place','property','real','real estate','residence','residential','roof','safety','security','shape','shelter','simple','structure','ui','wall'),
 	),
 	'family_link' => array(
 		'label'    => 'Family Link',
 		'filePath' => 'family_link.svg',
+		'keywords' => array('activity','association','avatars','bond','circle','community','connected','connection','family','family group','family members','game','group','household','kite','kiting','link','linked profiles','linked users','members','network','organization','people','person icons','profile icons','profiles','related','relationship','social','users'),
 	),
 	'family_restroom' => array(
 		'label'    => 'Family Restroom',
 		'filePath' => 'family_restroom.svg',
+		'keywords' => array('accessibility','amenities','baby','bathroom','changing station','child','children','directional','facilities','facility','family','family bathroom','family restroom','family toilet','father','gender','gender neutral bathroom','gender neutral restroom','gender neutral toilet','human','kids','lavatory','men','mother','navigation','parents','people','person','public area','public bathroom','public restroom','public toilet','restroom','services','signage','toilet','wc','women'),
 	),
 	'family_star' => array(
 		'label'    => 'Family Star',
 		'filePath' => 'family_star.svg',
+		'keywords' => array('achievement','ancestry','best','bonds','bonus','bookmark','celestial','child','community','connection','constellation','descendants','emoji','exclusive','face','family','favorite','genealogy','group','highlight','kid','lineage','membership','network','people','perk','preferred','premium','quality','ranking','rate','rating','relationships','relatives','save','smile','social','special','star','team','ties'),
 	),
 	'fast_forward' => array(
 		'label'    => 'Fast Forward',
 		'filePath' => 'fast_forward.svg',
+		'keywords' => array('accelerate','action','advance','arrow','audio','audio visual','button','content','control','direction','double arrow','entertainment','fast','fast forward','forward','media','media control','move forward','music','next','play','playback','player','progress','right arrow','skip','speed','streaming','symbol','time','timeline','tv','ui element','video'),
 	),
 	'fast_rewind' => array(
 		'label'    => 'Fast Rewind',
 		'filePath' => 'fast_rewind.svg',
+		'keywords' => array('accelerate','audio','back','backward','control','double arrows','fast','go back','instant','jump','jump back','left arrows','media','move back','multimedia','music','navigation','play','playback','player','previous','quickly','reverse','rewind','skip','speed','time','transport','tv','video'),
 	),
 	'fastfood' => array(
 		'label'    => 'Fastfood',
 		'filePath' => 'fastfood.svg',
+		'keywords' => array('american food','bun','burger','burger icon','cheeseburger','circle','circle with rectangle','cuisine','delivery','dinner','drink','eat','fast food','fast food icon','fastfood','food','food and drink','food and drink icon','food icon','hamburger','lunch','maps','meal','order food','patty','places','restaurant','restaurant icon','round','sandwich','sesame seeds','snack','takeaway'),
 	),
 	'favorite' => array(
 		'label'    => 'Favorite',
 		'filePath' => 'favorite.svg',
+		'keywords' => array('affection','appreciate','appreciation','bookmark','border','button','collection','data','empty','engagement','favorite','feedback','full','heart','icon','interest','item','like','love','media','object','outline','rating','remember','save','shape','social','solid','status','symbol','toggle','wish list'),
 	),
 	'favorite_filled' => array(
 		'label'    => 'Favorite Filled',
 		'filePath' => 'favorite_filled.svg',
+		'keywords' => array('affection','appreciate','appreciation','bookmark','border','button','collection','data','empty','engagement','favorite','feedback','full','heart','icon','interest','item','like','love','media','object','outline','rating','remember','save','shape','social','solid','status','symbol','toggle','wish list'),
 	),
 	'featured_seasonal_and_gifts' => array(
 		'label'    => 'Featured Seasonal and Gifts',
 		'filePath' => 'featured_seasonal_and_gifts.svg',
+		'keywords' => array('and','anniversary','birthday','bow','box','celebrate','celebration','christmas','commerce','e-commerce','featured','featured item','festive','gift','gift wrapped','gifts','giving','holiday','knot','occasion','present','promotion','retail','ribbon','sale','seasonal','shopping','special offer','store','surprise','tied','wrapped'),
 	),
 	'feedback' => array(
 		'label'    => 'Feedback',
 		'filePath' => 'feedback.svg',
+		'keywords' => array('!','alert','announcement','attention','broadcast','caution','chat','chat bubble','comment','communicate','communication','conversation','danger','delivery failed','element','error','exclamation','fail','failed','feedback','icon','important','mark','megaphone','message','news','notification','public address','send failed','service','sms','sound','speaker','speech','symbol','text message','volume','warning'),
 	),
 	'female' => array(
 		'label'    => 'Female',
 		'filePath' => 'female.svg',
+		'keywords' => array('account','addition','avatar','basic','biological','biological sex','character','circle','cross','female','figure','gender','generic','girl','health','human','identity','individual','lady','medical','medicine','outline','person','plus','profile','representation','silhouette','simple','social','symbol','user','woman','women'),
 	),
 	'fence' => array(
 		'label'    => 'Fence',
 		'filePath' => 'fence.svg',
+		'keywords' => array('backyard','barrier','border','boundaries','boundary','boundary line','construction','defense','demarcation','door','enclosure','entrance','fence','flowers','garden','gate','grass','home','house','landscape','nature','nest','outdoor','outline','outside','perimeter','picket fence','private','property','protection','railing','residential','security','separation','structure','wooden','yard'),
 	),
 	'festival' => array(
 		'label'    => 'Festival',
 		'filePath' => 'festival.svg',
+		'keywords' => array('art','calendar','celebration','circus','community','concert','culture','dance','date','entertainment','event','festival','fun','gathering','happy','holiday','invitation','joy','local','maps','meeting','music','party','performance','places','public','schedule','show','social','special occasion','tent','theatre','ticket','tour','travel'),
 	),
 	'fiber_new' => array(
 		'label'    => 'Fiber New',
 		'filePath' => 'fiber_new.svg',
+		'keywords' => array('alphabet','broadband','cable','character','circle','communication','connection','cutting edge','data','development','digital','dot','fast','fiber','fiber new','font','futuristic','glass','high speed','innovation','internet','letters','media','modern','network','new','optical','progress','signal','speed','symbol','technology','text','transmission','type'),
 	),
 	'file_copy' => array(
 		'label'    => 'File Copy',
 		'filePath' => 'file_copy.svg',
+		'keywords' => array('archive','backup','clone','content','copy','create copy','cut','data','doc','document','duplicate','entry','file','form','information','make a copy','memo','multiple','note','page','paperwork','past','paste','print','record','record book','report','save a copy','sheet','stack','text','transcript','version'),
 	),
 	'filter_alt' => array(
 		'label'    => 'Filter Alt',
 		'filePath' => 'filter_alt.svg',
+		'keywords' => array('adjust','arrange','choose','control','customize','data','edit','filter','find','funnel','icon','information','inverted triangle','line','list','narrow','options','organize','preferences','refine','refinement','search','select','settings','sift','sort','sorting','three lines','tool','triangle'),
 	),
 	'filter_center_focus' => array(
 		'label'    => 'Filter Center Focus',
 		'filePath' => 'filter_center_focus.svg',
+		'keywords' => array('adjust','aiming','alignment','box','calibration','camera','camera settings','center','center focus','corners','crosshair','crosshairs','dot','edit','filter','filter settings','focus','framing','guides','image','lens','lines','optical','perspective','photo','photo editor','photo filter','photography','photography tools','picture','refine','settings','square','targeting','viewfinder'),
 	),
 	'finance' => array(
 		'label'    => 'Finance',
 		'filePath' => 'finance.svg',
+		'keywords' => array('analytics','banking','bar','bars','bill','bills','budget','capital','cash','cash stack','chart','commerce','currency','currency stack','data','diagram','dollar','dollars','earnings','economy','finance','financial','funds','graph','greenback','income','infographic','measure','metrics','money','paper money','payment','payment method','revenue','savings','stack','statistics','tender','tracking','transaction','wad','wealth'),
 	),
 	'finance_mode' => array(
 		'label'    => 'Finance Mode',
 		'filePath' => 'finance_mode.svg',
+		'keywords' => array('analysis','analytics','arrows','business','chart','data','diagram','economy','exchange','finance','financial','graph','growth','increase','investment','line graph','market','performance','progress','report','rise','statistics','stock market','stocks','trading','trend','up','upward','value'),
 	),
 	'fingerprint' => array(
 		'label'    => 'Fingerprint',
 		'filePath' => 'fingerprint.svg',
+		'keywords' => array('access','authentication','authorized','biometric','circles','confirm','curves','data','digit','digital','finger','fingerprint','human','id','identification','identity','lines','log in','oval','personal','print','privacy','reader','scan','security','sign in','swirls','technology','thumbprint','touch id','unique','unlock','verification','verify'),
 	),
 	'fire_extinguisher' => array(
 		'label'    => 'Fire Extinguisher',
 		'filePath' => 'fire_extinguisher.svg',
+		'keywords' => array('alarm','alert','control','cylinder','danger','device','element','emergency','equipment','extinguish','extinguisher','fire','fire extinguisher','flame','graphic','handle','hazard','hose','icon','lever','minimal','nozzle','prevention','protection','rescue','safety','security','simple','symbol','tool','ui','warning','water'),
 	),
 	'fire_hydrant' => array(
 		'label'    => 'Fire Hydrant',
 		'filePath' => 'fire_hydrant.svg',
+		'keywords' => array('911','access','city','connection','department','emergency','equipment','fire','fire hydrant','firefighter','fixture','flame','hot','hydrant','industrial','infrastructure','location','municipal','outdoor','outlet','pipe','plumbing','point','public','rescue','safety','service','spigot','street','supply','utility','valve','water'),
 	),
 	'fire_truck' => array(
 		'label'    => 'Fire Truck',
 		'filePath' => 'fire_truck.svg',
+		'keywords' => array('accident','aid','alarm','alert','automotive','danger','emergency','emergency services','emergency vehicle','fire and rescue','fire department','fire engine','fire truck','firefighting','help','hose','ladder','rescue','response','safety','security','service','siren','transport','transport icon','transportation','truck','vehicle','vehicle icon','warning'),
 	),
 	'fitness_center' => array(
 		'label'    => 'Fitness Center',
 		'filePath' => 'fitness_center.svg',
+		'keywords' => array('active','athlete','athletics','barbell','bodybuilding','center','dumbbell','exercise','fitness','fitness center','fitness club','gym','gym class','gym equipment','health','health club','hobby','lifting','muscle','personal training','physical activity','places','sport','strength','training','training equipment','weightlifting','weights','workout','workout center'),
 	),
 	'flag' => array(
 		'label'    => 'Flag',
 		'filePath' => 'flag.svg',
+		'keywords' => array('achievement','banner','bookmark','border','country','destination','emoji','empty','flag','flags','goal','highlight','indicator','label','landmark','location','mark','marker','milepost','milestone','nation','national','notice','outline','pennant','pin','place','pole','report','save','signal','social','standard','start','territory','unfilled','world'),
 	),
 	'flag_2' => array(
 		'label'    => 'Flag 2',
 		'filePath' => 'flag_2.svg',
+		'keywords' => array('achievement','alert','basic','country','destination','emoji','finish line','flag','flags','goal','graphic','icon','landmark','location','mark','marker','milepost','milestone','nation','notice','notify','outline','pennant','pin','place','pole','report','representation','save','shape','simple','social','start','symbol','victory','warning','world'),
 	),
 	'flare' => array(
 		'label'    => 'Flare',
 		'filePath' => 'flare.svg',
+		'keywords' => array('blast','bright','burst','burst of light','camera','edit','editing','effect','flare','flash','gleam','glint','glow','highlight','illumination','image','images','lens flare','light','optical','optical effect','photography','picture','pictures','ray of light','shimmer','shine','sparkle','special effect','star','sun','visual effect'),
 	),
 	'flash_on' => array(
 		'label'    => 'Flash on',
 		'filePath' => 'flash_on.svg',
+		'keywords' => array('activate','alert','bolt','bright','camera','camera flash','danger','disabled','electric','electricity','enabled','energy','fast','flash','glow','illuminate','indication','instant','light','lighting','lightning','notification','off','on','photo','photo flash','photography','power','shine','slash','status','thunder','thunderbolt','toggle','turn on','warning'),
 	),
 	'flashlight_on' => array(
 		'label'    => 'Flashlight on',
 		'filePath' => 'flashlight_on.svg',
+		'keywords' => array('activated','beam','bright','button','camping','circle','cone of light','conical','disabled','discovery','emergency','enabled','flash','flashlight','guidance','handheld','handle','illuminated','illumination','light','navigation','off','on','outdoor','portable','ray','round','shine','slash','spotlight','torch','visibility'),
 	),
 	'flight' => array(
 		'label'    => 'Flight',
 		'filePath' => 'flight.svg',
+		'keywords' => array('air','air travel','aircraft','airplane','airplanes','airport','arrival','arrow','departure','direction','flight','flight mode','flights','fly','flying','flying mode','forward','icon','jet','mode','move','navigation','on','plane','planes','point','settings','signal','silhouette','sky','speed','symbol','transport','transportation','travel','trip','vehicle'),
 	),
 	'floor' => array(
 		'label'    => 'Floor',
 		'filePath' => 'floor.svg',
+		'keywords' => array('abstract','base','boundary','divider','fitbit','floor','geometric','ground','horizontal','horizontal rule','level','line','line icon','linear','measure','minimal','plain','ruler','separation','simple','single line','staircase','stairs','steps','thin line'),
 	),
 	'flowchart' => array(
 		'label'    => 'Flowchart',
 		'filePath' => 'flowchart.svg',
+		'keywords' => array('account','analysis','analytics','arrangement','branches','chart','concept','connect','connection','data','diagram','flow','flowchart','graph','hierarchy','idea','infographic','layout','lines','links','logic','mapping','measure','metrics','network','nodes','organization','planning','process','rectangles','sequence','square','squares','stages','statistics','steps','structure','system','tracking','tree','visual','workflow'),
 	),
 	'flower' => array(
 		'label'    => 'Flower',
 		'filePath' => 'flower.svg',
+		'keywords' => array('RIP','burial','casket','closure','coffin','commemoration','dead','death','deceased','end','final','flower','flowers','funeral','garden','goodbye','grave','health','icon','loss','marker','memorial','memory','mourning','object','passing','rest in peace','shape','sign','silhouette','symbol','tombstone','yard'),
 	),
 	'folded_hands' => array(
 		'label'    => 'Folded Hands',
 		'filePath' => 'folded_hands.svg',
+		'keywords' => array('blessing','blessings','charity','faith','folded','gesture','gratitude','hand','hands','hands together','help','hope','kindness','meditate','meditation','peace','pleading','please','pray','prayer','praying hands','religion','solidarity','spiritual','spirituality','support','thank you','thanks','unity','worship'),
 	),
 	'folder' => array(
 		'label'    => 'Folder',
 		'filePath' => 'folder.svg',
+		'keywords' => array('administration','archive','browse','business','category','collection','computer','container','data','directory','doc','document','drive','explore','file','file system','folder','folders','group','hierarchy','manage','office','open','organize','portfolio','project','record','save','sheet','slide','storage','structure','system','tab','work'),
 	),
 	'folder_check' => array(
 		'label'    => 'Folder Check',
 		'filePath' => 'folder_check.svg',
+		'keywords' => array('accepted','accurate','approved','archive','check','complete','confirm','confirmation','confirmed','correct','data','directory','doc','document','done','drive','enter','file','finished','folder','folders','mark','marked','ok','okay','processed','saved','select','sheet','slide','status','storage','stored','success','tick','validated','verified','verify','yes'),
 	),
 	'folder_open' => array(
 		'label'    => 'Folder Open',
 		'filePath' => 'folder_open.svg',
+		'keywords' => array('access','archive','browse','collection','computer','container','content','data','directory','doc','document','drive','expand','explore','file','file management','folder','folders','hierarchy','information','locate','navigation','open','organization','organize','project','retrieve','reveal','save','sheet','slide','storage','system','tab','view'),
 	),
 	'follow_the_signs' => array(
 		'label'    => 'Follow The Signs',
 		'filePath' => 'follow_the_signs.svg',
+		'keywords' => array('arrow','body','crossroads','destination','direction','directional','follow','forward','guidance','guide','highway','human','indication','junction','left','line','location','navigate','next','path','people','person','point','pointer','right','road','road sign','route','signal','signpost','signs','social','street','street sign','the','travel','turn','turn indicator','up'),
 	),
 	'footprint' => array(
 		'label'    => 'Footprint',
 		'filePath' => 'footprint.svg',
+		'keywords' => array('animal','animal track','bare foot','direction','evidence','explore','feet','foot','footmark','footprint','footprints','footstep','footsteps','ground','hiking','human footprint','impression','indicator','journey','movement','nature','outdoors','path','paw print','progress','shoe','shoe print','sign','sole','step','trace','track','trail','travel','trekking','walking','wildlife'),
 	),
 	'forest' => array(
 		'label'    => 'Forest',
 		'filePath' => 'forest.svg',
+		'keywords' => array('abstract','adventure','destination','discovery','earth','eco','environment','exploration','flora','forest','green','growth','jungle','landscape','life','location','map','marker','natural','nature','navigation','outdoor','park','pin','plant','plantation','plants','preserve','travel','trees','wilderness','woodland','woods'),
 	),
 	'fork_left' => array(
 		'label'    => 'Fork Left',
 		'filePath' => 'fork_left.svg',
+		'keywords' => array('alternative','arrow','arrows','branch left','branching path','choice','decision','deviation','direction','directional','directions','diverge','divide','fork','fork left','junction','left','left turn','map','maps','navigation','options','path','pathway','road','road sign','route','sidetrack','sign','split left','traffic','travel','turn','veer'),
 	),
 	'fork_right' => array(
 		'label'    => 'Fork Right',
 		'filePath' => 'fork_right.svg',
+		'keywords' => array('arrow','arrow right','arrows','branch right','curve right','direction','direction right','directions','diverge right','divide right','drive right','fork','fork right','journey right','junction right','maps','merge right','movement right','navigate right','navigation','path','path right','right','right bend','right side','right turn','rightward','route','route right','side right','sign','split right','traffic','travel','travel right','turn right'),
 	),
 	'fork_spoon' => array(
 		'label'    => 'Fork Spoon',
 		'filePath' => 'fork_spoon.svg',
+		'keywords' => array('breakfast','brunch','cafe','cafeteria','catering','cooking','cutlery','diner','dining','dinner','dish','eat','eating','eating utensil','food','food icon','fork','kitchen','knife','local','lunch','meal','menu','restaurant','restaurant icon','serve','silverware','spoon','tableware','utensil','utensils'),
 	),
 	'forklift' => array(
 		'label'    => 'Forklift',
 		'filePath' => 'forklift.svg',
+		'keywords' => array('automotive','cargo','carry','construction','delivery','equipment','factory','forklift','freight','handling','heavy','heavy duty','industrial','industry','inventory','lift','line','logistics','machine','machinery','manufactory','manufacturing','materials','moving','shipping','solid','square','storage','supply','transport','transport vehicle','truck','vehicle','warehouse'),
 	),
 	'format_paint' => array(
 		'label'    => 'Format Paint',
 		'filePath' => 'format_paint.svg',
+		'keywords' => array('adjust','adjustment','art','artist','brush','bucket','color','coloring','creative','creativity','decorate','decoration','design','doc','drawing','edit','editing','editor','fill','fill color','format','formatting','hue','paint','paint bucket','painting','palette','roller','shade','sheet','spreadsheet','style','text','tint','tools','type','writing'),
 	),
 	'format_quote' => array(
 		'label'    => 'Format Quote',
 		'filePath' => 'format_quote.svg',
+		'keywords' => array('block quote','citation','citation format','closing quote','comment','content','dialogue','doc','document','double quotes','edit','editing','editor','editorial','format','format quote','opening quote','paragraph','punctuation','quotation','quotation mark','quote','quote marks','quote symbol','reference','sheet','speech','spreadsheet','text','text formatting','type','typography','writing'),
 	),
 	'fort' => array(
 		'label'    => 'Fort',
 		'filePath' => 'fort.svg',
+		'keywords' => array('ancient','architecture','battlements','building','castle','defense','dwelling','fort','fortress','graphic','historical','house','icon','kingdom','landmark','mansion','medieval','military','monument','outline','palace','property','protection','real estate','royalty','security','shape','stronghold','structure','symbol','tower','walls'),
 	),
 	'forum' => array(
 		'label'    => 'Forum',
 		'filePath' => 'forum.svg',
+		'keywords' => array('answers','bubble','chat','comment','comments','communicate','communication','communication bubble','community','conversation','debate','dialogue','discussion','empty','feedback','forum','help','hub','message','online chat','outline','qa','question_answer','questions','rectangle','speaking','speech','speech balloon','speech bubble','support','tail','talk','talk bubble','talking','thinking','thought'),
 	),
 	'forward' => array(
 		'label'    => 'Forward',
 		'filePath' => 'forward.svg',
+		'keywords' => array('arrow','communication','content sharing','forward','forward icon','google plus','google plus share','mail','message','playback','reshare','reshare icon','right','right arrow','send','send icon','send to','sent','share','share arrow','share content','share icon','share link','share post','share to','share with','shortcut','social icon','social media','social share'),
 	),
 	'foundation' => array(
 		'label'    => 'Foundation',
 		'filePath' => 'foundation.svg',
+		'keywords' => array('architectural element','architecture','base','base icon','basis','beginning','building','building block','column','construction','construction icon','core','development','essential','establishing','estate','foundation','fundamental','ground','home','house','pillar','progress','property','real','real estate','residential','root','solid','stable','start','structure','support'),
 	),
 	'fragrance' => array(
 		'label'    => 'Fragrance',
 		'filePath' => 'fragrance.svg',
+		'keywords' => array('aroma','atomiser','beauty','body spray','bottle','cologne','container','cosmetic','eau de parfum','essence','fluid','fragrance','fragrance spray','hygiene','item','liquid','mist','object','odor','perfume','perfume bottle','personal care','product','scent','shopping','smell','spray'),
 	),
 	'free_cancellation' => array(
 		'label'    => 'Free Cancellation',
 		'filePath' => 'free_cancellation.svg',
+		'keywords' => array('abort','approve','back out','block','calendar','cancel','cancellation','check','clear','close','complete','cross','date','day','delete','denied','discard','done','error','event','exit','forbidden','free','invalid','mark','month','negative','no','ok','override','prohibition','refusal','reject','remove','restriction','revoke','schedule','select','stop','tick','unavailable','undo','validate','verified','void','wrong','x','x mark','yes'),
 	),
 	'front_hand' => array(
 		'label'    => 'Front Hand',
 		'filePath' => 'front_hand.svg',
+		'keywords' => array('accessibility','alert','anatomy','body part','communication','control','cursor','fingers','five','front','gesture','greeting','hand','hello','high five','human','interaction','limb','open hand','outstretched hand','palm','point','pointer','recognition','selection','stop','symbol','touch','warning','wave'),
 	),
 	'front_loader' => array(
 		'label'    => 'Front Loader',
 		'filePath' => 'front_loader.svg',
+		'keywords' => array('bucket loader','building','carry','construction','construction vehicle','digger','digger truck','earth moving','earthmoving','engineering','equipment icon','excavator','factory','farming','front loader','heavy duty','heavy equipment','industrial','industrial equipment','land development','large vehicle','load','loader','machinery','machinery symbol','manufactory','shovel loader','supply','tractor','transportation','truck','utility vehicle','vehicle','work machine','work vehicle'),
 	),
 	'fullscreen' => array(
 		'label'    => 'Fullscreen',
 		'filePath' => 'fullscreen.svg',
+		'keywords' => array('adjust','app','application','aspect ratio','big','cinema mode','components','display','enlarge','expand','extend','frame','full','full screen','fullscreen','immersive','interface','magnify','maximize','media','mode','monitor','picture','player','presentation','scale','screen','site','size','stretch','toggle','ui','ux','video','view','web','website','wide','window','zoom'),
 	),
 	'garage_door' => array(
 		'label'    => 'Garage Door',
 		'filePath' => 'garage_door.svg',
+		'keywords' => array('access','automation','building','car','close','control','door','dwelling','entry','exit','garage','gate','home','house','open','overhead','panel','property','rectangle','remote','residential','safety','secure','security','smart home','storage','structure','system','truck','vehicle'),
 	),
 	'garden_cart' => array(
 		'label'    => 'Garden Cart',
 		'filePath' => 'garden_cart.svg',
+		'keywords' => array('agriculture','building','cart','construction','dirt','equipment','farming','garden','garden cart','gardening','hauling','heavy duty','landscaping','manual labor','materials','moving','nature','outdoor equipment','outdoors','plants','soil','supplies','tool','transportation','transportation device','utility','wheelbarrow','work','yard'),
 	),
 	'gate' => array(
 		'label'    => 'Gate',
 		'filePath' => 'gate.svg',
+		'keywords' => array('access','allow','architecture','backyard','barrier','boundaries','boundary','building','close','connection','door','doorway','entrance','entry','exit','fence','flowers','garden','gate','grass','home','house','land','lock','nature','nest','open','opening','outdoor','outside','passage','path','perimeter','portal','property','protection','restrict','security','structure','threshold','transition','unlock','way','yard'),
 	),
 	'gavel' => array(
 		'label'    => 'Gavel',
 		'filePath' => 'gavel.svg',
+		'keywords' => array('agreement','attorney','auction','authority','command','contract','court','courtroom','decision','document','formal','gavel','government','hammer','judge','judgment','judgment call','judiciary','justice','law','lawyer','legal','legal proceedings','legislation','mallet','official','order','police','rule','rules','terms','trial','verdict','wood','wood object'),
 	),
 	'genetics' => array(
 		'label'    => 'Genetics',
 		'filePath' => 'genetics.svg',
+		'keywords' => array('analysis','biology','biotechnology','chain','chromosome','code','connection','data','dna','double helix','evolution','gene','genetic','genetic code','genetics','health','helix','hereditary','human','life','link','medical','medicine','molecule','research','science','science icon','spiral','strand','structure','symbol','test'),
 	),
 	'genres' => array(
 		'label'    => 'Genres',
 		'filePath' => 'genres.svg',
+		'keywords' => array('audio','button','category','choose','circle','classification','control','element','entertainment','filter','genre','genres','glyph','graphic','interface','list','media','melody','music','musical','note','option','play','player','selection','shape','song','songs','sort','sound','symbol','themes','tune'),
 	),
 	'gesture' => array(
 		'label'    => 'Gesture',
 		'filePath' => 'gesture.svg',
+		'keywords' => array('activate','arrow','click','control','cursor','diagonal','direction','doodle','down','drag','draw','drawing','engage','finger','flow','gesture','gestures','hand','interaction','left','line','manipulate','motion','movement','navigate','path','pointer','right','scribble','select','string','swipe','tap','thread','touch','trail','up'),
 	),
 	'girl' => array(
 		'label'    => 'Girl',
 		'filePath' => 'girl.svg',
+		'keywords' => array('account','avatar','body','character','female','feminine','figure','gender','girl','graphic','head','human','icon','identity','individual','lady','member','outline','people','person','portrait','profile','shoulders','silhouette','social','symbol','user','woman','women','young'),
 	),
 	'gite' => array(
 		'label'    => 'Gite',
 		'filePath' => 'gite.svg',
+		'keywords' => array('architecture','automation','branch','changes','code','collaboration','commit','deployment','developer','development','estate','fork','git','gite','history','home','hostel','hosting','house','integration','local','maps','merge','open source','pipeline','place','programming','project','pull request','real','remote','repository','repository manager','residence','residential','software','source code','stay','tracking','traveling','update','version control','workflow'),
 	),
 	'globe' => array(
 		'label'    => 'Globe',
 		'filePath' => 'globe.svg',
+		'keywords' => array('circle','connection','coordinate','destination','discover','domain','earth','explore','geography','global','globe','international','internet','language','lines','location','map','meridians','navigation','network','online','orbit','parallels','planet','region','sphere','translation','travel','website','world','worldwide','www'),
 	),
 	'golf_course' => array(
 		'label'    => 'Golf Course',
 		'filePath' => 'golf_course.svg',
+		'keywords' => array('activity','area','athlete','athletic','ball','club','course','entertainment','fairway','field','flag','game','golf','golf course','golfer','golfing','green','grounds','hobby','hole','landscape','leisure','location','map','navigation','outdoor','park','pin','places','putt','recreation','sport','sports','tee'),
 	),
 	'gondola_lift' => array(
 		'label'    => 'Gondola Lift',
 		'filePath' => 'gondola_lift.svg',
+		'keywords' => array('adventure','aerial tramway','air','ascent','automobile','cabin','cable car','car','cars','direction','elevation','gondola','hanging','incline','journey','lift','line','maps','mountain','moving','outdoor','passengers','public','rail','railway','resort','ropeway','ski','ski lift','sky','snow','subway','tourism','train','tram','transit','transportation','travel','trolley','urban transit','vehicle','winter'),
 	),
 	'graph_1' => array(
 		'label'    => 'Graph 1',
 		'filePath' => 'graph_1.svg',
+		'keywords' => array('analysis','analytics','business','chart','connect','data','diagram','financial','gain','graph','growth','hub','improve','increase','infographic','information','level','level up','line','line graph','measure','metric','model','nodes','performance','progress','report','research','results','rise','score','statistics','stock','trend','up'),
 	),
 	'graph_2' => array(
 		'label'    => 'Graph 2',
 		'filePath' => 'graph_2.svg',
+		'keywords' => array('analysis','analytics','assessment','bar chart','bars','business','chart','comparison','connect','data','diagram','economic','evaluation','figures','finance','financial','graph','growth','hub','infographic','information','measurement','metrics','model','nodes','numbers','performance','progress','report','representation','results','statistics','summary','trend','visualization'),
 	),
 	'graph_3' => array(
 		'label'    => 'Graph 3',
 		'filePath' => 'graph_3.svg',
+		'keywords' => array('analysis','analytics','bar chart','bars','business','chart','columns','connect','dashboard','data','diagram','economics','finance','graph','growth','hub','increase','infographic','metrics','model','nodes','progress','rectangular','rectangular shape','report','statistics','three bars','three columns','trend','vertical bars','vertical columns','visualization'),
 	),
 	'graph_4' => array(
 		'label'    => 'Graph 4',
 		'filePath' => 'graph_4.svg',
+		'keywords' => array('analysis','analytics','bar chart','bars','business','chart','columns','comparison','connect','data','diagram','evaluation','graph','growth','histogram','hub','infographic','information','insights','measurement','metrics','model','nodes','performance','presentation','progress','report','research','results','statistics','survey','trend','visualization'),
 	),
 	'graph_5' => array(
 		'label'    => 'Graph 5',
 		'filePath' => 'graph_5.svg',
+		'keywords' => array('analysis','analytics','bar chart','bars','business','chart','comparison','connect','data','diagram','finance','graph','growth','hub','increase','infographic','information','measurement','metrics','model','nodes','performance','progress','rectangular','report','results','statistics','trends','vertical','visualization'),
 	),
 	'graph_6' => array(
 		'label'    => 'Graph 6',
 		'filePath' => 'graph_6.svg',
+		'keywords' => array('analysis','analytics','bar chart','bar graph','bars','business','chart','connect','data','decline','diagram','finance','graph','growth','hub','infographic','metrics','model','nodes','performance','progress','rectangle','rectangles','report','results','statistics','trend','vertical bars','visualization'),
 	),
 	'graph_7' => array(
 		'label'    => 'Graph 7',
 		'filePath' => 'graph_7.svg',
+		'keywords' => array('analysis','analytics','business','chart','connect','data','data representation','data tracking','diagram','economy','evaluation','finance','graph','growth','hub','infographic','information','line graph','line plot','measurement','metrics','model','monitoring','nodes','outcome','performance','presentation','progress','report','results','statistics','tracking','trend','upward trend','visualization'),
 	),
 	'graph_8' => array(
 		'label'    => 'Graph 8',
 		'filePath' => 'graph_8.svg',
+		'keywords' => array('analysis','analytics','area graph','business','chart','connect','curve','data','decline','decrease','diagram','finance','graph','growth','hub','increase','infographic','information','line graph','measurement','metrics','model','nodes','peak','performance','progress','report','statistics','trend','valley','visual','visualization'),
 	),
 	'graphic_eq' => array(
 		'label'    => 'Graphic Eq',
 		'filePath' => 'graphic_eq.svg',
+		'keywords' => array('audio','audio analysis','audio control','audio customization','audio effect','audio icon','audio mixer','audio settings','audio spectrum','audio tuning','audio visualization','bar graph','detect','detection','eq','equalization','equalizer','equalizer bars','frequency bands','graphic','graphic equalizer','media player','music','music icon','music player','music settings','noise','recording','sound','sound adjustment','sound analysis','sound customization','sound effect','sound icon','sound levels','sound mixer','sound tuning','sound waves','vertical bars','voice','volume control'),
 	),
 	'grid_4x4' => array(
 		'label'    => 'Grid 4x4',
 		'filePath' => 'grid_4x4.svg',
+		'keywords' => array('4','4x4','arrangement','block','by','cells','collection','columns','component','data','design','display','distribution','element','formatting','four by four','grid','grouping','layout','lines','matrix','order','organization','pattern','rows','section','segment','space','squares','structure','system','table','unit','view'),
 	),
 	'grid_view' => array(
 		'label'    => 'Grid View',
 		'filePath' => 'grid_view.svg',
+		'keywords' => array('app','application square','arrangement','block layout','blocks','boxes','components','content','dashboard','data display','design','display','elements','grid','grid layout','grid view','information display','interface','items','layout','matrix','multiple items','organization','organize','organized','pattern','screen','site','square grid','squares','structure','structured','system','tile view','tiles','ui','ux','view','visual display','web','website','window'),
 	),
 	'grocery' => array(
 		'label'    => 'Grocery',
 		'filePath' => 'grocery.svg',
+		'keywords' => array('apple','beverage','bottle','circle','dairy','delivery','diet','drink','e-commerce','food','fresh','fruit','groceries','grocery','healthy','ingredients','jar','leaf','market','milk','nutrition','organic','produce','purchase','retail','shopping','store','supermarket'),
 	),
 	'group' => array(
 		'label'    => 'Group',
 		'filePath' => 'group.svg',
+		'keywords' => array('accounts','administration','audience','basic','committee','community','contacts','crowd','directory','employees','face','family','figures','friends','group','heads','humans','list','management','members','network','outline','people','persons','profile','profiles','roster','shape','silhouettes','simple','social','staff','team','users'),
 	),
 	'group_add' => array(
 		'label'    => 'Group Add',
 		'filePath' => 'group_add.svg',
+		'keywords' => array('accounts','add','add friend','add member','add user','avatar','circle','collaborate','collective','committee','contact','face','family','friend','friends','group','human','humans','inclusion','increase','invite','join','member','membership','more','network','new','people','person','persons','plus','profile','profiles','roster','silhouette','social','team','user profile','users'),
 	),
 	'group_search' => array(
 		'label'    => 'Group Search',
 		'filePath' => 'group_search.svg',
+		'keywords' => array('account','avatar','discovery','explore','face','find','find group','find members','find people','find team','form element','glass','group icon','group search','human','input field','locate','locate group','locate members','locate team','look','magnify','magnifying','magnifying glass','people','person','profile','search','search bar','search box','search groups','search members','search people','search team','team search','text input','user'),
 	),
 	'group_work' => array(
 		'label'    => 'Group Work',
 		'filePath' => 'group_work.svg',
+		'keywords' => array('alliance','assembly','association','avatars','business','circular','collaboration','collective','community','congregation','crowd','employees','figures','gathering','group','huddle','members','network','organization','oval','partnership','people','profiles','round','silhouettes','social','staff','team','teamwork','together','users','work'),
 	),
 	'groups' => array(
 		'label'    => 'Groups',
 		'filePath' => 'groups.svg',
+		'keywords' => array('audience','avatars','body','club','collaboration','collective','community','connected','crowd','figures','gathering','graphic','groups','human','icon','joined','many','meeting','members','multiple','network','outline','participants','people','person','profiles','shape','silhouettes','social','solid','symbol','team','teams','together','ui','users'),
 	),
 	'guardian' => array(
 		'label'    => 'Guardian',
 		'filePath' => 'guardian.svg',
+		'keywords' => array('access','aegis','alert','ancient','armor','barrier','body','boundary','bulwark','confidential','custodian','defense','emblem','graphic','guard','guardian','human','icon','medieval','military','navigation','outline','parental','parental control','parents','people','person','private','profile','protection','safe','secure','security','shape','shield','silhouette','status','supervised','supervisor','symbol','ui element','user','warning'),
 	),
 	'hail' => array(
 		'label'    => 'Hail',
 		'filePath' => 'hail.svg',
+		'keywords' => array('alert','bad weather','body','circles','climate','cold','dots','environment','forecast','frozen','hail','human','ice','meteorology','natural disaster','nature','people','person','pick','precipitation','public','rain','severe weather','sky','sleet','snow','stop','storm','taxi','transportation','warning','weather','weather forecast','winter'),
 	),
 	'hand_gesture' => array(
 		'label'    => 'Hand Gesture',
 		'filePath' => 'hand_gesture.svg',
+		'keywords' => array('action','body','command','communication','control','fingers','five fingers','flat hand','gesture','gesture recognition','hand','hand shape','hand sign','hand symbol','high five','human body','input','interaction','open hand','palm','permission','pointing','signal','stop','symbol','touch','wave'),
 	),
 	'hand_meal' => array(
 		'label'    => 'Hand Meal',
 		'filePath' => 'hand_meal.svg',
+		'keywords' => array('assistance','breakfast','care','charity','community','cuisine','dining','dinner','dish','eating','fingers','food','fork','gesture','give','hand','hands','help','human','lunch','meal','nourish','nutrition','offering','palm','plate','portion','restaurant','serve','server','serving','sharing','spoon','support','sustenance','volunteer','waiter'),
 	),
 	'hand_package' => array(
 		'label'    => 'Hand Package',
 		'filePath' => 'hand_package.svg',
+		'keywords' => array('box','carry','carrying','courier','delivery','delivery service','e-commerce','fingers','gesture','gift','give','giving','grab','hand','hand over','hands','holding','logistics','mail','online shopping','open box','order','package','pickup','present','purchase','receive','receive package','receiving','shipping','unbox','unboxing'),
 	),
 	'handshake' => array(
 		'label'    => 'Handshake',
 		'filePath' => 'handshake.svg',
+		'keywords' => array('accord','agreement','alliance','business','collaboration','connection','contract','cooperation','deal','glyph','greeting','hand','hands','handshake','joining hands','line icon','meeting','negotiation','outline','partnership','pictogram','relationship','shake','solidarity','support','trust','two hands','unity','welcome'),
 	),
 	'handyman' => array(
 		'label'    => 'Handyman',
 		'filePath' => 'handyman.svg',
+		'keywords' => array('adjust','build','builder','cog','configuration','construction','craftsman','customize','engineering','equipment','fix','gear','hammer','handyman','job','maintenance','mechanic','options','preferences','professional','repair','screw','screwdriver','service','settings','spanner','toolbox','tools','utility','work','workshop','wrench'),
 	),
 	'hangout_video' => array(
 		'label'    => 'Hangout Video',
 		'filePath' => 'hangout_video.svg',
+		'keywords' => array('broadcasting','call','camera','chat','communication','conference','connection','digital','display','film','filming','google','hangout','image','interaction','link','live','media','meeting','motion','multimedia','network','online','picture','recording','rectangle','screen','social','stream','talk','technology','video','videography','view','virtual','visual','webcam'),
 	),
 	'hardware' => array(
 		'label'    => 'Hardware',
 		'filePath' => 'hardware.svg',
+		'keywords' => array('adjust','administration','break','circle','cog','configuration','construction','control','customize','engine','engineering','gear','hammer','hardware','industrial','machinery','management','mechanical','mechanism','nail','options','parameters','personalize','preferences','repair','rotate','settings','setup','sharp','system','technical','technology','tool','tools','turn','wheel'),
 	),
 	'head_mounted_device' => array(
 		'label'    => 'Head Mounted Device',
 		'filePath' => 'head_mounted_device.svg',
+		'keywords' => array('3d','accessory','ar','augmented','augmented reality','daydream','device','digital','display','electronics','entertainment','equipment','future','futuristic','gadget','gaming','goggles','hardware','head mounted display','headset','hmd','immersive','mask','metaverse','mixed reality','mr','screen','simulation','technology','view','virtual reality','vr'),
 	),
 	'headphones' => array(
 		'label'    => 'Headphones',
 		'filePath' => 'headphones.svg',
+		'keywords' => array('accessory','audio','audio device','audio equipment','call','communication','device','ear','ear cups','earphone','electronics','entertainment','equipment','gaming','headband','headphones','headphones icon','headset','headset icon','listen','listening','listening device','multimedia','music','over ear','sound','sound device','stereo','support','technology','virtual reality'),
 	),
 	'headset_mic' => array(
 		'label'    => 'Headset Mic',
 		'filePath' => 'headset_mic.svg',
+		'keywords' => array('accessory','audio','audio device','band','boom mic','call','chat','communication','device','double earpiece','ear','earphone','earpieces','entertainment','gadget','headphones','headset','listen','listen and talk','mic','microphone','music','podcast','record','sound','speak','speak and listen','talk','technology','telecommunication','voice'),
 	),
 	'healing' => array(
 		'label'    => 'Healing',
 		'filePath' => 'healing.svg',
+		'keywords' => array('aid','band-aid','bandage','clinic','cross','cure','doctor','edit','editing','emergency','first aid','fix','gauze','healing','health','health care','health kit','healthcare','hospital','image','injury','medical','medical supplies','medicine','nurse','patient','pharmacy','plaster','recovery','remedy','treatment','wellness','wound'),
 	),
 	'health_and_beauty' => array(
 		'label'    => 'Health and Beauty',
 		'filePath' => 'health_and_beauty.svg',
+		'keywords' => array('and','beauty','cardiology','care','clinic','comb','cosmetic','doctors','emergency','fitness','hair','health','health check','health data','health monitoring','health status','healthcare','heart with pulse','heartbeat','hospital','lifeline','makeup','medical','medical services','medical symbol','medicine','nail','patient care','polish','pulse','relaxation','self','self care','spa','vital signs','well-being','wellness'),
 	),
 	'health_and_safety' => array(
 		'label'    => 'Health and Safety',
 		'filePath' => 'health_and_safety.svg',
+		'keywords' => array('+','add','aid','and','care','certified','cross','cross symbol','defense','guard','health','health shield','health symbol','healthcare','home','immune','medical','medical shield','medical symbol','medicare','nest','plus','preventative','privacy','private','protect','protected','protection','reliable','safe','safeguard','safety','safety shield','safety symbol','secure','security','shield','shield symbol','symbol','trust','verified','wellness'),
 	),
 	'health_cross' => array(
 		'label'    => 'Health Cross',
 		'filePath' => 'health_cross.svg',
+		'keywords' => array('+','add','aid','aid symbol','assistance','care','clinic','cross','cure','emergency','emergency symbol','first aid','health','health symbol','healthcare','help','hospital','medic','medical','medical cross','pharmacy','plus','recovery','shape','symbol','treatment','wellbeing','wellness'),
 	),
 	'hearing' => array(
 		'label'    => 'Hearing',
 		'filePath' => 'hearing.svg',
+		'keywords' => array('abstract','accessibility','accessible','acoustic','aids','assistance','audio','body','communication','concept','disability','ear','frequency','handicap','health','hearing','hearing aids','help','human','impaired','language','listen','listen in','medical','mono','noise','outline','sensory','shape','sound','symbol','understanding','volume','waves'),
 	),
 	'hearing_disabled' => array(
 		'label'    => 'Hearing Disabled',
 		'filePath' => 'hearing_disabled.svg',
+		'keywords' => array('access','accessibility','accessible','aid','assist','assistance','audio','circle','communication','deaf','diagonal line','disability','disabled','ear','enabled','handicap','hard of hearing','health','hearing','hearing disabled','hearing impairment','help','impaired','line','listen','medical','mute','off','on','profile','prohibited','silent','slash','sound','special needs','status','symbol','user','volume'),
 	),
 	'heart_broken' => array(
 		'label'    => 'Heart Broken',
 		'filePath' => 'heart_broken.svg',
+		'keywords' => array('bad review','break','broken','broken heart','core','crush','delete','dislike','emotion','favorite','favourite','health','heart','like','love','not liked','not loved','nucleus','outline','rejected','relationship','remove','romance','sadness','shape','split','symbol','unfavorite','unfavorite button','unfavourite','unlike','unlike button','unloved','valentine'),
 	),
 	'heart_smile' => array(
 		'label'    => 'Heart Smile',
 		'filePath' => 'heart_smile.svg',
+		'keywords' => array('appreciate','cardiology','cartoon','content','emoji','emotion','emotions','expressions','face','favorite','feeling','feelings','fun','geometric','glad','happiness','happy','health','heart','joyful','like','love','mood','person','pleased','positive','shape','simple','smile','smiling','social','well-being'),
 	),
 	'heat' => array(
 		'label'    => 'Heat',
 		'filePath' => 'heat.svg',
+		'keywords' => array('adjust','air','airwave','bismuth','blowing','boiler','breeze','celsius','climate','control','degree','energy','fahrenheit','fire','flame','flow','heat','heating','home','hot','icon','increase','level','line','nest','oven','power','rise','setting','steam','stove','symbol','temperature','thermostat','warm','wave','wavy','weather','wind'),
 	),
 	'helicopter' => array(
 		'label'    => 'Helicopter',
 		'filePath' => 'helicopter.svg',
+		'keywords' => array('aerial','air','air transport','aircraft','aviation','chopper','emergency','flight','flying','helicopter','medical','military','plane','propeller','rescue','rotorcraft','service','sky','transportation','travel','vehicle'),
 	),
 	'help' => array(
 		'label'    => 'Help',
 		'filePath' => 'help.svg',
+		'keywords' => array('?','about','answer','assistance','button','circle','circular','documentation','element','faq','guide','guide me','help','icon','info','information','instructions','knowledge','line','link','manual','outline','punctuation','query','question','question mark','recent','restore','shape','stroke','support','symbol','tutorial','ui','user manual','what is'),
 	),
 	'help_center' => array(
 		'label'    => 'Help Center',
 		'filePath' => 'help_center.svg',
+		'keywords' => array('?','advice','aid','ask','assistance','center','circle','customer service','documentation','dot','faq','guide','help','help center','info','information','information symbol','knowledge base','learn','manual','punctuation','query','query symbol','question','question mark','recent','resource','restore','service','shape','suggestion','support','symbol','tutorial'),
 	),
 	'hexagon' => array(
 		'label'    => 'Hexagon',
 		'filePath' => 'hexagon.svg',
+		'keywords' => array('adjust','configuration','defense','filled','futuristic','gears','geometry','hexagon','modern','outline','polygon','protection','secure','security','settings','shape','shield','six sides','six-sided','solid','technology'),
 	),
 	'high_chair' => array(
 		'label'    => 'High Chair',
 		'filePath' => 'high_chair.svg',
+		'keywords' => array('baby','baby seat','bar stool','chair','child','dining','eating','family','feeding','furniture','high chair','infant','kid','line icon','meal','minimal','nursery','object','restaurant','seat','seating','silhouette','simple','sitting','toddler'),
 	),
 	'highlight' => array(
 		'label'    => 'Highlight',
 		'filePath' => 'highlight.svg',
+		'keywords' => array('accent','annotate','annotation','attention','color','curve','doc','document','document editor','drawing','edit','editing','editor','emphasize','emphasizing','fill','flash','focus','format','formatting','highlight','important','ink','light','line','marker','marker pen','note','paint','pen','review','select','selection','shape','sheet','spreadsheet','style','text','tool','type','underline','write','writing','yellow'),
 	),
 	'hiking' => array(
 		'label'    => 'Hiking',
 		'filePath' => 'hiking.svg',
+		'keywords' => array('activity','adventure','backpacking','bag','climbing','duffle','exercise','exploration','hiking','human','journey','leisure','man','mountain','mountain range','mountains','nature','outdoors','path','person','recreation','silhouette','social','sport','sports','stick','trail','travel','trek','walking','wanderlust'),
 	),
 	'history' => array(
 		'label'    => 'History',
 		'filePath' => 'history.svg',
+		'keywords' => array('activity','arrow','back','backup','backwards','circular','clear','clock','cycle','data','date','defaults','device','factory','history','home','initialize','log','nest','previous','reboot','recover','refresh','renew','repair','reset','restart','restore','retrieve','reverse','revert','rollback','rotate','save','schedule','settings','system','time','timeline','turn','undo','update'),
 	),
 	'history_edu' => array(
 		'label'    => 'History Edu',
 		'filePath' => 'history_edu.svg',
+		'keywords' => array('academic','archive','book','clock','college','degree','diploma','document','edu','education','exam','feather','future','graduation','history','hour','knowledge','learning','lesson','letters','memory','minute','paper','past','pen','present','quill','reading','school','second','story','student','study','teaching','test','time','timeline','tools','university','write','writing'),
 	),
 	'hive' => array(
 		'label'    => 'Hive',
 		'filePath' => 'hive.svg',
+		'keywords' => array('abstract','apiary','bee','beehive','cluster','collection','colony','community','connection','data','database','geometric','group','hexagon','hexagonal','hive','honey','honeycomb','insect','nature','network','organization','pattern','shape','storage','structure','system'),
 	),
 	'holiday_village' => array(
 		'label'    => 'Holiday Village',
 		'filePath' => 'holiday_village.svg',
+		'keywords' => array('accommodation','architecture','beach','buildings','camping','city','cityscape','collection','community','cottage','destination','estate','group','holiday','holiday village','home','house','houses','housing','lake','lodge','lodging','maps','neighborhood','perspective','place','property','real','real estate','residence','residential','rural','settlement','skyline','stay','street','suburban','tourism','town','travel','traveling','urban','vacation','village'),
 	),
 	'home' => array(
 		'label'    => 'Home',
 		'filePath' => 'home.svg',
+		'keywords' => array('abode','address','app','application--house','architecture','beginning','building','button','components','dashboard','design','domicile','dwelling','estate','filled','geometry','home','homepage','house','interface','layout','link','lodging','main','menu','navigation','outline','place','property','real','real estate','residence','residential','screen','shape','shelter','site','solid','start','startup','stroke','structure','tab','ui','unit','ux','web','website','window'),
 	),
 	'home_health' => array(
 		'label'    => 'Home Health',
 		'filePath' => 'home_health.svg',
+		'keywords' => array('aid','assistance','assisted living','building','care','clean','clinic','cross','doctor','dwelling','family','first aid','health','healthcare','home','home care','hospital','house','household','hygiene','living','medical','medical building','nurse','residence','safety','sanitary','security','support','treatment','wellness'),
 	),
 	'home_improvement_and_tools' => array(
 		'label'    => 'Home Improvement and Tools',
 		'filePath' => 'home_improvement_and_tools.svg',
+		'keywords' => array('DIY','and','builder','building','carpenter','cog','construction','engineering','equipment','fixing','gear','hammer','handyman','hardware','home','home improvement','improvement','industrial','labor','machinery','maintenance','manufacturing','nail','renovation','repair','screw','service','spanner','toolbox','toolkit','tools','workshop','wrench'),
 	),
 	'home_repair_service' => array(
 		'label'    => 'Home Repair Service',
 		'filePath' => 'home_repair_service.svg',
+		'keywords' => array('adjustable wrench','box','building','construction','equipment','fix','gear','hammer','handyman','home','house','improvement','installation','job','kit','labor','maintenance','mechanic','pliers','professional','renovation','repair','repairing','screwdriver','service','setup','spanner','technician','tool','toolbox','tools','work','workshop','wrench'),
 	),
 	'home_storage' => array(
 		'label'    => 'Home Storage',
 		'filePath' => 'home_storage.svg',
+		'keywords' => array('architecture','backup','box','building','building outline','business','cloud','commercial','computing','data','data center','database','file','files','home','home storage','house','house outline','lines','network','property','real estate','residential','server','server room','storage','storage building','storage house','structure','technology','technology center','warehouse'),
 	),
 	'home_work' => array(
 		'label'    => 'Home Work',
 		'filePath' => 'home_work.svg',
+		'keywords' => array('address','architecture','building','business','commercial','company','destination','dwelling','employment','estate','factory','headquarters','home','house','industry','job','location','maps','navigation','office','place','real','real estate','residence','residential','shelter','structure','work','workplace'),
 	),
 	'hot_tub' => array(
 		'label'    => 'Hot Tub',
 		'filePath' => 'hot_tub.svg',
+		'keywords' => array('bath','bathing','bathroom','bathtub','bubbles','circle','comfort','health','hot','hot tub','hotel','human','hydrotherapy','jacuzzi','leisure','lines','person','pool','recreation','relaxation','resort','rounded rectangle','shower','soak','soaking','spa','steam','steam lines','therapy','travel','tub','warm','water','wellness'),
 	),
 	'hotel' => array(
 		'label'    => 'Hotel',
 		'filePath' => 'hotel.svg',
+		'keywords' => array('accommodation','apartment','bed','body','booking','building','guesthouse','holiday','hospitality','hostel','hotel','hotel icon','house','human','inn','lodging','lodging icon','motel','people','person','place','rectangle','rent','reservation','resort','room','shelter','sleep','square','stay','structure','tourism','travel','travel destination','triangle','trip','vacation'),
 	),
 	'hotel_class' => array(
 		'label'    => 'Hotel Class',
 		'filePath' => 'hotel_class.svg',
+		'keywords' => array('accommodation','achievement','bed','booking','bookmark','building','class','comfort','destination','favorite','guesthouse','highlight','hospitality','hostel','hotel','important','inn','journey','lodging','luxury','marked','motel','quality','rank','ranking','rate','rating','reservation','review','reward','room','save','saved','service','shape','special','star','star rating','stars','stay','tourism','travel','trip','vacation'),
 	),
 	'hourglass' => array(
 		'label'    => 'Hourglass',
 		'filePath' => 'hourglass.svg',
+		'keywords' => array('clock','countdown','deadline','delay','duration','empty','event','full','future','history','hour','hourglass','limited','loading','measure','measurement','minute','minutes','past','pending','period','processing','progress','running out','sand','schedule','second','status','temporary','time','timer','wait','waiting'),
 	),
 	'hourglass_bottom' => array(
 		'label'    => 'Hourglass Bottom',
 		'filePath' => 'hourglass_bottom.svg',
+		'keywords' => array('bottom','clock','completed','completion','countdown','deadline','deadline exceeded','delay','duration','end','expiration','final','finished','future','half','half full','history','hourglass','loading','measure','measurement','minute','minutes','past','pending','processing','progress','remaining','sand','time','timer','wait','waiting'),
 	),
 	'hourglass_top' => array(
 		'label'    => 'Hourglass Top',
 		'filePath' => 'hourglass_top.svg',
+		'keywords' => array('antique','bulb','classic','countdown','delay','duration','epoch','era','flow','future','glass','half','hourglass','indicator','loading','measurement','measuring','minute','minutes','object','past','pending','period','progress','sand','science','shape','time','timer','tool','top','vessel','vintage','wait','waiting'),
 	),
 	'house' => array(
 		'label'    => 'House',
 		'filePath' => 'house.svg',
+		'keywords' => array('abode','architecture','basic','building','button','door','dwelling','element','estate','family','geometric','graphic','home','homepage','house','icon','line','navigation','outline','place','places','property','real','real estate','rectangle','residence','residential','roof','shelter','simple','square','structure','symbol','triangle','wall','window'),
 	),
 	'household_supplies' => array(
 		'label'    => 'Household Supplies',
 		'filePath' => 'household_supplies.svg',
+		'keywords' => array('abstract','bottle','broom','chores','clean','cleaner','cleaning','cleaning supplies','disinfecting','domestic','equipment','home','home goods','house','household','household supplies','hygiene','maintenance','mop','outline','rectangular shapes','service','silhouette','simplified','spray','spray bottle','squeegee','supplies','tools'),
 	),
 	'how_to_reg' => array(
 		'label'    => 'How to Reg',
 		'filePath' => 'how_to_reg.svg',
+		'keywords' => array('accept','access','account','add user','approve','authorization','ballot','check','checkmark','circle','complete','confirmed','done','election','entry','head','how','join','mark','member','new user','ok','permission','person','poll','profile','register','registration','select','shape','shoulders','sign up','silhouette','successful','tick','to reg','user','validate','verified','vote','yes'),
 	),
 	'how_to_vote' => array(
 		'label'    => 'How to Vote',
 		'filePath' => 'how_to_vote.svg',
+		'keywords' => array('ballot','ballot box','ballot paper','casting a vote','check','choice','choosing','civic duty','deciding','democracy','election','government','hand','hand with x mark','how','how to vote','mark','participation','political','poll','polling station','selection','selection process','survey','to','vote','voting','voting guide','voting process','x'),
 	),
 	'hub' => array(
 		'label'    => 'Hub',
 		'filePath' => 'hub.svg',
+		'keywords' => array('access','center','central','collection','connect','connection','convergence','core','data','diagram','distribution','flow','focal point','hub','information','interconnected','join','links','network','node','nodes','nucleus','organization','point','relations','source','structure','system','topology'),
 	),
 	'ice_skating' => array(
 		'label'    => 'Ice Skating',
 		'filePath' => 'ice_skating.svg',
+		'keywords' => array('activity','athlete','athletic','blade','boot','cold','entertainment','equipment','exercise','figure skating','footwear','hobby','hockey skate','ice','ice skate','leisure','olympics','recreation','sharp','shoe','skate','skates','skating','social','speed skating','sport','sports','travel','winter','winter sport'),
 	),
 	'icecream' => array(
 		'label'    => 'Icecream',
 		'filePath' => 'icecream.svg',
+		'keywords' => array('cafe','celebration','circle','cold','cone','cool','cream','delicious','dessert','event','food','frozen','fun','happy','ice','ice cream','icecream','indulgence','joy','menu','party','picnic','refreshing','restaurant','scoop','snack','summer','sweet','tasty','travel','treat','triangle','vacation'),
 	),
 	'id_card' => array(
 		'label'    => 'Id Card',
 		'filePath' => 'id_card.svg',
+		'keywords' => array('access card','account','authentication','avatar','badge','card','credentials','digital','document','documentation','driver\'s license','employee card','face','flat','human','id','id card','id_card','identification','identity card','license','membership card','minimal','name','official','pass','people','person','personal info','photo','picture','portrait','profile','rectangle','rectangular','security','security card','silhouette','user','verification','work'),
 	),
 	'identity_platform' => array(
 		'label'    => 'Identity Platform',
 		'filePath' => 'identity_platform.svg',
+		'keywords' => array('access','account','administration','administrator','authentication','authorization','avatar','body','circle','client','customer','digital','face','figure','head','hexagon','human','identity','internet','login','management','member','network','online','operator','people','person','platform','portrait','privacy','profile','security','shoulders','silhouette','subscriber','system','technology','thumbnail','user','web'),
 	),
 	'image' => array(
 		'label'    => 'Image',
 		'filePath' => 'image.svg',
+		'keywords' => array('add','adjust','album','asset','camera','collection','crop','display','edit','editor','file','frame','gallery','graphic','image','import','insert','landscape','library','media','mountain','mountains','original','photo','photography','picture','rectangle','restore','square','upload','view','visual'),
 	),
 	'imagesearch_roller' => array(
 		'label'    => 'Imagesearch Roller',
 		'filePath' => 'imagesearch_roller.svg',
+		'keywords' => array('appearance','applicator','apply','art','brush','coating','color','construction','creative','customize','decoration','design','drawing','edit','editing','fill','house painting','image','imagesearch','implement','paint','paint brush','paint roller','painting','pattern','renovation','resurface','roller','search','smooth','style','texture','tools','wall painting'),
 	),
 	'import_contacts' => array(
 		'label'    => 'Import Contacts',
 		'filePath' => 'import_contacts.svg',
+		'keywords' => array('address','address book','book','communicate','contacts','data','diary','directory','download','education','import','info','information','journal','knowledge','learning','library','literature','migration','notebook','open','opened book','pages','reading','receive','send','share','sync','synchronize','textbook','transfer','upload'),
 	),
 	'info' => array(
 		'label'    => 'Info',
 		'filePath' => 'info.svg',
+		'keywords' => array('about','alert','announcement','assistance','circle','content','data','details','dialog','dot','guide','help','i','important','indicator','info','information','knowledge','learn','letter i','line','message','notice','popup','query','question','read','round','service','support','symbol','tip'),
 	),
 	'ink_eraser' => array(
 		'label'    => 'Ink Eraser',
 		'filePath' => 'ink_eraser.svg',
+		'keywords' => array('art','art supplies','clean','clear','color','correct','correction','delete','doc','drawing','edit','editing','editing tool','editor','erase','eraser','fill','ink','obliterate','paint','pen','pencil','remove','remove drawing','remove ink','remove pen','remove pencil','rub out','sheet','smudge','spreadsheet','stationery','style','subtract','text','tool','type','writing'),
 	),
 	'ink_highlighter' => array(
 		'label'    => 'Ink Highlighter',
 		'filePath' => 'ink_highlighter.svg',
+		'keywords' => array('annotate','annotating','art','color','doc','document','document editing','draw','drawing','edit','editing','editor','education','emphasize','eraser','fill','highlight','highlighter','highlighting tool','ink','line','marker','note','office','paint','pen','scribbling','sheet','spreadsheet','stroke','style','text','text editing','tool','type','underline','write','writing'),
 	),
 	'ink_pen' => array(
 		'label'    => 'Ink Pen',
 		'filePath' => 'ink_pen.svg',
+		'keywords' => array('art','author','authorship','classic','color','communication','compose','create','doc','document','draw','drawing','edit','editing','editor','education','fill','fountain pen','ink','ink pen','input','line','message','paint','pen','pencil','point','quill','school','sheet','sign','signature','spreadsheet','style','text','tip','tool','type','vintage','write','writing'),
 	),
 	'insert_chart' => array(
 		'label'    => 'Insert Chart',
 		'filePath' => 'insert_chart.svg',
+		'keywords' => array('analysis','analytics','assessment','bar','bar chart','business','chart','columns','dashboard','data','diagram','document','finance','frame','graph','growth','infographic','insert chart','measure','metrics','outline','performance','poll','presentation','progress','report','results','rounded square','square','statistics','survey','tracking','visualization'),
 	),
 	'instant_mix' => array(
 		'label'    => 'Instant Mix',
 		'filePath' => 'instant_mix.svg',
+		'keywords' => array('add','adjust','audio','automatic','automatic playlist','beams','controls','create','custom','customize','edit','editing','filter','filters','generate','generate playlist','instant','instant mix','lines','magic','media','mix','music','music playback','musical notes','options','playback','playlist','quick','quick mix','radiating','random','setting','settings','shuffle','slider','sliders','sound','spell','switches','tune','wand'),
 	),
 	'interests' => array(
 		'label'    => 'Interests',
 		'filePath' => 'interests.svg',
+		'keywords' => array('best','bookmark','chosen','circle','collection','distinction','favorite','featured','glyph','good','heart','highlighted','icon','important','interests','liked','marked','prefered','premium','quality','rated','rating','saved','selection','shape','shapes','sign','social','special','square','star','symbol','top','triangle','valuable','wishlist'),
 	),
 	'inventory' => array(
 		'label'    => 'Inventory',
 		'filePath' => 'inventory.svg',
+		'keywords' => array('archive','box','boxes','chain','clipboard','commerce','container','containers','control','crate','crates','distribution','doc','document','e-commerce','file','goods','inventory','items','logistics','manage','management','organize','package','packages','product','products','receive','retail','send','shipping','stack','stacking','stock','storage','supply','warehouse'),
 	),
 	'inventory_2' => array(
 		'label'    => 'Inventory 2',
 		'filePath' => 'inventory_2.svg',
+		'keywords' => array('archive','assets','box','boxes','collection','container','count','crate','delivery','file','goods','inventory','items','items.','logistics','management','objects','organize','package','packages','product','quantity','resources','shipping','square','stack','stock','storage','supply','three dimensional','warehouse'),
 	),
 	'invert_colors' => array(
 		'label'    => 'Invert Colors',
 		'filePath' => 'invert_colors.svg',
+		'keywords' => array('accessibility','accessibility settings','adjust','adjust colors','appearance','button','change','color inversion','colors','contrast','dark mode','display','drop','droplet','edit','editing','hue','icon','invert','invert colors','inverted','light mode','mode','modify','options','palette','preferences','screen','settings','switch','theme','toggle','tone','ui','user interface','view','visual','visual settings','water'),
 	),
 	'ios' => array(
 		'label'    => 'iOS',
 		'filePath' => 'ios.svg',
+		'keywords' => array('app store','apple','brand','computer','device','electronics','gadget','hardware','icon','ios','iphone','ipod','logo','mac','mobile','operating','operating system','phone','platform','smartphone','symbol','system','tablet','technology'),
 	),
 	'iron' => array(
 		'label'    => 'Iron',
 		'filePath' => 'iron.svg',
+		'keywords' => array('appliance','cleaning','clothes','clothes iron','clothing','domestic','electric','electric iron','fabric','garment care','handle','heat','home appliance','home.','household appliance','housework','iron','ironing','laundry','machine','object','pressing','pressing iron','smooth','steam','steam iron','textile care','triangle','wrinkles'),
 	),
 	'jewelry' => array(
 		'label'    => 'Jewelry',
 		'filePath' => 'jewelry.svg',
+		'keywords' => array('accessory','amulet','beads','beauty','bohemian','boho','charm','circle','craft','decoration','dots','droplet','earring','ethnic','fashion','gem','gemstone','gold','handcrafted','jewel','jewelry','jewels','luxury','medallion','necklace','ornament','pearl','pendant','silver','talisman','teardrop','traditional','tribal'),
 	),
 	'join' => array(
 		'label'    => 'Join',
 		'filePath' => 'join.svg',
+		'keywords' => array('attend','broadcast','call','circle','collaboration','combine','command','conference','connect','connection','full','group','invite','invite full','join','join meeting','left','link','live','meeting','meeting full','online','outer','overlap','participants','people','right','room','session','sql','start','start meeting','users','video','video call','video conference'),
 	),
 	'join_inner' => array(
 		'label'    => 'Join Inner',
 		'filePath' => 'join_inner.svg',
+		'keywords' => array('circle','combine','combine data','combine icon','command','connect','connect data','connection icon','data','data linking','data merge','data table','database','inner','inner join','intersection','join','join icon','join inner','link','link data','link icon','matching','merge','merge icon','overlap','relationship','sql','table join','two circles','union','union icon','values','venn diagram'),
 	),
 	'join_left' => array(
 		'label'    => 'Join Left',
 		'filePath' => 'join_left.svg',
+		'keywords' => array('access','arrow','branch','circle','combine','command','connect','connection','convergence','curve','direction','directionality','entry','flow','geometry','input','integration','join','join left','junction','left','line','link','matching','merge','node','overlap','path','point','route','segment','shape','sql','values','way'),
 	),
 	'join_right' => array(
 		'label'    => 'Join Right',
 		'filePath' => 'join_right.svg',
+		'keywords' => array('align right','alignment','arrow','association','chain link','circle','combining','command','connect right','connecting','connection','data alignment','database join','direction','direction right','flow','forward arrow','integration','join','join right','joining','link','link right','matching','merge right','merging','overlap','pairing','process flow','relationship','right','right arrow','sql','table join','two links','values'),
 	),
 	'joystick' => array(
 		'label'    => 'Joystick',
 		'filePath' => 'joystick.svg',
+		'keywords' => array('activity','arcade','button','console','control','controller','device','directional','entertainment','flight stick','fun','gadget','game','gamepad','gaming','gaming controller','grip','handle','input device','joystick','leisure','lever','peripheral','play','recreation','retro','sport','stick','thumbstick','video','video game','video games','videogame','vintage'),
 	),
 	'kayaking' => array(
 		'label'    => 'Kayaking',
 		'filePath' => 'kayaking.svg',
+		'keywords' => array('activity','adventure','athlete','athletic','boat','body','canoe','entertainment','excursion','exercise','fitness','hobby','human','kayak','kayaking','lake','leisure','line icon','outdoor','outline icon','paddle','paddling','people','person','rafting','recreation','river','row','social','sport','sports','summer','tour','transportation','travel','vacation','vehicle','water'),
 	),
 	'kebab_dining' => array(
 		'label'    => 'Kebab Dining',
 		'filePath' => 'kebab_dining.svg',
+		'keywords' => array('actions','additional options','chef','choices','context menu','cooking','cuisine','cutlery','dining','dining options','dinner','eating','ellipsis','food','food choices','food menu','kebab','kitchen','meal','meat','menu','more','options','overflow menu','restaurant','restaurant menu','skewer','three dots','three points','utensils','vertical dots'),
 	),
 	'keep' => array(
 		'label'    => 'Keep',
 		'filePath' => 'keep.svg',
+		'keywords' => array('basic','bookmark','border','empty','favorite','form','keep','memo','note','outline','pin','push','pushpin','remember','reminder','save','shape','simple','star','stroke','tack','task','thin','thumb','unfilled'),
 	),
 	'kettle' => array(
 		'label'    => 'Kettle',
 		'filePath' => 'kettle.svg',
+		'keywords' => array('appliance','beverage','boiling','brew','coffee','cook','cooking','domestic','drink','electric','handle','heating','home','hospitality','hot','house','kettle','kitchen','lid','liquid','nest','pot','pour','service','spout','steam','steamer','tea','tea kettle','water'),
 	),
 	'key' => array(
 		'label'    => 'Key',
 		'filePath' => 'key.svg',
+		'keywords' => array('access','access key','authentication','authorization','code','data','decryption key','digital','door','encryption','encryption key','entry','information','key','lock','login','padlock','password','permission','private','private access','private key','secret','secure','secure access','security','technology','unlock'),
 	),
 	'key_vertical' => array(
 		'label'    => 'Key Vertical',
 		'filePath' => 'key_vertical.svg',
+		'keywords' => array('access','access code','access grant','authentication','authentication key','authorization','authorization key','code','credentials','digital key','door','encryption','entry','identity','key','lock','login','password','permission','private','private access','secret','secret key','secure','secure access','secure login','security','tall key','unlock','vertical key'),
 	),
 	'keyboard' => array(
 		'label'    => 'Keyboard',
 		'filePath' => 'keyboard.svg',
+		'keywords' => array('access','chat','code','communication','computer','control','data entry','device','device input','digital','edit','grid','hardware','input','keyboard','keypad','keys','letters','message','office','peripheral','programming','rectangle','search','software','squares','technology','text','text field','type','typing','virtual keyboard','writing'),
 	),
 	'kid_star' => array(
 		'label'    => 'Kid Star',
 		'filePath' => 'kid_star.svg',
+		'keywords' => array('achievement','baby','best','bookmark','care','child','childcare','childhood','cute','education','family','favorite','favorite child','grade','highlight','important','infant','kid','kindergarten','learning','mark','nursery','playful','protection','ranking','rate','rating','reward','save','school','star','success','sweet','toddler','young','youth'),
 	),
 	'kitchen' => array(
 		'label'    => 'Kitchen',
 		'filePath' => 'kitchen.svg',
+		'keywords' => array('appliance','appliances','building','building structure','cabinets','cold','cooking','cooking area','cooking space','culinary','dining','domestic','eat','food','food preparation','fridge','furniture','home','home appliance','house','ice','interior','kitchen','line art','outline','oven','places','rectangle','refrigerator','residential','room','shape','simple','storage','stove'),
 	),
 	'kitesurfing' => array(
 		'label'    => 'Kitesurfing',
 		'filePath' => 'kitesurfing.svg',
+		'keywords' => array('action','activity','adventure','athlete','athletic','beach','board','body','dynamic','entertainment','exercise','extreme sport','figure','hobby','human','kite','kiteboarding','kitesurfing','leisure','ocean','outdoor','people','person','recreation','sea','silhouette','social','sport','sports','surf','surfing','travel','vacation','water','water sport','waves','wind'),
 	),
 	'lab_research' => array(
 		'label'    => 'Lab Research',
 		'filePath' => 'lab_research.svg',
+		'keywords' => array('analysis','beaker','chemistry','development','discovery','education','equipment','experiment','flask','glassware','healthcare','innovation','lab','laboratory','liquid','medical','research','science','scientific','test'),
 	),
 	'label' => array(
 		'label'    => 'Label',
 		'filePath' => 'label.svg',
+		'keywords' => array('angled shape','badge','bookmark','category','classification','corner','designation','detail','details','emblem','favorite','geometric','highlight','identification','indent','indicator','information','label','library','mail','marker','name','organize','outline','pointed shape','polygon','price tag','remember','save','shape','stamp','sticker','tag','title'),
 	),
 	'label_important' => array(
 		'label'    => 'Label Important',
 		'filePath' => 'label_important.svg',
+		'keywords' => array('angled','bookmark','categorization','categorize','chevron','corner','data','favorite','filled','filter','flag','geometry','highlight','identifier','important','indent','indication','information.','label','library','mail','mark','marker','note','organization','organize','outline','point','record','remember','right','save','shape','sharp','sort','stamp','sticker','tag','wing'),
 	),
 	'labs' => array(
 		'label'    => 'Labs',
 		'filePath' => 'labs.svg',
+		'keywords' => array('advanced','alpha','analysis','analytics','beaker','beta','chemistry','configuration','cutting edge','development','discovery','experiment','experimental','exploration','feature','fluid','glass','health','innovation','lab','laboratory','liquid','medical','new','options','prototype','research','sample','samples','science','settings','technology','test','test tube'),
 	),
 	'landscape' => array(
 		'label'    => 'Landscape',
 		'filePath' => 'landscape.svg',
+		'keywords' => array('chart','contour','data','diagram','elevation','environment','geography','graphic','hill','hills','image','land','landscape','location','map','mountain','mountains','natural','nature','outdoor','peak','photo','photography','picture','region','scenery','terrain','travel','view'),
 	),
 	'landscape_2' => array(
 		'label'    => 'Landscape 2',
 		'filePath' => 'landscape_2.svg',
+		'keywords' => array('3d','album','ar','augmented','background','circle','cloud','clouds','environment','gallery','geography','hill','horizon','image','landscape','mountain','mountains','nature','outdoors','photo','photograph','picture','scenic','silhouette','sky','sun','travel','triangle','view','virtual reality','vista','vr','wilderness'),
 	),
 	'language' => array(
 		'label'    => 'Language',
 		'filePath' => 'language.svg',
+		'keywords' => array('announcement','bubble','caption','chat','communicate','communication','dialogue','discussion','globe','headline','internet','language','language switcher','menu','multiple languages','news','options','planet','preferences','settings','speak','speech','talk','talking','text','text balloon','thought bubble','translate','translation','typography','website','words','world','www'),
 	),
 	'laps' => array(
 		'label'    => 'Laps',
 		'filePath' => 'laps.svg',
+		'keywords' => array('activity','arrow','athletic','circuit','clock','competition','completion','cycling','division','event','exercise','finish line','fitness','indicator','interval','lap','loop','mark','measurement','race','record','round','run','running','score','segment','split','sport','start line','stopwatch','swimming','time','timer','track','workout'),
 	),
 	'laptop_mac' => array(
 		'label'    => 'Laptop Mac',
 		'filePath' => 'laptop_mac.svg',
+		'keywords' => array('Android','OS','chrome','computer','computing','connection','data','desktop','device','digital','display','electronic','electronics','gadget','hardware','iOS','internet','keyboard','laptop','mac','macbook','mobile','monitor','network','office','portable','presentation','rectangle','remote','screen','shape','technology','web','window','work','workstation'),
 	),
 	'laptop_windows' => array(
 		'label'    => 'Laptop Windows',
 		'filePath' => 'laptop_windows.svg',
+		'keywords' => array('Android','OS','angled','chrome','computer','computing','device','digital','display','education','electronic','hardware','iOS','laptop','mac','monitor','notebook','office','open','pc','personal computer','portable','rectangle','screen','technology','technology device','web','window','windows','work'),
 	),
 	'layers' => array(
 		'label'    => 'Layers',
 		'filePath' => 'layers.svg',
+		'keywords' => array('arrange','composition','content','depth','disabled','display','document','enabled','file','group','hierarchy','interaction','layers','levels','manage','maps','multiple','off','on','order','organize','overlap','overlay','pages','panels','planes','sections','segments','sheets','slash','stack','structure','view'),
 	),
 	'leaderboard' => array(
 		'label'    => 'Leaderboard',
 		'filePath' => 'leaderboard.svg',
+		'keywords' => array('achievement','achievements','analytics','bar','bar chart','bars','best','chart','columns','competition','competitive','data','diagram','graph','high score','highscores','infographic','leaderboard','levels','list','measure','medal','metrics','podium','points','progress','rank','ranking','score','scores','statistics','stats','tiers','top','tracking','winner','winners'),
 	),
 	'left_click' => array(
 		'label'    => 'Left Click',
 		'filePath' => 'left_click.svg',
+		'keywords' => array('action','activate','arrow','button','choose','circle','click','clicks','computer','computer graphics','control','cursor','device','digital','hand','indicate','input','interaction','interface','left','left click','mouse','move','point','pointer','press','select','selection','selects','target','technology','tool'),
 	),
 	'library_music' => array(
 		'label'    => 'Library Music',
 		'filePath' => 'library_music.svg',
+		'keywords' => array('add','album','archive','audio','audio collection','audio files','audio library','collection','documents','files','folder','library','media','media library','multimedia','music','music archive','music collection','music library','music player','music symbol','musical notes','notes','organize','playlist','rectangle','song','sound','sounds','storage','tracks'),
 	),
 	'license' => array(
 		'label'    => 'License',
 		'filePath' => 'license.svg',
+		'keywords' => array('agreement','agreement symbol','approval','authorization','badge','card','certificate','certificate symbol','certification','contract','contract symbol','credential','credential symbol','degree','document','document symbol','ecommerce','file','form','guarantee','id','identification','identity','legal','legal symbol','license','medal','official','official symbol','paper','paper symbol','permission','permit','policy','premium','registration','ribbon','verification','warranty'),
 	),
 	'light' => array(
 		'label'    => 'Light',
 		'filePath' => 'light.svg',
+		'keywords' => array('abstract','adjust','basic','bright','brightness','bulb','ceiling','concept','control','electricity','energy','glow','hanging','idea','illumination','indicator','inside','interior','lamp','light','lighting','minimal','modern','off','on','outline','pendent','power','preference','room','setting','shine','sign','simple','switch','symbol','toggle'),
 	),
 	'light_mode' => array(
 		'label'    => 'Light Mode',
 		'filePath' => 'light_mode.svg',
+		'keywords' => array('adjustment','appearance','application','bright','brightness','celestial body','circle','clear','day','daytime','device','display','illumination','interface','light','light mode','lighting','lines','mode','morning','option','preference','radial','setting','sky','star','sun','sun rays','sunny','switch','theme','toggle','visibility'),
 	),
 	'lightbulb' => array(
 		'label'    => 'Lightbulb',
 		'filePath' => 'lightbulb.svg',
+		'keywords' => array('alert','announcement','bright','bulb','concept','creativity','disabled','education','empty','glow','hint','idea','inactive','incandescent','info','information','innovation','inspiration','invention','knowledge','learning','led','light','lightbulb','not lit','outline','smart','solution','suggestion','thinking','thought','tip','turned off','unlit'),
 	),
 	'lightbulb_2' => array(
 		'label'    => 'Lightbulb 2',
 		'filePath' => 'lightbulb_2.svg',
+		'keywords' => array('alert','announcement','base','bottom','bright','bulb','creative','electric','electricity','energy','filament','glass','glowing','help','hint','icon','idea','incandescent','info','information','innovation','inspiration','led','light','lightbulb','on','round','screw','socket','solution','suggestion','symbol','teardrop','thinking','thought','tip','tips'),
 	),
 	'link' => array(
 		'label'    => 'Link',
 		'filePath' => 'link.svg',
+		'keywords' => array('anchor','arrow','attach','attachment','chain','circle','circular','clip','connect','connection','direction','external','global','globe','hyperlink','international','internet','join','line','link','linked','links','multimedia','navigation','network','point','reference','round','sphere','url','web','website','world','www'),
 	),
 	'link_2' => array(
 		'label'    => 'Link 2',
 		'filePath' => 'link_2.svg',
+		'keywords' => array('action','address','anchor','attach','button','chain','circle','click','connect','connection','cursor','external','geometry','global','hyperlink','interface element','internet','join','line','link','navigation','network','pointer','url','web','web link','website','world'),
 	),
 	'lips' => array(
 		'label'    => 'Lips',
 		'filePath' => 'lips.svg',
+		'keywords' => array('anatomy','beauty','body','communication','cosmetic','curve','expression','facial','flirt','happy','health','human','kiss','line','lip','lips','love','makeup','medical','mouth','outline','photo','retouch','sensual','sexy','shape','silhouette','smile','speaking','speech','talking','voice'),
 	),
 	'liquor' => array(
 		'label'    => 'Liquor',
 		'filePath' => 'liquor.svg',
+		'keywords' => array('alcohol','app','bar','beverage','bottle','celebration','cheers','club','cocktail','container','drink','entertainment','food','glass','graphic','icon','leisure','liquid','liquor','menu','nightlife','party','pour','pub','restaurant','spirits','stemware','store','symbol','toast','ui','ux','web','wine'),
 	),
 	'list' => array(
 		'label'    => 'List',
 		'filePath' => 'list.svg',
+		'keywords' => array('agenda','bullet points','bulleted list','catalog','checklist','content list','directory','enumeration','expandable menu','file','format','hamburger','index','itemize','items','list','menu','navigation menu','options','order','organized list','sequence','stacked lines','steps','table of contents','task list','three lines','to-do list','vertical lines'),
 	),
 	'list_alt' => array(
 		'label'    => 'List Alt',
 		'filePath' => 'list_alt.svg',
+		'keywords' => array('agenda','alt','box','bullet','bullet-list','catalog','checklist','contained','database','details','document','dots','form','format','index','items','lines','list','list-alt','log','menu','navigation','options','order','organization','playlist','record','reorder','rounded-square','square','stacked','structure','tasks','title','to-do','view'),
 	),
 	'local_activity' => array(
 		'label'    => 'Local Activity',
 		'filePath' => 'local_activity.svg',
+		'keywords' => array('access','activity','admission','attendance','cinema','coupon','cutout','entertainment','entertainment pass','entry','event','event pass','event ticket','local','movie','movie ticket','pass','perforation','play','rectangular','shape','show','star','stub','tear-off','theater','things','ticket','ticket stub','voucher'),
 	),
 	'local_atm' => array(
 		'label'    => 'Local Atm',
 		'filePath' => 'local_atm.svg',
+		'keywords' => array('atm','automated teller machine','bank','banking','bill','brick and mortar','building','card','cart','cash','cash machine','coin','commerce','credit','currency','debit','deposit','dollars','establishment','finance','financial','find','local','locate','location','machine','money','navigate','nearby','online','pay','payment','point of interest','retail','service','shopping','structure','symbol','transaction','withdrawal'),
 	),
 	'local_bar' => array(
 		'label'    => 'Local Bar',
 		'filePath' => 'local_bar.svg',
+		'keywords' => array('alcohol','bar','beer','beverage','bottle','celebrate','cheers','club','cocktail','cocktails','dining','drink','entertainment','establishment','food','food and drink','glass','going out','happy hour','hospitality','leisure','liquor','local','location','nightlife','party','place','pub','relax','restaurant','social','spirits','stemware','unwind','wine'),
 	),
 	'local_cafe' => array(
 		'label'    => 'Local Cafe',
 		'filePath' => 'local_cafe.svg',
+		'keywords' => array('beverage','bottle','break','breakfast','cafe','caffeine','ceramic','coffee','cup','diner','dining','drink','eatery','food','handle','hot drink','kitchen','local','morning','mug','order','refreshment','relax','restaurant','service','shop','steam','store','tea','warm'),
 	),
 	'local_dining' => array(
 		'label'    => 'Local Dining',
 		'filePath' => 'local_dining.svg',
+		'keywords' => array('bistro','breakfast','cafe','catering','cuisine','cutlery','dining','dining experience','dining out','dinner','dish','eat','eatery','eating utensils','food','food and drink','food service','fork','gastronomy','knife','local','lunch','meal','menu','plate','restaurant','restaurant finder','setting','silverware','spoon','table setting'),
 	),
 	'local_drink' => array(
 		'label'    => 'Local Drink',
 		'filePath' => 'local_drink.svg',
+		'keywords' => array('alcohol','bar','beverage','cafe','catering','cheers','coffee','cold drink','cup','dining','drink','drink location','drink spot','drop','droplet','food','glass','hot drink','hydration','juice','liquid','local','mug','park','refreshment','restaurant','service','soda','tea','toast','vessel','water'),
 	),
 	'local_fire_department' => array(
 		'label'    => 'Local Fire Department',
 		'filePath' => 'local_fire_department.svg',
+		'keywords' => array('911','alert','blaze','burning','climate','danger','department','discovery','emergency','explore','fire','fire department','fire icon','firefighter','flame','flame icon','heat','home','hot','hot topics','ignition','inferno','local','nest','news','popular','social media','spark','thermostat','top videos','trending','trending topics','trending videos','video','viral','warning','youtube'),
 	),
 	'local_florist' => array(
 		'label'    => 'Local Florist',
 		'filePath' => 'local_florist.svg',
+		'keywords' => array('beauty','bloom','blooming','blossom','botany','decorative','ecological','environment','flora','floral','florist','flourish','flower','fresh','garden','growing','growth','leaf','leaves','local','natural','nature','organic','petal','petals','plant','shop','spring','sprout','stem','summer'),
 	),
 	'local_gas_station' => array(
 		'label'    => 'Local Gas Station',
 		'filePath' => 'local_gas_station.svg',
+		'keywords' => array('area','auto','automotive','car','diesel','discover','dispenser','energy','filling up','fuel','gas','gas nozzle','gas station','gasoline','journey','local','location','map','navigation','nearby','oil','petrol station','point of interest','pump','refueling','road trip','search','service','station','transportation','travel','vehicle'),
 	),
 	'local_hospital' => array(
 		'label'    => 'Local Hospital',
 		'filePath' => 'local_hospital.svg',
+		'keywords' => array('911','aid','ambulance','building','care','clinic','cross','doctor','emergency','facility','first','health','healthcare','help','hospital','local','location','map','medical','medicine','navigation','nurse','pharmacy','pin','plus','pointer','treatment'),
 	),
 	'local_library' => array(
 		'label'    => 'Local Library',
 		'filePath' => 'local_library.svg',
+		'keywords' => array('academy','archive','book','book icon','book stack','book symbol','books','collection','community learning','education','education icon','information','knowledge','knowledge base','knowledge icon','learn','learning icon','library','literacy','literature','literature stack','local','local library','read','reading','reading icon','research','resources','school','stack of books','study','university'),
 	),
 	'local_mall' => array(
 		'label'    => 'Local Mall',
 		'filePath' => 'local_mall.svg',
+		'keywords' => array('bag','basket','bill','boutique','building','business','buy','buying','card','cart','cash','coin','commerce','commercial','consumer','consumerism','credit','currency','department store','dollars','e-commerce','goods','handbag','items','local','mall','market','marketplace','money','online','outlet','pay','payment','products','purchase','purchasing','retail','retail store','shop','shopping','shopping bag','shopping center','store','storefront'),
 	),
 	'local_pizza' => array(
 		'label'    => 'Local Pizza',
 		'filePath' => 'local_pizza.svg',
+		'keywords' => array('catering','cheese','circle','circular','cooking','cuisine','delivery','dining','dish','drink','eat','fastfood','food','food and drink','ingredients','italian','italy','local','meal','menu','pizza','restaurant','round','slice','slices','takeaway','tomato','toppings','triangle','triangles'),
 	),
 	'local_shipping' => array(
 		'label'    => 'Local Shipping',
 		'filePath' => 'local_shipping.svg',
+		'keywords' => array('automobile','box','business','car','cargo','cars','commerce','delivery','distribution','drive','freight','goods','letters','local','logistics','lorry','mail','maps','merchandise','move','office','package','parcel','post','postal','road','send','shipping','shopping','stamp','supply chain','transport','transportation','travel','truck','van','vehicle','wheels'),
 	),
 	'local_taxi' => array(
 		'label'    => 'Local Taxi',
 		'filePath' => 'local_taxi.svg',
+		'keywords' => array('appointment','auto','automobile','booking','cab','call','car','cars','city','direction','driver','drop off','hire','local','location','lyft','map','maps','navigation','passenger','pick up','public','public transportation','rent','ride','road','route','service','street','taxi','transport','transportation','travel','uber','vehicle','yellow'),
 	),
 	'location_city' => array(
 		'label'    => 'Location City',
 		'filePath' => 'location_city.svg',
+		'keywords' => array('apartments','architecture','area','building','buildings','business','city','community','construction','destination','district','downtown','estate','geography','home','landmark','landscape','location','map marker','metropolis','neighborhood','place','point of interest','real','real estate','rectangle','region','residence','residential','shelter','skyline','square','structure','town','travel','urban'),
 	),
 	'location_home' => array(
 		'label'    => 'Location Home',
 		'filePath' => 'location_home.svg',
+		'keywords' => array('account','address','architecture','avatar','building','city','destination','dwelling','estate','face','gps','home','house','human','location','map','marker','navigation','people','person','pinpoint','place','point','point of interest','position','private','profile','property','public','real','real estate','realty','residence','residential','rural','shelter','site','spot','structure','urban','user'),
 	),
 	'location_on' => array(
 		'label'    => 'Location on',
 		'filePath' => 'location_on.svg',
+		'keywords' => array('address','area','current location','destination','direction','drop','find','geography','geotag','gps','landmark','locate','location','map','maps','marker','navigation','nearby','on','pin','place','point of interest','pointer','position','proximity','region','route','site','spot','stop','teardrop','travel','venue'),
 	),
 	'location_searching' => array(
 		'label'    => 'Location Searching',
 		'filePath' => 'location_searching.svg',
+		'keywords' => array('acquire','acquiring','coordinates','current location','destination','direction','finding','gps','locate','location','map','maps','navigate','navigation','not fixed','pin','pinpoint','place','pointer','pointing','position','radar','scan','scanning','search','searching','searching signal','signal','stop','target','tracking'),
 	),
 	'lock' => array(
 		'label'    => 'Lock',
 		'filePath' => 'lock.svg',
+		'keywords' => array('access','authentication','authorization','browser','closed','confidential','connection','data','digital','encryption','https','internet','key','lock','locked','network','outline','padlock','password','privacy','private','protected','protection','protocol','restrict','safe','safeguard','safety','secure','security','ssl','tls','website'),
 	),
 	'lock_open' => array(
 		'label'    => 'Lock Open',
 		'filePath' => 'lock_open.svg',
+		'keywords' => array('access','action open','authorized','button open','control open','freedom','grant access','keyhole','lock','lock open','open','open door','padlock open','password','permission','privacy','privacy open','private','protection','protection open','release','safety','safety open','secure','security','security open','state open','symbol open','toggle lock','unblocked','unlock','unlocked','unrestricted','unsecure','vulnerability'),
 	),
 	'login' => array(
 		'label'    => 'Login',
 		'filePath' => 'login.svg',
+		'keywords' => array('access','account','app','application','arrow','authentication','authorization','avatar','circle','components','design','enter','entrance','entry','head','human','id','identity','in','interface','left','log','login','member','outline','person','personal','privacy','profile','registration','screen','secure','sign','sign in','sign on','silhouette','site','ui','user','ux','web','website'),
 	),
 	'logout' => array(
 		'label'    => 'Logout',
 		'filePath' => 'logout.svg',
+		'keywords' => array('access','account','app','application','arrow','arrow pointing right','arrow right','authentication','away','components','design','door','door icon','exit','exit symbol','interface','leave','line','log','log out','login','logout','off','open door','profile','rectangle','right','screen','security','session','sign out','signing off','site','square','system','ui','user','ux','web','website'),
 	),
 	'looks' => array(
 		'label'    => 'Looks',
 		'filePath' => 'looks.svg',
+		'keywords' => array('accessory','circle','clarity','enhancement','eyeglasses','eyes','eyewear','fashion','focus','frames','glasses','half','lenses','looking','looks','magnifying glass','ophthalmology','optical','optometrist','perception','rainbow','reading glasses','see','seeing','sight','spectacles','style','sunglasses','view','vision'),
 	),
 	'looks_0' => array(
 		'label'    => 'Looks 0',
 		'filePath' => 'looks_0.svg',
+		'keywords' => array('beginning','box','character','count','counter','digit','effect','empty','filter','frame','glyph','index','integer','looks','math','none','null','number','numbers','numeric','numerical','rounded square','square','start','symbol','value','zero'),
 	),
 	'looks_1' => array(
 		'label'    => 'Looks 1',
 		'filePath' => 'looks_1.svg',
+		'keywords' => array('1','beginning','competition','count','counting','digit','exclusive','first','initial','leading','looks','major','math','mathematics','number one','numbers','numeral','numerical','one','original','position','primary','principal','ranked','ranking','single','sole','square','start','symbol','top','unique','winner'),
 	),
 	'looks_2' => array(
 		'label'    => 'Looks 2',
 		'filePath' => 'looks_2.svg',
+		'keywords' => array('digit','double','eye','eyes','glasses','lenses','look','looks','numbers','observation','oculist','opthalmology','optical','optics','pair','perceive','seeing','sight','spectacles','square','symbol','two','view','vision','visual','watch'),
 	),
 	'looks_3' => array(
 		'label'    => 'Looks 3',
 		'filePath' => 'looks_3.svg',
+		'keywords' => array('arrangement','controls','count','customization','data','digit','filter','grouping','hierarchy','information','layers','level','list','looks','menu','number 3','numbers','numerical','options','ordered','organization','priority','ranking','segmentation','sequence','settings','sort','square','stacking','symbol','three'),
 	),
 	'looks_4' => array(
 		'label'    => 'Looks 4',
 		'filePath' => 'looks_4.svg',
+		'keywords' => array('4','block','block four','count','design','digit','digit four','element','figure','four square','geometry','graphic','icon','interface','looks','looks 4','number','number four','numbers','numeral','numeral four','quantity','shape','square','symbol','ui','ux','value'),
 	),
 	'looks_5' => array(
 		'label'    => 'Looks 5',
 		'filePath' => 'looks_5.svg',
+		'keywords' => array('browse','digit','discover','enlarge','examine','explore','find','find icon','find symbol','focus','input','inspection','investigate','locate','look','look for','look through','look up','looks','magnifying glass','magnifying glass symbol','numbers','observe','query','review','scan','search','search bar','search field','search symbol','square','survey','symbol','view','zoom'),
 	),
 	'looks_6' => array(
 		'label'    => 'Looks 6',
 		'filePath' => 'looks_6.svg',
+		'keywords' => array('achievement','approval','badge','bookmark','choice','digit','endorse','evaluate','excellence','favorite','five star','gold star','highlight','important','like','looks','mark','numbers','positive','preference','premium','quality','ranking','rating','recommend','review','reward','save','select','square','star','success','symbol'),
 	),
 	'looks_7' => array(
 		'label'    => 'Looks 7',
 		'filePath' => 'looks_7.svg',
+		'keywords' => array('badge','border','box','camera','count','digit','effect','filter','frame','gallery','image','index','list','looks','number','numbers','numerical','order','outline','photo','photography','rounded square','sequence','seven','seventh','sign','square','step','symbol'),
 	),
 	'looks_8' => array(
 		'label'    => 'Looks 8',
 		'filePath' => 'looks_8.svg',
+		'keywords' => array('8','border','box','button','count','digit','eight','frame','index','indicator','label','list','looks','math','mathematical','number','numbers','numeral','numeric','order','position','ranking','rating','rounded square','sequence','sign','square','symbol','tag','typography','value'),
 	),
 	'looks_9' => array(
 		'label'    => 'Looks 9',
 		'filePath' => 'looks_9.svg',
+		'keywords' => array('9','amount','badge','border','box','count','digit','effect','filter','frame','gallery','image','index','list','looks','nine','number','numbers','numeral','numeric','order','pagination','photo','quantity','rounded square','sequence','sign','square','step','symbol','value'),
 	),
 	'loupe' => array(
 		'label'    => 'Loupe',
 		'filePath' => 'loupe.svg',
+		'keywords' => array('+','add','analyze','circle','details','discover','enlarge','explore','field','find','focus','glass','handle','input','inquiry','investigate','line','locate','look','loupe','magnify','magnifying','magnifying glass','navigation','new','plus','probe','query','research','search','seek','symbol','tool','utility','zoom'),
 	),
 	'loyalty' => array(
 		'label'    => 'Loyalty',
 		'filePath' => 'loyalty.svg',
+		'keywords' => array('achievement','award','benefit','benefits','best','bonus','card','client','credit','customer','exclusive','five point star','gift','good','gratitude','heart','loyalty','membership','miles','perk','points','points system','premium','present','prize','program','quality','recognition','reward','sparkle','special','star','subscription','tag','travel','trip','value','vip'),
 	),
 	'luggage' => array(
 		'label'    => 'Luggage',
 		'filePath' => 'luggage.svg',
+		'keywords' => array('airport','bag','baggage','belongings','box','carry','carry-on','essentials','expedition','flight','getaway','handle','holiday','hotel','journey','luggage','movement','on','packing','personal items','rectangle','square','suitcase','tourism','transport','travel','travel bag','travel essentials','travel gear','trip','trunk','vacation','vacation items'),
 	),
 	'lunch_dining' => array(
 		'label'    => 'Lunch Dining',
 		'filePath' => 'lunch_dining.svg',
+		'keywords' => array('bar','breakfast','breakfast time','brunch','cafe','canteen','cutlery','dining','dining area','dining location','dining room','dinner','dinner time','drink','eat','eating','eating area','eating place','fastfood','food','fork','hamburger','kitchen','knife','lunch','lunch time','meal','meal time','restaurant','restaurant location','service','silverware','spoon','supper'),
 	),
 	'mail' => array(
 		'label'    => 'Mail',
 		'filePath' => 'mail.svg',
+		'keywords' => array('communication','communication icon','contact','contact icon','correspondence','diagonal lines','digital','electronic mail','email','empty','envelop','envelope','fold','icon','inbox','inbox icon','internet','letter','letters','mail','message','message icon','new message','online','outline','paper','receive','rectangle','send','symbol','thin line','unread'),
 	),
 	'male' => array(
 		'label'    => 'Male',
 		'filePath' => 'male.svg',
+		'keywords' => array('account','avatar','avatar icon','body','body icon','boy','circle','figure','figure icon','gender','gender icon','head','head icon','human','human icon','identity','male','man','man icon','person','person icon','profile','profile icon','shoulders','shoulders icon','silhouette','silhouette icon','social','symbol','user','user icon'),
 	),
 	'man' => array(
 		'label'    => 'Man',
 		'filePath' => 'man.svg',
+		'keywords' => array('account','avatar','body','boy','character','figure','gender','graphic','head','human','icon','identity','individual','login','male','man','member','member profile','outline','people','person','profile','profile picture','representation','shoulders','silhouette','social','symbol','user','user account','user profile'),
 	),
 	'manage_search' => array(
 		'label'    => 'Manage Search',
 		'filePath' => 'manage_search.svg',
+		'keywords' => array('administration','configure','control','discover','explore','filter','find','find and manage','glass','history','interface','lens','locate','magnifying','magnifying glass','manage','options','organize','preferences','query','results','search','search and organize','search filters','search results','settings','system','text','tool','utility'),
 	),
 	'manufacturing' => array(
 		'label'    => 'Manufacturing',
 		'filePath' => 'manufacturing.svg',
+		'keywords' => array('adjustments','assembly','assembly line','automation','build','clockwork','cog','cogs','configuration','construction','creating','engineering','fabrication','facility','factory','gear','gears','goods','industrial','industry','machine','machinery','making','manufacturing','manufacturing process','materials','mechanical','options','plant','process','produce','producing','production','production line','refinery','repair','settings','system'),
 	),
 	'map' => array(
 		'label'    => 'Map',
 		'filePath' => 'map.svg',
+		'keywords' => array('address','atlas','cartography','city','continent','country','destination','direction','directions','discover','earth','explore','geography','gps','guide','journey','location','map','maps','marker','navigation','pin','place','point of interest','position','region','route','stop','street','territory','track','travel','world'),
 	),
 	'map_pin_heart' => array(
 		'label'    => 'Map Pin Heart',
 		'filePath' => 'map_pin_heart.svg',
+		'keywords' => array('address','beloved','destination','direction','explore','favorite','favorite spot','geotag','heart','interest','journey','like','location','love','map','maps','mark','marker','my places','navigation','personal','pin','pinpoint','place','point','position','preference','saved','selected','spot','stop','travel','wishlist'),
 	),
 	'map_search' => array(
 		'label'    => 'Map Search',
 		'filePath' => 'map_search.svg',
+		'keywords' => array('address','destination','direction','discover','explore','filter','find','find location','find place','geo','geography','glass','global positioning system','gps','locate','location','look','magnify','magnifying','magnifying glass','map','map pointer','maps','marker','navigate','navigation','pin','place','point of interest','positioning','route','search','searching','see','stop','tracking','travel'),
 	),
 	'markunread_mailbox' => array(
 		'label'    => 'Markunread Mailbox',
 		'filePath' => 'markunread_mailbox.svg',
+		'keywords' => array('alert','box','communication','deliver','delivery','envelop','envelope','flag','inbox','incoming mail','indicator','letter','letters','mail','mailbox','mark','marker','markunread','message','new','new message','notification','pending','post','post office','postal','postbox','receive','received','rectangle','send','signal','status.','symbol','unopened','unread'),
 	),
 	'massage' => array(
 		'label'    => 'Massage',
 		'filePath' => 'massage.svg',
+		'keywords' => array('alternative medicine','body','bodywork','care','deep tissue','hand','healing','health','healthcare','knead','manipulate','manual','massage','meditation','muscles','physical','press','pressure','push','reflexology','reiki','relax','relaxation','relieve','rub','shiatsu','soft tissue','spa','sports massage','therapy','touch','treatment','wellbeing','wellness'),
 	),
 	'meal_dinner' => array(
 		'label'    => 'Meal Dinner',
 		'filePath' => 'meal_dinner.svg',
+		'keywords' => array('banquet','bistro','breakfast','brunch','cafe','catering','chef','cutlery','daytime','dining','dining icon','dinner','dish','eat','eatery','food','food icon','fork','kitchen','knife','lunch','meal','mealtime','moon','nighttime','plate','restaurant','restaurant icon','serving','setting','silverware','spoon','sun','supper','table setting'),
 	),
 	'meal_lunch' => array(
 		'label'    => 'Meal Lunch',
 		'filePath' => 'meal_lunch.svg',
+		'keywords' => array('abstract','basic','bread','break time','cafeteria','canteen','catering','catering service','common','daytime','dining','dining room','eat','fast food','flat','food','food and drink','food court','food service','geometric','lunch','meal','midday meal','minimal','modern','moon','nighttime','pastry','restaurant','sandwich','simple','snack','sun'),
 	),
 	'measuring_tape' => array(
 		'label'    => 'Measuring Tape',
 		'filePath' => 'measuring_tape.svg',
+		'keywords' => array('accurate','architecture','blueprint','body','building','calibrate','construction','craft','dimensions','distance','engineering','estimation','fitness','height','imperial','instrument','length','linear','measure','measurement','measuring tape','metric','object','plan','precision','project','ruler','scale','size','straight line','tape','tool','width'),
 	),
 	'mediation' => array(
 		'label'    => 'Mediation',
 		'filePath' => 'mediation.svg',
+		'keywords' => array('agreement','alliance','arrow','arrows','binding','binding agreement','chain','circle','collaboration','communication','compromise','connected','connection','cooperation','direction','dots','group','joining','link','links','mediation','negotiation','network','nodes','partnership','relationship','resolution','right','rings','segments','team','three points','together','understanding','unity'),
 	),
 	'medical_information' => array(
 		'label'    => 'Medical Information',
 		'filePath' => 'medical_information.svg',
+		'keywords' => array('badge','card','chart','clinic','cross','data','details','document','file','folder','health','health information','health record','healthcare','history','hospital','icon','id','id card','identification','information','medical','medical chart','medical file','medical record','medicine','patient','patient data','patient history','patient record','plus sign','prescription','report','services','symbol'),
 	),
 	'medical_mask' => array(
 		'label'    => 'Medical Mask',
 		'filePath' => 'medical_mask.svg',
+		'keywords' => array('breathe','clean','coronavirus','covering','covid','disease','doctor','face','health','healthcare','hospital','hygiene','illness','isolation','mask','masks','medical','medicine','nurse','pandemic','personal protective equipment','ppe','prevention','protection','protective','quarantine','respiratory','safety','sickness','social distance','sterile','surgical','virus'),
 	),
 	'medical_services' => array(
 		'label'    => 'Medical Services',
 		'filePath' => 'medical_services.svg',
+		'keywords' => array('aid','assistance','bag','briefcase','care','clinic','cross','doctor','doctor\'s bag','emergency','first','first aid','health','health services','health symbol','healthcare','healthcare services','hospital','kit','medic','medical','medical cross','medical facility','medical help','medical kit','medical symbol','medicine','pharmacy','plus','rescue','services','treatment','wellness'),
 	),
 	'medication' => array(
 		'label'    => 'Medication',
 		'filePath' => 'medication.svg',
+		'keywords' => array('capsule','doctor','drug','drug icon','emergency','health','healthcare','healthcare icon','healthcare item','hospital','medical','medical icon','medical treatment','medication','medication icon','medicine','medicine icon','pharmaceutical','pharmacy','pharmacy icon','pill','pill icon','pills','prescription','tablet','treatment','treatment and cure','treatment icon','wellness'),
 	),
 	'meeting_room' => array(
 		'label'    => 'Meeting Room',
 		'filePath' => 'meeting_room.svg',
+		'keywords' => array('access','arch','building','business','closed','collaboration','communication','conference','door','doorway','entrance','exit','gathering','group','home','house','interior','meeting','meeting room','office','open','people','places','rectangular','room','space','square','team','threshold','work'),
 	),
 	'memory' => array(
 		'label'    => 'Memory',
 		'filePath' => 'memory.svg',
+		'keywords' => array('access','card','chip','circuit','component','computer','connection','data','device','digital','electronic','hardware','information','integrated circuit','lines','memory','micro','module','pins','processing','processor','ram','rectangle','sd','square','storage','system','technical','technology'),
 	),
 	'menstrual_health' => array(
 		'label'    => 'Menstrual Health',
 		'filePath' => 'menstrual_health.svg',
+		'keywords' => array('app icon','blood','body','calendar','cycle','cycle calendar','cycle tracking','female','female health','fertility','fitbit','glyph','gynecology','gynecology icon','health','health and wellness','health app','hygiene','medical','medical app','menstrual health','menstruation','outline','ovulation','period','period app','period cycle','period tracking','pregnancy','reproductive health','simple','tracking','wellness','woman','woman\'s health'),
 	),
 	'menu_book' => array(
 		'label'    => 'Menu Book',
 		'filePath' => 'menu_book.svg',
+		'keywords' => array('book','catalog','dictionary','dining','directory','documentation','education','food','glossary','guide','help','information','journal','knowledge','learn','library','list','literature','manual','meal','menu','notebook','novel','pages','reading','recipe','reference','research','restaurant','school','story','study','textbook','wisdom'),
 	),
 	'merge' => array(
 		'label'    => 'Merge',
 		'filePath' => 'merge.svg',
+		'keywords' => array('arrow','arrows','branches','bring together','code','combine','confluence','connect','consolidate','converging lines','data','development','direction','directions','file operations','flow','git','graph','integration','join','link','maps','merge','navigation','network','path','process','route','sign','source control','together','traffic','two into one','union','unity','version control'),
 	),
 	'mic' => array(
 		'label'    => 'Mic',
 		'filePath' => 'mic.svg',
+		'keywords' => array('audio','audio button','audio capture','audio input','audio recording','chat','communication','dictate','dictation','hear','hearing','input','keyboard','messaging','mic','mic button','microphone','microphone button','multimedia','noise','record','recorder','recording','recording button','sound','sound capture','sound input','sound recording','speak','speaker','speech','talk','voice','voice button','voice command','voice input'),
 	),
 	'military_tech' => array(
 		'label'    => 'Military Tech',
 		'filePath' => 'military_tech.svg',
+		'keywords' => array('accomplishment','achievement','air force','army','award','badge','decoration','defense','excellence','guarantee','high quality','honor','insignia','marines','medal','merit','military','navy','order','premium','privilege','prize','quality','rank','ranking','reward','ribbon','soldier','star','status','success','symbol','tech','technology','trophy','verified','veteran','warfare','win','winner'),
 	),
 	'mindfulness' => array(
 		'label'    => 'Mindfulness',
 		'filePath' => 'mindfulness.svg',
+		'keywords' => array('attention','balance','body','breathe','breathing','calm','center','concentration','control','exercise','fitbit','focus','health','healthy','lotus position','meditate','meditation','mind','mindfulness','peace','peaceful','posture','relax','relaxation','seated','spirit','spiritual','spirituality','tranquil','tranquility','wellness','yoga','zen'),
 	),
 	'mobile' => array(
 		'label'    => 'Mobile',
 		'filePath' => 'mobile.svg',
+		'keywords' => array('Android','OS','border','call','cell','cellphone','cellular','chat','communication','current','device','display','frame','gadget','handheld','hardware','iOS','mobile','orientation','outline','phone','portable','portrait','rectangle','rounded corners','screen','smartphone','stay','stroke','tablet','technology','text','vertical'),
 	),
 	'mobile_hand' => array(
 		'label'    => 'Mobile Hand',
 		'filePath' => 'mobile_hand.svg',
+		'keywords' => array('Android','OS','accessibility','action','call','cellphone','chat','communication','control','device','digital','disabled','electronics','enabled','finger','gadget','gesture','grab','grip','hand','hands','hardware','hold','holding','human','iOS','input','interaction','mobile','navigation','off','offline','on','person','phone','pointer','portable','reach','screen','slash','smartphone','technology','text','touch','user'),
 	),
 	'mode_cool' => array(
 		'label'    => 'Mode Cool',
 		'filePath' => 'mode_cool.svg',
+		'keywords' => array('adjustment','air conditioning','bar','celsius','chill','climate','climate control','cold','control','cool','decrease','degree','fahrenheit','flame','gauge','home','hvac','indicator','line','lower','measure','measurement','mode','nest','scale','setting','snowflake','temperature','thermometer','thermostat','weather'),
 	),
 	'mode_fan' => array(
 		'label'    => 'Mode Fan',
 		'filePath' => 'mode_fan.svg',
+		'keywords' => array('air','air circulation','air conditioner','air conditioning','airflow','appliance','atmospheric','breeze','circulation','climate','comfort','condition','control','cool','cooling','electric fan','environmental','exhaust','fan','hvac','mode','nest','propeller','rotating blades','setting','temperature','ventilation','ventilation system','wind'),
 	),
 	'model_training' => array(
 		'label'    => 'Model Training',
 		'filePath' => 'model_training.svg',
+		'keywords' => array('ai','algorithm','analysis','arrow','artificial intelligence','brain','bulb','computation','connection','data modeling','data science','deep learning','development','digital','futuristic','idea','innovation','inprogress','intelligence','learning','light','link','load','loading','machine learning','mind','ml','model','network','neural network','node','processing','progress','refresh','renew','restore','reverse','rotate','science','smart','system','technology','training'),
 	),
 	'money' => array(
 		'label'    => 'Money',
 		'filePath' => 'money.svg',
+		'keywords' => array('100','accounting','banking','bill','budget','card','cash','coin','commerce','cost','credit','currency','deposit','digit','dollar','dollars','economy','finance','financial','fund','investment','money','numbers','online','pay','payment','price','purchase','rate','revenue','savings','shopping','symbol','transaction','value','wealth','withdrawal'),
 	),
 	'money_bag' => array(
 		'label'    => 'Money Bag',
 		'filePath' => 'money_bag.svg',
+		'keywords' => array('advance','assets','banking','budget','cash','commerce','currency','dollar bag','earnings','economic','economy','finance','financial','funds','gain','income','investment','jackpot','lend','loan','loans','money','money bag','money sack','pay','payment','profit','prosperity','revenue','rich','sack of money','savings','treasure','value','wealth'),
 	),
 	'monitor_heart' => array(
 		'label'    => 'Monitor Heart',
 		'filePath' => 'monitor_heart.svg',
+		'keywords' => array('baseline','cardiogram','care','computer','device','diagnostics','digital health','display','doctor','ecc','ecg','ekg','electronics','fitness','health','health check','health data','health monitoring','health status','healthcare','heart','heartbeat','hospital','life','medical','medical device','monitor','patient','pulse','screen','technology','track','vital signs','wellness'),
 	),
 	'monitoring' => array(
 		'label'    => 'Monitoring',
 		'filePath' => 'monitoring.svg',
+		'keywords' => array('analysis','analytics','bar','bars','chart','data','diagram','graph','growth','health','heartbeat','increase','infographic','information','line graph','measure','measurement','medical','metrics','monitoring','performance','progress','pulse','report','rhythm','signal','statistics','tracking','trend','visual data','waveform'),
 	),
 	'mood' => array(
 		'label'    => 'Mood',
 		'filePath' => 'mood.svg',
+		'keywords' => array('add','character','chat','cheerful','circle','communication','emoji','emoticon','emotion','emotions','expression','expressions','face','feeling','feelings','glad','grin','happiness','happy','insert','joy','like','message','mood','outline','person','pleased','reaction','round','select','smile','smiley','smiling','social','survey','symbol','tag','text'),
 	),
 	'mood_bad' => array(
 		'label'    => 'Mood Bad',
 		'filePath' => 'mood_bad.svg',
+		'keywords' => array('avatar','bad','circle','circular','disappointment','dislike','distress','emoji','emotion','emotions','expression','expressions','face','feeling','feelings','frown','frowny face','glyph','icon','illustration','mood','negative','person','rating','sad','sad face','social','solid','sorrow','survey','symbol','unhappiness','unhappy','unhappy face','unpleased','unsmile','unsmiling','upset'),
 	),
 	'mood_heart' => array(
 		'label'    => 'Mood Heart',
 		'filePath' => 'mood_heart.svg',
+		'keywords' => array('affection','angry','beat','cardiology','care','emoji','emotion','emotional state','emotions','excited','expressions','face','favorite','feeling','feeling indicator','feelings','glad','happiness','happy','health','healthy','heart','heart rate','heart shape','like','love','love symbol','medical','mood','person','pleased','pulse','rhythm','romantic','sad','scared','smile','smiling','social','survey','vital signs'),
 	),
 	'moon_stars' => array(
 		'label'    => 'Moon Stars',
 		'filePath' => 'moon_stars.svg',
+		'keywords' => array('astronomy','bedtime','button','celestial','change','clear','climate','cosmos','crescent','dark mode','darkness','element','evening','glyph','home','lunar','minimal','mode','moon','nest','night','nightime','preference','quiet','security','setting','simple','sky','sleep','space','stars','switch','theme','thermostat','time','toggle','ui','weather'),
 	),
 	'mop' => array(
 		'label'    => 'Mop',
 		'filePath' => 'mop.svg',
+		'keywords' => array('broom','chore','clean','cleaning','cleaning equipment','cleaning supplies','domestic','dust','fabric','floor','handle','house cleaning','household','housekeeping','hygiene','janitor','janitorial','maintenance','mess','mop','nest','pole','polish','sanitary','scrub','service','sweeper','threads','tidy','wash','wipe'),
 	),
 	'moped' => array(
 		'label'    => 'Moped',
 		'filePath' => 'moped.svg',
+		'keywords' => array('automobile','bike','buy','car','cars','commerce','courier','delivery','dining','dispatch','driving','drop off','fast','food','line icon','logistics','maps','moped','motorcycle','movement','order','pick up','purchase','quick','riding','scooter','service','shipping','shop','store','transport','transportation','travel','two-wheeled','urban','vehicle','vespa'),
 	),
 	'moped_package' => array(
 		'label'    => 'Moped Package',
 		'filePath' => 'moped_package.svg',
+		'keywords' => array('automobile','bike','box','car','cars','courier','delivery','delivery app','delivery service','e-commerce','ecommerce','express','fast','goods','logistics','maps','moped','motorcycle','motoring','order','package','parcel','quick','retail','ride','scooter','shipment','shipping','transit','transport','transportation','travel','two-wheeled','urban','vehicle','vespa'),
 	),
 	'more' => array(
 		'label'    => 'More',
 		'filePath' => 'more.svg',
+		'keywords' => array('3','action','additional','archive','bookmark','button','circle','content','context','control','details','dots','ellipsis','etc','expand','extra','favorite','icon','indent','information','label','list','menu','menu item','more','navigation','options','overflow','remember','reveal','rounded','save','secondary','settings','stamp','sticker','tab','tag','tertiary','three','three dots','vertical'),
 	),
 	'mosque' => array(
 		'label'    => 'Mosque',
 		'filePath' => 'mosque.svg',
+		'keywords' => array('architecture','building','dome','faith','holy place','ideology','islam','islamic','islamic architecture','islamic art','islamic culture','islamic history','landmark','masjid','middle east','minaret','mosque','muslim','orient','pilgrimage','prayer','ramadan','religion','religious building','sanctuary','spiritual','structure','temple','tourism','travel','worship'),
 	),
 	'motorcycle' => array(
 		'label'    => 'Motorcycle',
 		'filePath' => 'motorcycle.svg',
+		'keywords' => array('adventure','automobile','bicycle','bike','biking','car','cars','commuting','courier','delivery','direction','engine','freedom','handlebars','journey','maps','mobility','motorbike','motorcycle','movement','public','racing','ride','road','scooter','seat','speed','sport','street','transport','transportation','travel','two wheels','urban','vehicle','wheels'),
 	),
 	'mountain_flag' => array(
 		'label'    => 'Mountain Flag',
 		'filePath' => 'mountain_flag.svg',
+		'keywords' => array('accomplishment','achievement','adventure','climb','destination','directional','flag','geography','geotag','goal','google play','hike','landmark','landscape','location','marker','mountain','mountain top','nature','navigation','outdoors','peak','point of interest','self help','success','summit','target','tourism','trail','travel','trekking'),
 	),
 	'mouse' => array(
 		'label'    => 'Mouse',
 		'filePath' => 'mouse.svg',
+		'keywords' => array('action','click','computer','computing','control','cursor','desktop','device','digital','hardware','input','interaction','laptop','minimal','mouse','navigation','object','outline','peripheral','pointer','pointing device','scrolling','select','shape','simple','technology','touchscreen','trackpad','wireless'),
 	),
 	'movie' => array(
 		'label'    => 'Movie',
 		'filePath' => 'movie.svg',
+		'keywords' => array('action','camera','cinema','clapper','clapperboard','clip','creation','diagonal','director','editor','entertainment','film','filmmaking','hollywood','media','movie','multimedia','production','recording','rectangle','shoot','show','slate','stripes','studio','take','video'),
 	),
 	'moving' => array(
 		'label'    => 'Moving',
 		'filePath' => 'moving.svg',
+		'keywords' => array('action','active','activity','advancing','alive','animate','arrow','change','changing','direction','dynamic','evolving','flowing','forward','going','migration','motion','move','movement','moving','moving object','navigation','onward','proceeding','progress','progression','relocate','shift','transferring','transition','transport','travel','up'),
 	),
 	'museum' => array(
 		'label'    => 'Museum',
 		'filePath' => 'museum.svg',
+		'keywords' => array('ancient','architecture','art','artifact','attraction','building','collection','columns','corinthian','culture','destination','doric','education','estate','event','exhibit','exhibition','exploration','explore','gallery','historic','history','ionic','knowledge','landmark','learning','local','monument','museum','neoclassical','pillars','places','real','see','shop','store','structure','tour','tourism','travel'),
 	),
 	'music_note' => array(
 		'label'    => 'Music Note',
 		'filePath' => 'music_note.svg',
+		'keywords' => array('audio','audio file','audio icon','audiotrack','clef','composition','eighth note','key','listen','media','media controls','melody','music','music icon','musical','note','play','player','playlist','quaver','rhythm','score','song','sound','sound icon','track','tune','waveform'),
 	),
 	'music_note_2' => array(
 		'label'    => 'Music Note 2',
 		'filePath' => 'music_note_2.svg',
+		'keywords' => array('angled line','artistic','audio','audio icon','audiotrack','bass clef','circular element','composition','entertainment','key','listen','media','melody','music','music icon','musical','musical instrument','musical scale','note','play','quarter note','quaver','rhythm','shape','song','sound','sound icon','symbol','track','treble clef','tune'),
 	),
 	'my_location' => array(
 		'label'    => 'My Location',
 		'filePath' => 'my_location.svg',
+		'keywords' => array('area','center location','circle','compass','coordinates','current location','destination','detection','direction','find location','fixed location','geographic','geolocate','gps','locate me','location','map','maps','marker','my location','navigation','pin','pinpoint','place','point','position','precise','spot','stop','target location','track location','user location','where am i'),
 	),
 	'mystery' => array(
 		'label'    => 'Mystery',
 		'filePath' => 'mystery.svg',
+		'keywords' => array('action','add','append','button','calculations','combine','control','create','extend','eye','eyeball','find','google play','horizontal line','increase','insert','join','line','look','magnify','magnify glass','magnifying','math','new','plus','positive','search','see','sign','sum','symbol','thrillers','vertical line'),
 	),
 	'nature' => array(
 		'label'    => 'Nature',
 		'filePath' => 'nature.svg',
+		'keywords' => array('biology','bloom','botanical','botany','branch','eco','ecology','environment','environmental','floral','flourish','foliage','forest','garden','gardening','green','grow','growth','leaf','leaves','life','natural','nature','organic','outdoor','outside','park','plant','sprout','stem','tree','vegetation','wilderness'),
 	),
 	'nature_people' => array(
 		'label'    => 'Nature People',
 		'filePath' => 'nature_people.svg',
+		'keywords' => array('activity','adventure','body','camping','community','environment','exploring','figures','forest','gathering','green','group','hiking','human','landscape','mountain','natural','nature','outdoor','outdoors','outside','park','people','person','recreation','silhouette','together','trail','tree','trees','walking','wilderness'),
 	),
 	'navigation' => array(
 		'label'    => 'Navigation',
 		'filePath' => 'navigation.svg',
+		'keywords' => array('arrow','compass','course','destination','direction','directions','discovery','explore','find','gps','guide','journey','locate','location','map','maps','mark','menu','navigation','orientation','path','pin','place','point','pointer','position','road','route','search','site','stop','track','travel','wayfinding'),
 	),
 	'near_me' => array(
 		'label'    => 'Near Me',
 		'filePath' => 'near_me.svg',
+		'keywords' => array('area','arrow','compass','current location','destination','direction','directions','discover','explore','find','geolocation','geotagging','local','locate','locate me','locate user','location','maps','me','my location','navigation','near','nearby','neighborhood','pin','pinpoint','place','point','pointer','points of interest','position','precise','precise location','stop','travel','vicinity'),
 	),
 	'nest_eco_leaf' => array(
 		'label'    => 'Nest Eco Leaf',
 		'filePath' => 'nest_eco_leaf.svg',
+		'keywords' => array('bio','clean','climate','climate change','conservation','earth','eco','ecology','economy','efficiency','energy','environment','environmental','green','greenhouse','growth','home','leaf','natural','nature','nest','organic','plant','power','renewable','renewable energy','resources','responsible','saving','sustainability','thermostat'),
 	),
 	'network_intelligence' => array(
 		'label'    => 'Network Intelligence',
 		'filePath' => 'network_intelligence.svg',
+		'keywords' => array('alert','analysis','architecture','brain','clever','communication','computing','connected','connection','data','diagram','digital','flow','global','graph','grid','information','infrastructure','insight','intelligence','internet','it','links','mapping','network','nodes','relationships','signal','smart','structure','system','technology','visualization','web','wifi','world'),
 	),
 	'network_node' => array(
 		'label'    => 'Network Node',
 		'filePath' => 'network_node.svg',
+		'keywords' => array('analytics','chart','communication','computer network','connect','connection','data','data points','diagram','digital','flow','graph','hub','infographic','infrastructure','internet','link','model','network','networking','node','nodes','organization','point','relations','router','server','structure','system','technology','transfer','web','wifi','wlan'),
 	),
 	'neurology' => array(
 		'label'    => 'Neurology',
 		'filePath' => 'neurology.svg',
+		'keywords' => array('analysis','anatomy','biology','body','brain','brain function','clinic','clinical','complex','connections','doctor','head','health','healthcare','hospital','human','human body','intelligence','laboratory','learning','medical','memory','mental','mind','nerve','nervous system','neurology','organ','psychology','research','science','specialist','thought'),
 	),
 	'news' => array(
 		'label'    => 'News',
 		'filePath' => 'news.svg',
+		'keywords' => array('article','article icon','blog','communication','current events','data','doc','document','drive','feed','file','folder','folders','headline','information','journal','knowledge','learn','lines','magazine','media','news','news icon','newspaper','newspaper icon','notes','page','paper','press','publication','reading','reading icon','rectangular','report','sheet','slide','story','text','update','writing'),
 	),
 	'newsmode' => array(
 		'label'    => 'Newsmode',
 		'filePath' => 'newsmode.svg',
+		'keywords' => array('article','card','content','document','feed','icon','information','magazine','media','mode','news','newspaper','page','paper','publication','reading','rectangle','shape','square','story','symbol','text','tile'),
 	),
 	'newspaper' => array(
 		'label'    => 'Newspaper',
 		'filePath' => 'newspaper.svg',
+		'keywords' => array('article','book','communication','current events','daily','data','doc','document','drive','file','folder','folders','headline','information','journalism','lines','magazine','media','news','newspaper','notes','page','pages','paper','press','print','publication','reading','rectangle','report','sheet','slide','square','text','update','writing'),
 	),
 	'newsstand' => array(
 		'label'    => 'Newsstand',
 		'filePath' => 'newsstand.svg',
+		'keywords' => array('archive','article','books','browse','collection','commerce','content','display','information','kiosk','library','literature','location','magazine','magazines','media','media.','news','newspaper','newspapers','newsstand','periodicals','place','print','publications','publications stand','purchase','reading','retail','sale','shelves','shop','shopping','stack','stand','store','vendor'),
 	),
 	'nightlife' => array(
 		'label'    => 'Nightlife',
 		'filePath' => 'nightlife.svg',
+		'keywords' => array('activity','alcohol','bar','beer','beverage','bottle','celebrate','cheers','club','cocktail','dance','disco','drink','drinks','entertainment','evening','event','food','fun','gathering','glass','happy hour','leisure','liquor','lounge','music','night','nightlife','note','party','pub','recreation','social','toast','wine'),
 	),
 	'nightlight' => array(
 		'label'    => 'Nightlight',
 		'filePath' => 'nightlight.svg',
+		'keywords' => array('astronomy','bedtime','brightness','celestial','circle','crescent','dark','display','disturb','filled','graphic','icon','light','mode','moon','night','nightlight','round','setting','shape','sky','sleep','star','stars','symbol','theme','toggle','view'),
 	),
 	'no_drinks' => array(
 		'label'    => 'No Drinks',
 		'filePath' => 'no_drinks.svg',
+		'keywords' => array('alcohol','alcoholic beverages','alert','bar','beverage','beverages','bottle','circle','cocktail','cup','diagonal line','drink','drinks','event','food','food and drink','forbidden','glass','liquid','liquor','no','no drinks','non-alcoholic beverages','not allowed','place','prohibited','prohibition','regulation','restaurant','restricted','restriction','rule','sign','slash','symbol','warning','wine'),
 	),
 	'no_food' => array(
 		'label'    => 'No Food',
 		'filePath' => 'no_food.svg',
+		'keywords' => array('alert','allergy','blocked','caution','circle','diet','dining','disabled','drink','eating restriction','enabled','exclusion','fastfood','food','food restricted','forbidden','forbidden symbol','hamburger','icon','kitchen','limitation','meal','no','no food','no symbol','not allowed','off','off limits','on','prohibited','restaurant','restricted','restriction','slash','snack','symbol','unavailable','unavailable food','warning'),
 	),
 	'nordic_walking' => array(
 		'label'    => 'Nordic Walking',
 		'filePath' => 'nordic_walking.svg',
+		'keywords' => array('active','activity','athlete','athletic','body','entertainment','equipment','exercise','figure','fitness','health','hike','hiking','hobby','human','movement','nature','nordic','nordic walking','outdoor','pedestrian','people','person','poles','recreation','silhouette','social','sports','sticks','trail','travel','trek','two poles','walker','walking','walking stick','wellness','workout'),
 	),
 	'notes' => array(
 		'label'    => 'Notes',
 		'filePath' => 'notes.svg',
+		'keywords' => array('add','article','checklist','comment','content','create','diary','doc','document','draft','edit','entry','file','journal','lines','list','manage','memo','message','note','notes','page','paper','paragraph','record','reminder','report','scratchpad','sheet','text','write','writing','written'),
 	),
 	'notifications' => array(
 		'label'    => 'Notifications',
 		'filePath' => 'notifications.svg',
+		'keywords' => array('active','alarm','alert','announcement','app','bell','chime','communication','control','ding','follow','hear','icon','inbox','listen','mail','message','none','notification','notifications','notify','outline','preferences','reminder','ring','setting','shape','sound','subscribe','symbol','system','toggle','unread','update'),
 	),
 	'nutrition' => array(
 		'label'    => 'Nutrition',
 		'filePath' => 'nutrition.svg',
+		'keywords' => array('apple','breakfast','calorie','calories','cutlery','diet','diet plan','dining','dinner','dishware','eat','food','fork','fruit','health','healthy','ingredients','knife','knife and fork','lunch','meal','mealtime','menu','minerals','nutrition','orange','produce','restaurant','restaurant location','silver','silverwear','vitamins','wellness'),
 	),
 	'oil_barrel' => array(
 		'label'    => 'Oil Barrel',
 		'filePath' => 'oil_barrel.svg',
+		'keywords' => array('barrel','black gold','commodity','container','crude oil','diesel','droplet','drum','economic','energy','fuel','gas','gasoline','industrial','industry','logistics','nest','oil','oil barrel','oil drum','petrol','petroleum','power','production','refinery','reserve','resource','shipping','storage','supply','tank','transportation','water'),
 	),
 	'online_prediction' => array(
 		'label'    => 'Online Prediction',
 		'filePath' => 'online_prediction.svg',
+		'keywords' => array('ai','analysis','analytics','artificial intelligence','bulb','business','chart','computer','connection','curve','data','diagram','forecast','future','graph','growth','idea','increase','information','light','line','machine learning','monitor','network','online','online prediction','prediction','report','screen','signal','statistics','technology','trend','up','wireless'),
 	),
 	'orbit' => array(
 		'label'    => 'Orbit',
 		'filePath' => 'orbit.svg',
+		'keywords' => array('abstract','astronomy','circle','communication','concept','connection','core','cosmos','data','diagram','dv360','element','exploration','graphic','illustration','information','intelligence','line','link','movement','network','nodes','nucleus','orbit','outer space','path','planet','ring','satellite','science','solar system','space','symbol','system','technology','trajectory'),
 	),
 	'order_approve' => array(
 		'label'    => 'Order Approve',
 		'filePath' => 'order_approve.svg',
+		'keywords' => array('approval','approve','assignment','check','checklist','commerce','complete','compliance','confirmation','document','done','file','finished','form','inventory','items','job','line items','list','order','paper','processing','products','purchase','shopping','stock','task','transaction','validation','verification'),
 	),
 	'orders' => array(
 		'label'    => 'Orders',
 		'filePath' => 'orders.svg',
+		'keywords' => array('box','checklist','data','delivery','details','document','documents','entries','filing','history','horizontal lines','inventory','items','line','lines','list','list items','listing','mail','management','notes','numbered list','numbering','open','order','orders','packaged','paper','purchase','records','report','rows','sales','sorting','transaction'),
 	),
 	'outbound' => array(
 		'label'    => 'Outbound',
 		'filePath' => 'outbound.svg',
+		'keywords' => array('arrow','away','basic','box','circle','diagonal arrow','directional','element','exit','export','external','jump','leaving','line','link','move','navigation','new window','open','outbound','outline','outside','redirect','right','right arrow','share','simple','square','stroke','symbol','up','up arrow'),
 	),
 	'outdoor_grill' => array(
 		'label'    => 'Outdoor Grill',
 		'filePath' => 'outdoor_grill.svg',
+		'keywords' => array('appliance','backyard','barbecue','barbeque','bbq','charcoal','chimney','cook','cooking','cookout','dining','eating','entertainment','equipment','fire','food','grill','heat','home','house','kitchenware','legs','leisure','lid','meat','outdoor','outdoor grill','outdoor kitchen','outside','party','patio','picnic','rectangular','smoke','summer'),
 	),
 	'owl' => array(
 		'label'    => 'Owl',
 		'filePath' => 'owl.svg',
+		'keywords' => array('academic','animal','beak','bird','creature','ears','education','eyes','face','head','intelligence','knowledge','learning','mascot','nature','night','nocturnal','owl','research','smart','study','symbol','university','wildlife','wisdom','wise'),
 	),
 	'pace' => array(
 		'label'    => 'Pace',
 		'filePath' => 'pace.svg',
+		'keywords' => array('activity','arrow','athlete','clock','distance','exercise','figure','fitness','gauge','indicator','journey','measure','meter','movement','pace','path','person','progression','race','rate','rhythm','running','running track','silhouette','speed','sports','sprint','stopwatch','tempo','time','timer','track','travel','walk'),
 	),
 	'package' => array(
 		'label'    => 'Package',
 		'filePath' => 'package.svg',
+		'keywords' => array('box','boxes','cargo','carton','container','crate','delivery','distribution','freight','goods','inventory','item','logistics','mail','move','object','open box','order','package','packages','parcel','post','postal','product','received','rectangle','send','shipment','shipping','square','stamp','storage','supplies','transport','unpack','warehousing'),
 	),
 	'package_2' => array(
 		'label'    => 'Package 2',
 		'filePath' => 'package_2.svg',
+		'keywords' => array('box','boxes','carton','delivery','geometric','gift','goods','inventory','lines','logistics','mail','merchandise','move','open box','order','package','packages','parcel','post','postal','product','send','shipment','shipping','square','stamp','storage','transport','unboxing','warehouse'),
 	),
 	'padel' => array(
 		'label'    => 'Padel',
 		'filePath' => 'padel.svg',
+		'keywords' => array('active','activity','athlete','athletic','ball','bat','competition','court','entertainment','equipment','exercise','fitness','game','gear','healthy','hobby','leisure','paddle','padel','physical','play','racket','recreation','social','sport','sports','sports equipment','tennis'),
 	),
 	'paid' => array(
 		'label'    => 'Paid',
 		'filePath' => 'paid.svg',
+		'keywords' => array('amount','balance','banknote','bill','business','buy','card','cash','circle','coin','commerce','cost','credit','currency','debt','dollar','dollars','e-commerce','economic','expense','finance','income','monetization','money','on','online','paid','pay','payment','price','purchase','savings','shopping','symbol','transaction','value','wealth'),
 	),
 	'palette' => array(
 		'label'    => 'Palette',
 		'filePath' => 'palette.svg',
+		'keywords' => array('appearance','art','artist','artistic','brush','color','colors','creative','customization','customize','design','designer','draw','drawing','editor','filters','graphic','hues','paint','painting','palette','shades','spectrum','style','swatch','theme','tint','tints','tone','tones','visual'),
 	),
 	'pallet' => array(
 		'label'    => 'Pallet',
 		'filePath' => 'pallet.svg',
+		'keywords' => array('bars','box','cargo','commercial','construction','crate','delivery','distribution','factory','freight','goods','handling','industrial','inventory','lines','load','logistics','manufactory','movement','pallet','rectangular','shipping','stack','storage','supply chain','transport','transportation','warehouse','wood'),
 	),
 	'paragliding' => array(
 		'label'    => 'Paragliding',
 		'filePath' => 'paragliding.svg',
+		'keywords' => array('activity','adventure','aerial','air','altitude','athlete','athletic','body','entertainment','exercise','exploration','extreme','flight','fly','flying','freedom','fun','gliding','hobby','human','journey','landscape','leisure','nature','outdoor','parachute','paragliding','people','person','recreation','sail','sky','skydiving','social','sport','sports','thrilling','tourism','travel','vacation','wind','wing'),
 	),
 	'park' => array(
 		'label'    => 'Park',
 		'filePath' => 'park.svg',
+		'keywords' => array('area','attraction','destination','environment','fresh','garden','green space','land','landscape','leisure','local','location','map','monument','nature','outdoor','outside','park','pin','plant','preserve','public space','recreation','relaxation','tree','trees'),
 	),
 	'parking_meter' => array(
 		'label'    => 'Parking Meter',
 		'filePath' => 'parking_meter.svg',
+		'keywords' => array('auto','automate','automobile','car','cars','circle','city','clock','coin','display','expired','fine','indicator','location','machine','meter','money','park','parking','parking meter','payment','penalty','pole','rectangle','spot','street','ticket','time','timer','town','transportation','urban','vehicle'),
 	),
 	'parking_sign' => array(
 		'label'    => 'Parking Sign',
 		'filePath' => 'parking_sign.svg',
+		'keywords' => array('area','auto','automobile','car','cars','designated','direction','geometry','guidance','information','letter p','location','lot','map','meter','navigation','p','parking','public','road','route','shape','sign','space','spot','square','street','symbol','traffic','transport','transportation','uppercase p','vehicle'),
 	),
 	'parking_valet' => array(
 		'label'    => 'Parking Valet',
 		'filePath' => 'parking_valet.svg',
+		'keywords' => array('attendant','auto','automative','automobile','automotive','capital p','car','cars','concierge','drop off','garage','human','letter p','location','lot','map','p','parking','people','person','pick up','rectangle','road','service','sign','space','spot','square','symbol','traffic','transport','transportation','travel','valet','vehicle'),
 	),
 	'partly_cloudy_day' => array(
 		'label'    => 'Partly Cloudy Day',
 		'filePath' => 'partly_cloudy_day.svg',
+		'keywords' => array('atmosphere','circle','climate','cloud','cloud and sun','condition','curves','day','day sky','daytime','forecast','half cloud','half sun','meteorological','meteorology','nature','outdoor','partly cloudy','partly obscured','partly sunny','sky','sky condition','sun','sun behind cloud','sunny','temperature','weather','weather app','weather forecast','weather icon'),
 	),
 	'partner_exchange' => array(
 		'label'    => 'Partner Exchange',
 		'filePath' => 'partner_exchange.svg',
+		'keywords' => array('agreement','arrow','arrows','body','business','collaborate','collaboration','connect','connect partners','couple','deal','diamond','double arrow','exchange','gem','greeting','group','handshake','horizontal','human','left arrow','line','link','link partners','network','outline','partner','partner link','partnership','people','person','relationship','right arrow','side to side','stroke','swap','trade','transaction','transfer'),
 	),
 	'partner_heart' => array(
 		'label'    => 'Partner Heart',
 		'filePath' => 'partner_heart.svg',
+		'keywords' => array('affection','body','button','cardiology','connect','couple','element','emotion','engagement','favorite','feelings','graphic','greeting','group','handshake','health','heart','heartbeat','human','icon','isolated','like','love','medical','organ','outline','partner','people','person','pulse','relationship','romance','shape','symbol','ui element','valentine','vector'),
 	),
 	'passport' => array(
 		'label'    => 'Passport',
 		'filePath' => 'passport.svg',
+		'keywords' => array('authorized','book','booklet','border','citizenship','credentials','crossing','document','entry','exit','globe','government','id','identification','identity','immigration','international','license','official','paper','passbook','passport','permit','personal','profile','secure','stamp','travel','validated','verified','visa','world'),
 	),
 	'pause' => array(
 		'label'    => 'Pause',
 		'filePath' => 'pause.svg',
+		'keywords' => array('action','audio','break','button','command','control','controls','function','halt','hold','inactivity','interlude','media','media control','music','parallel lines','pause','pending','playback control','player','rectangle','standby','stop','suspend','temporary','two lines','vertical lines','video','waiting'),
 	),
 	'pause_circle' => array(
 		'label'    => 'Pause Circle',
 		'filePath' => 'pause_circle.svg',
+		'keywords' => array('audio','bars','break','button','circle','circular','control','controls','filled','hold','interface','media','media controls','music','outline','pause','play','playback','player','resume','rounded','shape','stop','suspend','symbol','two lines','vertical','video','wait'),
 	),
 	'payments' => array(
 		'label'    => 'Payments',
 		'filePath' => 'payments.svg',
+		'keywords' => array('bank','banking','bill','bills','buy','card','cash','coin','commerce','cost','credit','credit card','currency','debit card','dollar','dollars','expense','finance','financial','income','layer','money','multiple','online','pay','payment','payments','price','purchase','rectangle','shop','shopping','store','symbol','transaction','wallet'),
 	),
 	'pedal_bike' => array(
 		'label'    => 'Pedal Bike',
 		'filePath' => 'pedal_bike.svg',
+		'keywords' => array('active','automobile','bicycle','bike','car','cars','chain','commute','cycle','cycling','direction','exercise','fitness','frame','handlebars','human','maps','movement','outdoor','park','path','pedal','pedaling','public','recreation','ride','riding','road','route','scooter','seat','sport','trail','transportation','travel','two wheels','vehicle','vespa','wheels'),
 	),
 	'pediatrics' => array(
 		'label'    => 'Pediatrics',
 		'filePath' => 'pediatrics.svg',
+		'keywords' => array('baby','bottle','care','checkup','child','children\'s health','clinic','diagnosis','doctor','examination','health','health services','healthcare','healthcare professional','heart','heartbeat','hospital','infant','line icon','medical','medical symbol','medicine','newborn','outline','pediatrician','pediatrics','pulse','pulse line','stethoscope','toddler','treatment'),
 	),
 	'pentagon' => array(
 		'label'    => 'Pentagon',
 		'filePath' => 'pentagon.svg',
+		'keywords' => array('abstract','angled','basic','clean','concept','element','facet','filled','five point','five sides','five-sided','form','geometric','graphic','icon','illustration','line art','minimal','modern','object','outline','pentagon','polygon','shape','sharp','simple','solid','structure','symbol','symmetrical','vector'),
 	),
 	'people_size_decrease' => array(
 		'label'    => 'People Size Decrease',
 		'filePath' => 'people_size_decrease.svg',
+		'keywords' => array('accounts','age progression','age sharing','avatar','chart','classification','committee','decrease','demographics','descending','downsize','face','family','friends','generation','group','height','hierarchy','human','humans','minimizing','network','order','people','persons','population','profiles','progression','ranking','reduce','scale','shrink','silhouette','size','social','sort','team','user','users'),
 	),
 	'people_size_increase' => array(
 		'label'    => 'People Size Increase',
 		'filePath' => 'people_size_increase.svg',
+		'keywords' => array('accessibility','accounts','age','age progression','age sharing','ascending','avatars','chart','committee','demographic','development','enlarge','evolution','expansion','face','family','figures','friends','generation','growing','growth','height','hierarchy','human','humans','increase','level','network','people','persons','population','profiles','progression','resize','scale','scale up','size','social','statistic','steps','team','users'),
 	),
 	'percent' => array(
 		'label'    => 'Percent',
 		'filePath' => 'percent.svg',
+		'keywords' => array('analysis','arithmetic','calculation','chart','circle','completion','data','diagonal line','discount','dot','geometry','graph','interest','math','metric','number','numbers','numerical','percent','percentage','progress','proportion','rate','ratio','representation','savings','sign','slash','statistics','symbol','value'),
 	),
 	'percent_discount' => array(
 		'label'    => 'Percent Discount',
 		'filePath' => 'percent_discount.svg',
+		'keywords' => array('bargain','calculation','calculations','commerce','commercial','coupon','deal','discount','e-commerce','economy','finance','financial','marketing','math','mathematics','money','numbers','percent','percent sign','percentage','price reduction','promotion','retail','sale','savings','seal','shopping','sign','special offer','symbol'),
 	),
 	'perm_media' => array(
 		'label'    => 'Perm Media',
 		'filePath' => 'perm_media.svg',
+		'keywords' => array('archive','arrangement','collection','content','copy','data','digital library','doc','document','documents','duplicate','file','files','folder','folders','grouping','image','landscape','layers','layers of files','library','media','media library','mountain','mountains','multimedia','multiple','order','organization','organized files','paper documents','papers','perm','perm media','photo','photography','picture','records','sheets','sheets of paper','stack','stacked documents','storage'),
 	),
 	'person' => array(
 		'label'    => 'Person',
 		'filePath' => 'person.svg',
+		'keywords' => array('account','avatar','avatar filled','avatar outline','body','circle','contact','face','figure','filled','head','human','identity','individual','login','member','my account','my profile','outline','people','perm identity','person','profile','register','shoulders','silhouette','user','user account','user identity','user profile'),
 	),
 	'person_add' => array(
 		'label'    => 'Person Add',
 		'filePath' => 'person_add.svg',
+		'keywords' => array('+','account','account outline','add','add contact','add friend','add person','add user','avatar','contact','contact outline','create','face','friend','friend request','head and shoulders','human','invite','invite friend','invite user','man','new','new person','new user','people','person','person outline','plus','plus sign','profile','profile outline','symbol','user','user outline'),
 	),
 	'person_apron' => array(
 		'label'    => 'Person Apron',
 		'filePath' => 'person_apron.svg',
+		'keywords' => array('account','apron','avatar','baker','chef','cook','cooking','employee','face','figure','food','graphic','human','icon','illustration','job','kitchen','occupation','people','person','profession','profile','restaurant','server','service','silhouette','staff','symbol','uniform','user','worker'),
 	),
 	'person_celebrate' => array(
 		'label'    => 'Person Celebrate',
 		'filePath' => 'person_celebrate.svg',
+		'keywords' => array('achievement','award','body','celebrate','celebration','character','completed','completion','confetti','done','ecstatic','excited','festive','figure','finished','goal','hands up','happy','human','joy','juggle','milestone','party','people','person','play','positive','raising arms','ribbon','shapes','silhouette','stick figure','success','victory','win'),
 	),
 	'person_check' => array(
 		'label'    => 'Person Check',
 		'filePath' => 'person_check.svg',
+		'keywords' => array('accepted','account','achievement','add','approve','approved','authenticated','authorized','avatar','body','check','checkmark','complete','confirmed','correct','done','face','figure','head','human','identity','identity verification','man','mark','ok','people','person','plus','profile','security','select','status','success','tick','user','valid','validate','verified','yes'),
 	),
 	'person_heart' => array(
 		'label'    => 'Person Heart',
 		'filePath' => 'person_heart.svg',
+		'keywords' => array('account','appreciate','avatar','body','cardiology','care','face','favorite','favorite user','graphic','health','health status','healthcare','heart','human','icon','identity','individual','like','love','loved one','medical','medical record','patient','people','person','personal','personal health','profile','pulse','shape','silhouette','symbol','user','user account','user profile','well-being','wellness'),
 	),
 	'person_play' => array(
 		'label'    => 'Person Play',
 		'filePath' => 'person_play.svg',
+		'keywords' => array('account','avatar','body','button','celebrate','circle','confetti','control','festive','fill','glyph','happy','head','human','initiate','juggle','launch','media','people','person','play','profile','run','shape','shapes','silhouette','start','symbol','triangle','user','video'),
 	),
 	'person_raised_hand' => array(
 		'label'    => 'Person Raised Hand',
 		'filePath' => 'person_raised_hand.svg',
+		'keywords' => array('agreement','answer','attendee','attention','avatar','body','class','figure','gesture','graphic','greeting','group','hand','help','human','icon','lifted','meeting','participant','participation','people','person','question','raise','shape','silhouette','symbol','user','volunteer','wave'),
 	),
 	'person_search' => array(
 		'label'    => 'Person Search',
 		'filePath' => 'person_search.svg',
+		'keywords' => array('account','avatar','body','circle','contact','contact search','diagonal line','discover','face','find','find contact','find friend','find person','find profile','find user','friend','friend search','glass','handle','head','human','investigate','locate contact','locate person','locate profile','locate user','look','lookup','loupe','magnify','magnifying','magnifying glass','people','person','person search','profile','profile search','search','silhouette','torso','user','user search','zoom'),
 	),
 	'personal_injury' => array(
 		'label'    => 'Personal Injury',
 		'filePath' => 'personal_injury.svg',
+		'keywords' => array('accident','accident claim','aid','anatomy','arm','bandage','body','bone','broke','broken bone','broken leg','cast','crutches','disability','emergency','foot','fracture','fractured leg','health','healthcare','human','injury','insurance','leg','legal','lower limb','medical','orthopedics','pain','patient','people','person','personal','personal injury','shin','skeletal','sling','social','support','trauma','walking aid'),
 	),
 	'pet_supplies' => array(
 		'label'    => 'Pet Supplies',
 		'filePath' => 'pet_supplies.svg',
+		'keywords' => array('accessories','animal','bone','bowl','care','cat','collar','commerce','companion','dog','feeding','food','grooming','health','hygiene','kitten','leash','love','paw print','pet','play','puppy','retail','shopping','store','supplies','toy','treat','veterinary','water'),
 	),
 	'pets' => array(
 		'label'    => 'Pets',
 		'filePath' => 'pets.svg',
+		'keywords' => array('adoption','animal','animal foot','animal icon','animal print','animal shelter','animal symbol','animal tracks','animals','cat','dog','footprint','hand','mark','paw','paw mark','paw print','pet','pet care','pet friendly','pet icon','pet symbol','pets','print','rescue','shape','tracking','trail','vet','veterinary','walk'),
 	),
 	'phishing' => array(
 		'label'    => 'Phishing',
 		'filePath' => 'phishing.svg',
+		'keywords' => array('alert','attack','block','caution','crime','cyber security','cybercrime','danger','digital','email','exclamation','fish','fishing','flag','fraud','hook','internet security','malware','network','online safety','phishing','protection','report','scam','security','shield','spam','threat','triangle','virus','vulnerability','warning','web security'),
 	),
 	'phone_enabled' => array(
 		'label'    => 'Phone Enabled',
 		'filePath' => 'phone_enabled.svg',
+		'keywords' => array('active','answer','audio','available','call','cell','communication','connect','contact','conversation','device','dial','enabled','handset','hardware','mobile','on','phone','pickup','receiver','ringing','talk','telephone','voice'),
 	),
 	'phone_in_talk' => array(
 		'label'    => 'Phone in Talk',
 		'filePath' => 'phone_in_talk.svg',
+		'keywords' => array('active call','audio','call','call in progress','calling','cell','cellular','chat','communication','communication device','connected','connection','contact','conversation','data','device','handset','hardware','in','line','line active','mobile','network','ongoing call','phone','phone call','scan','service','signal','sound','sound waves','speaker','speaking','talk','talk line','talking','telephone','telephone call','voice','voice communication','volume','waves','wireless'),
 	),
 	'photo_album' => array(
 		'label'    => 'Photo Album',
 		'filePath' => 'photo_album.svg',
+		'keywords' => array('album','archive','bookmark','browsing','collection','collection of photos','digital album','gallery','image','image gallery','images','label','library','media','memories','memories album','mountain','mountains','multimedia','organization','photo','photo album','photo collection','photo storage','photography','photos','picture','pictures','portfolio','rectangle','ribbon','save','scrapbook','snapshots','square','stacked rectangles','stacked squares','tag','viewing','visual archive','visual content','visual library'),
 	),
 	'photo_camera' => array(
 		'label'    => 'Photo Camera',
 		'filePath' => 'photo_camera.svg',
+		'keywords' => array('analog','button','camera','capture','circle','device','digital','film','icon','image','input','lens','media','movie','multimedia','multimedia input','photo','photograph','photography','picture','record','shoot','shutter','square','symbol','technology','video','videography','visual'),
 	),
 	'photo_library' => array(
 		'label'    => 'Photo Library',
 		'filePath' => 'photo_library.svg',
+		'keywords' => array('album','archive','assets','browse','catalog','collection','compilation','data.','directory','display','files','image','image gallery','layers','library','management','media','mountain','mountains','multimedia','organization','organize','overlay','photo','photo library','photography','photos','picture','pictures','rectangles','repository','squares','stack','storage','view','visual'),
 	),
 	'physical_therapy' => array(
 		'label'    => 'Physical Therapy',
 		'filePath' => 'physical_therapy.svg',
+		'keywords' => array('body','bone','chiropractic','clinic','doctor','exercise','fitness','health','healthcare','hospital','human','injured','injury','joint','medical','movement','muscle','pain','patient','person','physical therapy','physiotherapy','posture','recovery','rehabilitation','sport','stretch','stretching','therapist','therapy','wellness','workout','yoga'),
 	),
 	'piano' => array(
 		'label'    => 'Piano',
 		'filePath' => 'piano.svg',
+		'keywords' => array('art','audio','band','black keys','classical music','concert','entertainment','harmony','instrument','keyboard','keys','learn','leisure','media','melody','music','musical','performance','piano','play','practice','recording','rhythm','social','song','sound','studio','white keys'),
 	),
 	'pickleball' => array(
 		'label'    => 'Pickleball',
 		'filePath' => 'pickleball.svg',
+		'keywords' => array('active','activity','athlete','athletic','ball','bat','competitive','court','entertainment','equipment','exercise','fitness','fun','game','healthy','hit','hobby','leisure','match','movement','net','outdoor','paddle','pickleball','play','playing','racket','recreation','serving','social','sport','sports','strike','tennis','tournament'),
 	),
 	'pie_chart' => array(
 		'label'    => 'Pie Chart',
 		'filePath' => 'pie_chart.svg',
+		'keywords' => array('analysis','analytics','bar','bars','business','chart','circle','comparison','data','diagram','division','economics','finance','graph','growth','infographic','information','insights','marketing','measure','metrics','overview','percentage','pie','pie chart','progress','reports','results','sales','segment','slice','statistics','summary','tracking','visualization'),
 	),
 	'pill' => array(
 		'label'    => 'Pill',
 		'filePath' => 'pill.svg',
+		'keywords' => array('ailment','basic','capsule','cure','dosage','drug','drugs','health','healthcare','icon','medical','medication','medicine','meds','object','oval','pharmacy','pill','pills','prescription','remedy','round','rx','shape','sickness','simple','solid','therapy','treatment','wellness'),
 	),
 	'pin_drop' => array(
 		'label'    => 'Pin Drop',
 		'filePath' => 'pin_drop.svg',
+		'keywords' => array('address','area','coordinate','current location','destination','direction','drop','explore','find','geography','geotag','gps','locate','location','map pin','maps','mark','marker','navigate','navigation','pin','pinpoint','place','point','position','pushpin','region','save location','search','spot','stop','track','travel'),
 	),
 	'plane_contrails' => array(
 		'label'    => 'Plane Contrails',
 		'filePath' => 'plane_contrails.svg',
+		'keywords' => array('abstract','air','aircraft','airplane','airplanes','airport','aviation','contrail','destination','flight','flights','fly','flying','journey','line','minimalist','mode','modern','on','path','plane','planes','route','signal','simple','sky','trail','transport','transportation','travel','trip','vapour trail','wake'),
 	),
 	'planet' => array(
 		'label'    => 'Planet',
 		'filePath' => 'planet.svg',
+		'keywords' => array('astronomy','browse','circle','communication','connection','cosmos','discovery','earth','education','environment','explore','geography','global','globe','international','internet','navigation','network','orbit','outer space','oval','planet','science','space','sphere','technology','travel','universe','website','world','world map'),
 	),
 	'planner_banner_ad_pt' => array(
 		'label'    => 'Planner Banner Ad Pt',
 		'filePath' => 'planner_banner_ad_pt.svg',
+		'keywords' => array('ad','advertisement','area','banner','bar','block','box','component','container','content','design','display','element','filled','flat','graphic','horizontal','image','landscape','layout','marketing','mountain','mountains','photo','photography','picture','placeholder','planner','portrait','promotion','pt','rectangle','section','shot','solid','space','ui element','visual'),
 	),
 	'play_arrow' => array(
 		'label'    => 'Play Arrow',
 		'filePath' => 'play_arrow.svg',
+		'keywords' => array('app','application','arrow','audio','back','begin','button','cinema','components','control','controls','direction','entertainment','episode','forward','icon','interface','media','movie','music','navigation','play','playback','player','resume','right','screen','show','site','sound','start','stream','triangle','ui','ux','video','web','website'),
 	),
 	'play_circle' => array(
 		'label'    => 'Play Circle',
 		'filePath' => 'play_circle.svg',
+		'keywords' => array('arrow','audio','begin','broadcast','button','circle','content','continue','control','controls','entertainment','launch','listen','live','media','movie','music','play','playback','player','podcast','record','replay','resume','round','show','start','stream','triangle','video','watch'),
 	),
 	'play_lesson' => array(
 		'label'    => 'Play Lesson',
 		'filePath' => 'play_lesson.svg',
+		'keywords' => array('academic','audio','book','bookmark','button','class','continue','course','digital','ebook','education','guide','learning','lecture','lesson','lesson continue','lesson playback','lesson start','media','module','multimedia','play','play lesson','playback','read','reading','resume','ribbon','school','start','teaching','training','triangle','tutorial','video'),
 	),
 	'playground' => array(
 		'label'    => 'Playground',
 		'filePath' => 'playground.svg',
+		'keywords' => array('activity','children','classroom','create','creative','development','development environment','education','entertainment','experiment','exploration','fun','game','interactive','kids','learning','leisure','outdoor','park','play','play_area','playground','practice','recreation','sandbox','sandbox environment','school','seesaw','simulation','slide','swing','testing','tree'),
 	),
 	'playground_2' => array(
 		'label'    => 'Playground 2',
 		'filePath' => 'playground_2.svg',
+		'keywords' => array('action','audio','begin','button','circle','control','curve','element','entertainment','execute','film','icon','initiate','interface','launch','media','movie','multimedia','music','outdoor','play','play_area','player','rounded square','seesaw','square','start','stream','swing','tree','ui','ux','video'),
 	),
 	'playing_cards' => array(
 		'label'    => 'Playing Cards',
 		'filePath' => 'playing_cards.svg',
+		'keywords' => array('blackjack','card deck','card game','cards','cards icon','casino','casino icon','club','deck','deck of cards','diamond','entertainment','entertainment icon','gambling','game','game icon','game pieces','games','google play','heart','leisure','leisure icon','magic','magician','pack','playing cards','poker','recreation','spade','stack','suit','trick'),
 	),
 	'playlist_play' => array(
 		'label'    => 'Playlist Play',
 		'filePath' => 'playlist_play.svg',
+		'keywords' => array('albums','arrow','audio','bars','collection','content','entertainment','episodes','horizontal','lines','list','media','media controls','media player','multimedia','music','play','play media','playback','player','playlist','queue','queue playback','series','start','stream','tracks','triangle','vertical','video'),
 	),
 	'plug_connect' => array(
 		'label'    => 'Plug Connect',
 		'filePath' => 'plug_connect.svg',
+		'keywords' => array('adapter','cable','charge','charging','connect','connection','connector','cord','coupling','device','electric','electrical','electricity','electronics','energy','equipment','hookup','input','interface','link','outlet','output','plug','port','power','power source','socket','sync','synchronize','technology','utility','wire'),
 	),
 	'plumbing' => array(
 		'label'    => 'Plumbing',
 		'filePath' => 'plumbing.svg',
+		'keywords' => array('build','commercial','connections','construction','diagram','domestic','drainage','engineering','fitting','fix','flow','fluid','grid','handyman','home','house','industrial','infrastructure','joint','lines','maintenance','network','pipe','pipes','plumbing','repair','schematic','service','system','tools','utility','valve','water','wrench'),
 	),
 	'podcasts' => array(
 		'label'    => 'Podcasts',
 		'filePath' => 'podcasts.svg',
+		'keywords' => array('audio','audio player','bars','broadcast','casting','circle','communication','content','entertainment','episode','internet','lines','listen','listen now','media','media player','microphone','music','network','news','play','play button','podcast','podcasts','radio','record','signal','sound','speech','streaming','talk','technology','transmitting','voice','waves','wireless'),
 	),
 	'podium' => array(
 		'label'    => 'Podium',
 		'filePath' => 'podium.svg',
+		'keywords' => array('achievement','award','champion','competition','conference','contest','elevated','event','first','keynote','leader','leading','lecture','medal','performance','place','platform','podium','presentation','presenter','pulpit','ranking','second','speech','sport','stage','stand','success','third','top','trophy','winner','winning'),
 	),
 	'point_of_sale' => array(
 		'label'    => 'Point of Sale',
 		'filePath' => 'point_of_sale.svg',
+		'keywords' => array('accounting','business','buy','buying','cash','cash register','checkout','commerce','cost','counter','machine','marketplace','merchant','money','of','pay','payment','payment terminal','point','point of purchase','point of sale','pos','purchase','register','retail','retail point of sale','sale','sales','sell','selling','shop','store','system','terminal','till','till machine','till register','transaction'),
 	),
 	'poker_chip' => array(
 		'label'    => 'Poker Chip',
 		'filePath' => 'poker_chip.svg',
+		'keywords' => array('bet','betting','casino','casino chip','chip','chips','circle','coin','collection','currency','dice','disc','dots','entertainment','finance','flat','gamble','gambling','gambling chip','game','game piece','games','gaming','item','leisure','luck','money','object','places','poker','poker chip','recreation','round','stack','symbol','tokens','toy','wager'),
 	),
 	'pool' => array(
 		'label'    => 'Pool',
 		'filePath' => 'pool.svg',
+		'keywords' => array('activity','aquatic','athlete','athletic','bath','beach','body','dip','entertainment','exercise','facility','fitness','fitness center','fun','health','hobby','hot tub','hotel','human','indoors','leisure','ocean','outdoor','people','person','places','play','pool','recreation','relax','resort','sea','spa','sports','summer','swim','swimming','therapy','vacation','water'),
 	),
 	'potted_plant' => array(
 		'label'    => 'Potted Plant',
 		'filePath' => 'potted_plant.svg',
+		'keywords' => array('botany','decoration','ecology','environment','floral','flower pot','foliage','garden','gardening','green','growth','home','horticulture','houseplant','indoor plant','interior design','landscaping','leaf','leaves','life','natural','nature','organic','plant','plant care','pot','potted','potted plant','seedling','sprout'),
 	),
 	'power' => array(
 		'label'    => 'Power',
 		'filePath' => 'power.svg',
+		'keywords' => array('arc','button','charge','circle','control','cord','device','disable','electric','electrical','electricity','electronic','enable','energy','indicator','line','off','on','outlet','plug','power','reboot','restart','ring','shutdown','start','state','stop','switch','system','technology','toggle','turn off','turn on'),
 	),
 	'power_settings' => array(
 		'label'    => 'Power Settings',
 		'filePath' => 'power_settings.svg',
+		'keywords' => array('action','button','circle','command','control','device','electrical','electronics','energy','info','information','interface control','line','machine','off','on','power','rounded','save','settings','shutdown','start','stop','switch','symbol','system','toggle','utility'),
 	),
 	'power_settings_circle' => array(
 		'label'    => 'Power Settings Circle',
 		'filePath' => 'power_settings_circle.svg',
+		'keywords' => array('battery','button','circle','circular','configuration','connect','control','disconnect','electricity','energy','hardware','info','information','line','off','on','options','power','power button','power icon','reboot','restart','round','save','settings','settings icon','shutdown','software','switch','symbol','system','toggle'),
 	),
 	'precision_manufacturing' => array(
 		'label'    => 'Precision Manufacturing',
 		'filePath' => 'precision_manufacturing.svg',
+		'keywords' => array('accurate','advanced','arm','assembly','assembly line','automated','automatic','automation','automation arm','chain','conveyor','crane','create','engineering','fabrication','factory','industrial','industrial automation','industrial machinery','industrial robot','industry','machine','machinery','manufacturing','manufacturing process','mechanic','mechanical','precise','precision','precision manufacturing','produce','production','repairing','robot','robotic arm','robotics','supply','technology','warehouse'),
 	),
 	'pregnant_woman' => array(
 		'label'    => 'Pregnant Woman',
 		'filePath' => 'pregnant_woman.svg',
+		'keywords' => array('abdomen','baby','birth','body','child','curved lines','expecting','family','female','figure','health','healthcare','human','lady','maternity','medical','medicine','mom','mother','outline','people','person','pregnancy','pregnant','pregnant woman','prenatal','profile','round belly','side view','silhouette','woman','women'),
 	),
 	'preview' => array(
 		'label'    => 'Preview',
 		'filePath' => 'preview.svg',
+		'keywords' => array('check','design','discern','disclosed','discover','display','examine','explore','exposed','eye','glimpse','inspect','layout','look','monitor','notice','observe','optic','peek','preview','reveal','revealed','screen','scrutinize','see','show','sight','site','spot','spy','view','visible','vision','watch','web','website','window','www'),
 	),
 	'print' => array(
 		'label'    => 'Print',
 		'filePath' => 'print.svg',
+		'keywords' => array('copier','copy','device','document','draft','fax','hardware','ink','local','machine','office','output','paper','press','print','printer','printing','printing press','printshop','publication','publish','scanner','send'),
 	),
 	'priority' => array(
 		'label'    => 'Priority',
 		'filePath' => 'priority.svg',
+		'keywords' => array('alert','approve','attention','caution','check','complete','critical','crucial','danger','done','error','exclamation mark','filled','flag','geometric','hazard','high priority','important','indicator','marker','minimal','notification','ok','outline','priority','security','select','shape','significant','symbol','tick','triangle','urgency','urgent','vital','warning','yes'),
 	),
 	'priority_high' => array(
 		'label'    => 'Priority High',
 		'filePath' => 'priority_high.svg',
+		'keywords' => array('!','alarm','alert','attention','caution','critical','danger','error','exclamation','exclamation mark','exclamation point','flag','high','high priority','important','indicator','mark','message','note','notification','outline','point','priority','reminder','signal','symbol','triangle','triangular','urgent','warning'),
 	),
 	'progress_activity' => array(
 		'label'    => 'Progress Activity',
 		'filePath' => 'progress_activity.svg',
+		'keywords' => array('activity','animation','buffering','busy','circle','circular','connection','data','duration','fetching','indicator','loading','loop','network','processing','progress','refresh','reload','running','spinning','status','sync','synchronize','task','time','transfer','turning','update','waiting'),
 	),
 	'psychiatry' => array(
 		'label'    => 'Psychiatry',
 		'filePath' => 'psychiatry.svg',
+		'keywords' => array('analysis','brain','cognitive','consciousness','education','garden','head','health','healthcare','human head','ideas','intelligence','knowledge','knowledge sharing','leaf','learning','leaves','medical','memory','mental','mental health','mind','neurology','plant','psychiatry','psychology','science','sprout','therapy','thinking','thinking cap','thoughts','understanding','wellness','wisdom','yard'),
 	),
 	'psychology' => array(
 		'label'    => 'Psychology',
 		'filePath' => 'psychology.svg',
+		'keywords' => array('awareness','behavior','body','brain','brainstorm','clever','cognitive','concept','education','function','gear','head','health','human','idea','insight','intellectual','intelligence','knowledge','learning','memory','mental','mind','neurological','people','person','preferences','psychiatric','psychiatrist','psychoanalysis','psychology','research','science','settings','smart','social','therapy','thinking','thought','thoughts','understanding','wise'),
 	),
 	'psychology_alt' => array(
 		'label'    => 'Psychology Alt',
 		'filePath' => 'psychology_alt.svg',
+		'keywords' => array('?','abstract','alternate','analysis','assistance','awareness','behavior','body','brain','cognitive','concept','consciousness','expertise','function','gear','head','health','healthcare','help','human','human body','idea','info','information','intellectual','intelligence','knowledge','learning','medical','mental','mental health','mind','people','person','preferences','profile','psychiatric','psychiatry','psychology','punctuation','question mark','science','settings','skill','social','solution','study','support','symbol','therapy','thinking','thought','thoughts','understanding'),
 	),
 	'qr_code' => array(
 		'label'    => 'Qr Code',
 		'filePath' => 'qr_code.svg',
+		'keywords' => array('2d barcode','access','barcode','camera','code','computer','connect','contactless','data matrix','decode','device','digital code','identification','information','link','machine readable','media','mobile','modern','pattern','payment','product','qr','qr code','quick','quick response code','read','response','scan','scannable','share','smartphone','square','technology','transaction','url','urls','verification','website'),
 	),
 	'qr_code_2' => array(
 		'label'    => 'Qr Code 2',
 		'filePath' => 'qr_code_2.svg',
+		'keywords' => array('2d barcode','barcode','business','camera','code','connection','contact','data','digital','encoding','identification','information','link','machine readable','marketing','matrix code','media','mobile','pattern','payment','product','qr','qr code','quick','quick response code','reading','response','scan','scanner','sharing','smartphone','square','square code','technology','url','urls','website'),
 	),
 	'query_stats' => array(
 		'label'    => 'Query Stats',
 		'filePath' => 'query_stats.svg',
+		'keywords' => array('analysis','analytics','chart','circle','dashboard','data','diagram','examine','explore','find','glass','graph','infographic','information','insights','investigate','line','look','magnify','magnifying','magnifying glass','measure','measurement','metrics','monitoring','performance','query','reporting','research','results','review','search','see','statistics','stats','tracking','trends'),
 	),
 	'question_exchange' => array(
 		'label'    => 'Question Exchange',
 		'filePath' => 'question_exchange.svg',
+		'keywords' => array('answer','ask','assistance','bubble','chat','comment','communication','community','conversation','dialogue','discussion','double speech bubble','faq','feedback','forum','frequently asked questions','help','help center','inquiry','knowledge base','message','q&a','query','question','response','service','speech bubble','support','support ticket','thought bubble'),
 	),
 	'question_mark' => array(
 		'label'    => 'Question Mark',
 		'filePath' => 'question_mark.svg',
+		'keywords' => array('?','ask','assistance','circle','clue','curious','curve','dot','doubt','education','faq','glyph','guidance','help','hint','info','information','inquire','interrogation','learning','mark','problem','punctuation','puzzle','query','question mark','stroke','support','symbol','unknown','unsure'),
 	),
 	'quick_reorder' => array(
 		'label'    => 'Quick Reorder',
 		'filePath' => 'quick_reorder.svg',
+		'keywords' => array('arrows','bidirectional','box','change order','change position','delivery','direction','down arrow','fast','list','mail','move items','movement','order','organize','organize list','packaged','quick','rearrange','rearrange items','reorder','reorder list','sequence','sort','sort list','two arrows','up and down','up arrow','vertical arrows'),
 	),
 	'quiz' => array(
 		'label'    => 'Quiz',
 		'filePath' => 'quiz.svg',
+		'keywords' => array('?','academic','answer','assessment','assistance','certification','challenge','clipboard','comprehension','document','e-learning','education','evaluate','evaluation','exam','faq','feedback','game','grade','help','info','information','knowledge','learning','paper','poll','punctuation','question mark','questions','quiz','report','results','review','score','study','support','survey','symbol','test','trivia'),
 	),
 	'radar' => array(
 		'label'    => 'Radar',
 		'filePath' => 'radar.svg',
+		'keywords' => array('area','broadcast','circle','cone','detect','detection','discovery','expanding','lines','location','military','monitor','near','network','ping','position','proximity','pulse','radar','radiating','radius','range','reach','scan','scope','search','sensor','signal','surveillance','sweep','target','tracking','transmission','wave'),
 	),
 	'radio' => array(
 		'label'    => 'Radio',
 		'filePath' => 'radio.svg',
+		'keywords' => array('airwaves','antenna','audio','broadcast','channel','communication','device','digital','entertainment','frequency','hardware','internet','listen','live','media','music','player','podcast','radio','receiver','signal','sound','streaming','technology','transmission','tune','waves','wireless'),
 	),
 	'rainy' => array(
 		'label'    => 'Rainy',
 		'filePath' => 'rainy.svg',
+		'keywords' => array('atmosphere','climate','cloud','cloudy','drizzle','drops','environment','falling water','forecast','liquid','meteorology','moisture','natural phenomenon','nature','outdoor','precipitation','rain','rainfall','rainy','showers','sky','snow','temperature','water','water drops','weather','weather app','weather condition','weather icons','weather status','wet'),
 	),
 	'ramen_dining' => array(
 		'label'    => 'Ramen Dining',
 		'filePath' => 'ramen_dining.svg',
+		'keywords' => array('asian food','bowl','chinese food','chopsticks','chopsticks in bowl','cuisine','delivery','dining','eating','eating out','food','food icon','food service','hot meal','japan','japanese','japanese food','korean food','meal','mealtime','noodle dish','noodle soup','noodles','ramen','ramen bowl','restaurant','soup','steaming food','take out'),
 	),
 	'rate_review' => array(
 		'label'    => 'Rate Review',
 		'filePath' => 'rate_review.svg',
+		'keywords' => array('assessment','box','bubble','chat bubble','comment','comment box','dialogue','enter','evaluation','feedback','fill','form','input','message','opinion','pen','pencil','rate','rating','rectangle','review','score','shape','speak','speech bubble','star','stars','talk','text','thought bubble','write'),
 	),
 	'raven' => array(
 		'label'    => 'Raven',
 		'filePath' => 'raven.svg',
+		'keywords' => array('abstract','animal','animal head','avian','beak','bird','blackbird','corvid','creature','crow','emblem','fauna','fly','geometric','head','icon','illustration','logo','mascot','nature','pet','profile','profile view','raven','silhouette','single animal','single object','symbol','wildlife','winged creature','wings'),
 	),
 	'readiness_score' => array(
 		'label'    => 'Readiness Score',
 		'filePath' => 'readiness_score.svg',
+		'keywords' => array('aim','assessment','assessment icon','azm','bullseye','bullseye icon','circle','concentric circles','control','controls','dartboard','dartboard icon','evaluation','evaluation icon','fast','fitbit','fitness','gauge','health','heart rate variability','hrv','indicator','level','meter','motion','music','performance','progress','rating','rating icon','readiness','readiness icon','ready','score','score icon','sleep','slow','speed','speedometer','state','status','target','target icon','velocity','video','wellness'),
 	),
 	'real_estate_agent' => array(
 		'label'    => 'Real Estate Agent',
 		'filePath' => 'real_estate_agent.svg',
+		'keywords' => array('advice','agent','agreement','architecture','associate','broker','building','business','buy','commercial','contract','counsel','deal','estate','for sale','hand','handshake','home','house','investment','key','loan','mortgage','partnership','professional','property','real','real estate','realtor','representation','residence','residential','sales','sell','service','social'),
 	),
 	'receipt' => array(
 		'label'    => 'Receipt',
 		'filePath' => 'receipt.svg',
+		'keywords' => array('accounting','bill','cash','check','checkout','commerce','cost','document','expense','finance','financial','invoice','list','money','order','paper','payment','price','purchase','receipt','record','report','retail','sale','shop','shopping','statement','store','summary','transaction'),
 	),
 	'receipt_long' => array(
 		'label'    => 'Receipt Long',
 		'filePath' => 'receipt_long.svg',
+		'keywords' => array('accounting','bill','bill icon','business','check','checkout','details','document','document icon','expense','expense icon','financial','financial icon','history','invoice','list','long','long receipt','long receipt icon','order','paper','paper icon','paperwork','payment','payment icon','purchase','receipt','receipt icon','record','register','shopping','store','transaction','transaction icon'),
 	),
 	'recenter' => array(
 		'label'    => 'Recenter',
 		'filePath' => 'recenter.svg',
+		'keywords' => array('adjust','aim','align','arrow','arrows','center','compass','crosshair','current location','destination','direction','focus','geolocate','gps','in','locate','location','map','maps','marker','middle','move','my location','navigation','orientation','pinpoint','place','pointer','position','realign','recenter','reset location','reset view','stop','target','track','view','zoom'),
 	),
 	'recommend' => array(
 		'label'    => 'Recommend',
 		'filePath' => 'recommend.svg',
+		'keywords' => array('affirm','agree','agreement','approval','approved','assess','choice','circle','confirm','endorse','evaluate','favorite','feedback','gesture','good','hand','like','opinion','positive','preference','rating','reaction','recommend','selection','social','social media','support','thumbs','thumbs up','up','upvote','validation','vote','well'),
 	),
 	'record_voice_over' => array(
 		'label'    => 'Record Voice Over',
 		'filePath' => 'record_voice_over.svg',
+		'keywords' => array('account','announce','audio','avatar','broadcast','character','circle','commentary','communicate','dictation','face','geometric','human','lines','microphone','narrate','narration','outline','over','people','person','person speaking','person talking','profile','record','recording','silhouette','sound','speak','speaking','speech','studio','talk','transcript','user','voice','voice over'),
 	),
 	'rectangle' => array(
 		'label'    => 'Rectangle',
 		'filePath' => 'rectangle.svg',
+		'keywords' => array('basic shape','blank','border','box','container','contour','crop','diagram','drawing','element','empty','enclosed space','form','four sides','frame','fundamental form','fundamental shape','geometric shape','geometry','illustration','outline','outline shape','parallelograms','placeholder','polygons','quadrilaterals','recangle','rectangle','shape','simple','solid line','square','stroke','two dimensional','visual aid','visual element'),
 	),
 	'recycling' => array(
 		'label'    => 'Recycling',
 		'filePath' => 'recycling.svg',
+		'keywords' => array('arrows','arrows in a loop','bio','circle','conservation','cycle','eco','ecological','ecology','emblem','environment','environmental','garbage','green','loop','material','materials','process','recyclable','recycle','recycling','reduce','remake','remanufacture','renewable','renewal','reuse','rotate','sustainability','sustainable','symbol','three arrows','transform','trash','waste'),
 	),
 	'redeem' => array(
 		'label'    => 'Redeem',
 		'filePath' => 'redeem.svg',
+		'keywords' => array('bill','bonus','bonus points','bow','buy','card','cart','cash','celebration','certificate','coin','commerce','coupon','credit','currency','discount','dollars','event','gift','gift card','giftcard','giving','holiday','loyalty','loyalty program','money','online','pay','payment','present','prize','purchase','rectangle','redeem','reward','reward system','ribbon','shopping','special offer','transaction','voucher'),
 	),
 	'refresh' => array(
 		'label'    => 'Refresh',
 		'filePath' => 'refresh.svg',
+		'keywords' => array('application','around','arrow','arrows','browser','circular','content','current','curved','cycle','data','direction','feed','inprogress','latest','load','loading','loading refresh','loop','navigation','page','process','redo','refresh','reload','renew','repeat','reprocess','reset','restart','revert','right','rotate','round','spin','sync','synchronize','turn','update'),
 	),
 	'relax' => array(
 		'label'    => 'Relax',
 		'filePath' => 'relax.svg',
+		'keywords' => array('body','break','calm','chill','chillout','comfort','contemplation','de-stress','destress','figure','fitbit','heart','human','lax','leisure','loosen up','meditation','mental health','mind','mood','peaceful','person','pose','quiet','relax','relaxed','repose','rest','seated','selfcare','serene','silhouette','sitting','slow down','spirit','stay loose','still','stress relief','timeout','tranquility','unwind','wellness','yoga'),
 	),
 	'release_alert' => array(
 		'label'    => 'Release Alert',
 		'filePath' => 'release_alert.svg',
+		'keywords' => array('!','alarm','alert','announce','attention','audio','available','award','bell','broadcast','burst','caution','chime','danger','error','exclamation','important','information','latest','listen','mark','message','new','new release','news','notification','publication','publish','release','releases','reminder','ring','seal','signal','sound','subscribe','subscription','symbol','update','warning'),
 	),
 	'remote_gen' => array(
 		'label'    => 'Remote Gen',
 		'filePath' => 'remote_gen.svg',
+		'keywords' => array('TV','cloud','cloud computing','cloud generation','computing','connection','control','creation','data','data generation','device','digital','download','generate','hardware','information','information generation','monitor','nest','network','online','processing','processing generation','production','remote','remote access','remote generation','server','server generation','technology','television','transfer','upload','wireless'),
 	),
 	'repeat' => array(
 		'label'    => 'Repeat',
 		'filePath' => 'repeat.svg',
+		'keywords' => array('arrow','arrow icon','arrows','audio','circular arrows','continuous','control','controls','cycle','direction','loop','media','media control','multimedia','multimedia icon','music','play again','playback','refresh','repeat','replay','video','video player'),
 	),
 	'replay' => array(
 		'label'    => 'Replay',
 		'filePath' => 'replay.svg',
+		'keywords' => array('again','arrow','arrows','audio','back','back arrow','circular','circular arrow','continuous','control','controls','curve','curving arrow','cycle','loop','media','media control','music','navigation','playback','playback control','player','redo','refresh','renew','repeat','replay','restart','return','rewind','rewind arrow','start over','video'),
 	),
 	'reply' => array(
 		'label'    => 'Reply',
 		'filePath' => 'reply.svg',
+		'keywords' => array('arrow','backward','bubble','chat','chat box','chat bubble','comment','communicate','communication','conversation','dialogue','direct message','email','feedback','forward','interaction','left','mail','message','message bubble','messenger','receive','reply','respond','response','send','share','social media','speak','speech','square','talk','talk bubble','text'),
 	),
 	'report' => array(
 		'label'    => 'Report',
 		'filePath' => 'report.svg',
+		'keywords' => array('!','abuse','alert','attention','caution','complaint','danger','error','exclamation','feedback','flag','important','issue','mark','notification','octagon','outline','problem','report','send','shape','spam','stroke','submit','symbol','triangle','warning'),
 	),
 	'request_quote' => array(
 		'label'    => 'Request Quote',
 		'filePath' => 'request_quote.svg',
+		'keywords' => array('ask for a quote','asking','bill','bubble','business','card','cash','chat','coin','comment','commerce','communication','conversation','cost','credit','currency','dialog','dialogue','dollars','estimate','finance','inquiry','message','money','online','pay','payment','price','pricing','quotation','quote','rectangle','request','request a quote','shape','shopping','speech','speech bubble','square','symbol','talk','text','transaction'),
 	),
 	'restart_alt' => array(
 		'label'    => 'Restart Alt',
 		'filePath' => 'restart_alt.svg',
+		'keywords' => array('alt','around','arrow','begin again','circular','curved','cycle','inprogress','load','loading refresh','loop','play again','playback','process','reboot','refresh','refresh content','refresh data','reload','renew','repeat','rerun','reset','reset data','reset form','restart','restart app','restore','retry','rotation','start over','sync','synchronize','turn','undo','update'),
 	),
 	'restaurant' => array(
 		'label'    => 'Restaurant',
 		'filePath' => 'restaurant.svg',
+		'keywords' => array('bar','breakfast','breakfast place','building','cafe','cafeteria','culinary','cutlery','dine','diner','dining','dining establishment','dinner','dinner place','eat','eatery','eating','establishment','fast food','food','food court','food place','food service','fork','gastronomy','knife','local','lunch','lunch place','meal','place','restaurant','spoon','utensils'),
 	),
 	'reviews' => array(
 		'label'    => 'Reviews',
 		'filePath' => 'reviews.svg',
+		'keywords' => array('approve','attempt','best','bubble','chat','comment','communicate','evaluation','excellence','favorite','feedback','gold star','grade','highlighted','important','marked','message','preferred','premium','quality','rank','ranking','rate','rating','recommendation','recommended','review','reviews','score','special','speech','star','top','try','trying','valued'),
 	),
 	'rewarded_ads' => array(
 		'label'    => 'Rewarded Ads',
 		'filePath' => 'rewarded_ads.svg',
+		'keywords' => array('accomplishment','achievement','ads','advertising','app','award','benefit','bonus','chalice','challenge','champion','complete','cup','earn','exclusive','first','gain','game','goal','incentive','marketing','medal','premium','prize','promotion','reward','rewarded','special offer','sport','success','trophy','unlock','victory','win','winner'),
 	),
 	'road' => array(
 		'label'    => 'Road',
 		'filePath' => 'road.svg',
+		'keywords' => array('avenue','boulevard','destination','direction','drive','forward','freeway','ground','highway','journey','lane','line','location','map','maps','navigation','path','pavement','perspective','point a to b','progress','road','roadway','route','straight','street','street line','surface','traffic','transportation','travel','travel path','travel route','way'),
 	),
 	'robot' => array(
 		'label'    => 'Robot',
 		'filePath' => 'robot.svg',
+		'keywords' => array('ai','android','artificial intelligence','assistant','automated','automated assistant','bionic','bot','character','chatbot','computer','computing','cyber','cyborg','digital','droid','face','futuristic','futuristic head','games','head','helper','intelligence','machine','mechanical','mechanical head','robot','science fiction','smart','tech','technology','toy','virtual assistant'),
 	),
 	'robot_2' => array(
 		'label'    => 'Robot 2',
 		'filePath' => 'robot_2.svg',
+		'keywords' => array('agent','ai','android','artificial intelligence','assistance','automation','avatar','bot','character','chatbot','communication','computing','connection','cyborg','data','digital','droid','electronics','future','futuristic','games','head','intelligence','learning','machine','mechanical','robot','science','science fiction','smart','technology','toy','virtual assistant'),
 	),
 	'rocket' => array(
 		'label'    => 'Rocket',
 		'filePath' => 'rocket.svg',
+		'keywords' => array('adventure','ascent','astronaut','astronomy','boost','cosmos','discovery','engine','exploration','fast','flight','futuristic','ignition','journey','launch','mission','progress','projectile','propulsion','quick','rocket','science','sky','space','spacecraft','spaceship','speed','start','travel','universe','velocity','zoom'),
 	),
 	'rocket_launch' => array(
 		'label'    => 'Rocket Launch',
 		'filePath' => 'rocket_launch.svg',
+		'keywords' => array('accelerate','ascent','astronaut','boost','cosmic','exploration','fast','flight','forward','ignition','journey','launch','lift off','mission','momentum','new','progress','projectile','quick','rocket','science fiction','space','spaceship','speed','start','startup','successful','takeoff','thrust','transport','upward','vehicle'),
 	),
 	'roller_skating' => array(
 		'label'    => 'Roller Skating',
 		'filePath' => 'roller_skating.svg',
+		'keywords' => array('active','activity','athlete','athletic','blade','boot','entertainment','exercise','figure','fitness','footwear','fun','hobby','human','indoor','inline skating','leisure','movement','outdoor','person','recreation','roller','roller skating','rollerblading','shoe','silhouette','skate','skates','skating','social','speed','sport','sports','transportation','travel','wheels'),
 	),
 	'room_service' => array(
 		'label'    => 'Room Service',
 		'filePath' => 'room_service.svg',
+		'keywords' => array('alert','amenity','bell','breakfast','call','catering','cloche','cover','delivery','dining','dinner','dish','dome','eat','food delivery','hospitality','hotel','lunch','luxury','meal','metal','notify','order','plate','restaurant','room','room service','service','serving','silver','travel','tray'),
 	),
 	'route' => array(
 		'label'    => 'Route',
 		'filePath' => 'route.svg',
+		'keywords' => array('connection','connection line','course','destination','direction line','directions','endpoint','itinerary','journey','line','map','map line','maps','navigation','navigation line','path','plotting','point a to point b','road','route','route line','sign','starting point','street','trace','track','traffic','trail','travel','travel path','travel plan','two points'),
 	),
 	'routine' => array(
 		'label'    => 'Routine',
 		'filePath' => 'routine.svg',
+		'keywords' => array('agenda','appearance','calendar','checklist','climate','clock','consistency','daily','display mode','habit','list','lunar','management','monthly','moon','nest','notification','order','organize','pattern','plan','process','program','progress','recurring','reminder','repeat','routine','schedule','sequence','steps','structure','sun','sync','synchronize','system','task','theme','time','timeline','track','ui theme','weather','weekly','workflow'),
 	),
 	'rowing' => array(
 		'label'    => 'Rowing',
 		'filePath' => 'rowing.svg',
+		'keywords' => array('activity','athlete','boat','body','canoe','competitive','exercise','figure','fitness','human','journey','lake','leisure','line','oar','outline','paddle','people','person','race','recreation','river','row','rowboat','rowing','sea','shape','simple','sport','stream','transportation','vessel','water','workout'),
 	),
 	'rsvp' => array(
 		'label'    => 'Rsvp',
 		'filePath' => 'rsvp.svg',
+		'keywords' => array('accept','accepted','acknowledged','affirmed','agree','alphabet','attendance','attended','attending','box','character','check','checkbox','complete','confirm','confirmation','confirmed','done','event','font','invitation','invite','letters','mark','plaît','replied','reply','respond','response','rsvp','répondez','select','sil','success','symbol','text','true','type','validated','vous','yes'),
 	),
 	'rule' => array(
 		'label'    => 'Rule',
 		'filePath' => 'rule.svg',
+		'keywords' => array('approve','automation','check','command','commands','complete','condition','conditions','configuration','configurations','criteria','done','govern','guideline','guidelines','incomplete','instruction','instructions','law','laws','line','logic','mark','missing','no','ok','policies','policy','principle','principles','regulate','regulation','regulations','rule','rules','select','setting','settings','standard','standards','tick','validate','verified','workflow','wrong','x','yes'),
 	),
 	'sailing' => array(
 		'label'    => 'Sailing',
 		'filePath' => 'sailing.svg',
+		'keywords' => array('adventure','aquatic','boat','boating','cruise','entertainment','explore','fishing','hobby','hull','journey','leisure','lines','marine','maritime','mast','nautical','ocean','recreation','sail','sailboat','sailing','sea','ship','social sports','sport','transportation','travel','triangle','vessel','voyage','water','watercraft','yacht'),
 	),
 	'satellite_alt' => array(
 		'label'    => 'Satellite Alt',
 		'filePath' => 'satellite_alt.svg',
+		'keywords' => array('alternative','antenna','artificial','astronomy','broadcast','celestial','communication','connection','cosmos','data','dish','earth','futuristic','global','gps','link','navigation','network','orbit','orbital','relay','remote','satellite','science','signal','solar panel','space','space station','technology','telecommunications','television','transmission'),
 	),
 	'sauna' => array(
 		'label'    => 'Sauna',
 		'filePath' => 'sauna.svg',
+		'keywords' => array('abstract','activity','amenity','bath','bathe','bathhouse','body','building','evaporate','facility','health','heat','hot','hot spring','hot springs','hot tub','house','human','hygiene','leisure','lines','people','person','purification','recreation','relaxation','resort','room','sauna','service','spa','steam','structure','therapy','treatment','vapor','water','waves','wellness'),
 	),
 	'save' => array(
 		'label'    => 'Save',
 		'filePath' => 'save.svg',
+		'keywords' => array('action','backup','button','computer','control','data','disk','document','drive','file','flat','floppy','function','memory','multimedia','object','old technology','progress','recording','retro','save','save button','save icon','shape','solid','storage','store','tool','vintage'),
 	),
 	'savings' => array(
 		'label'    => 'Savings',
 		'filePath' => 'savings.svg',
+		'keywords' => array('account','bank','banking','banking icon','bill','budget','card','cash','coin','commerce','cost','credit','currency','currency exchange','deposit','dollars','earnings','economy','finance','financial literacy','financial planning','fund','income','investment','money','online','pay','payment','pig','piggy','piggy bank','reserve','revenue','saving','savings','symbol','transaction','wealth','wealth creation','wealth management'),
 	),
 	'scale' => array(
 		'label'    => 'Scale',
 		'filePath' => 'scale.svg',
+		'keywords' => array('balance','balance scale','compare','compare measure','compare weight','comparing','comparison','courtroom','equilibrium','equity','judgment','justice','law','legal','legal system','measure','measurement','monitor','scale','scales of justice','weighing','weighing instrument','weight','weight measurement','⚖️','⚖️ icon','⚖️ symbol'),
 	),
 	'scatter_plot' => array(
 		'label'    => 'Scatter Plot',
 		'filePath' => 'scatter_plot.svg',
+		'keywords' => array('analysis','analysis icon','analytics','bar','bars','chart','chart icon','circles','comparison','coordinate system','correlation','data','data icon','diagram','distribution','dot','dots','graph','graph icon','infographic','mathematics','measure','metrics','pattern','plot','plotting','points','relationship','report','research','scatter','scatter plot','science','spread','statistics','statistics icon','tracking','trend','visualization','x-axis','y-axis'),
 	),
 	'scene' => array(
 		'label'    => 'Scene',
 		'filePath' => 'scene.svg',
+		'keywords' => array('IoT','abstract','adventure','camping','couch','destination','environment','geography','hiking','hills','home','horizon','house','landscape','light','minimal','mountain range','mountains','nature','nest','outdoor','panorama','peaks','room','scene','simple','sky','sofa','sun','sunrise','sunset','terrain','tourism','travel','view','vista','weather','wilderness'),
 	),
 	'schedule' => array(
 		'label'    => 'Schedule',
 		'filePath' => 'schedule.svg',
+		'keywords' => array('alarm','appointment','calendar','chronometer','clock','countdown','date','deadline','delay','duration','event','future','history','hour','minute','organize','past','pending','period','plan','present','recent','reminder','schedule','second','stopwatch','time','timer','upcoming','waiting','watch'),
 	),
 	'schema' => array(
 		'label'    => 'Schema',
 		'filePath' => 'schema.svg',
+		'keywords' => array('analytics','architecture','blueprint','boxes','chart','conceptual','connections','data','database','diagram','flow','flowchart','graph','grid','hierarchy','infographic','layout','links','logic','map','mapping','measure','metrics','model','network','organization','plan','process','relationships','representation','schema','squares','statistics','structure','system','tracking','tree','visual'),
 	),
 	'school' => array(
 		'label'    => 'School',
 		'filePath' => 'school.svg',
+		'keywords' => array('academic','academics','academy','achievement','architecture','building','building facade','campus','cap','class','college','college building','columns','doorway','education','educational institution','entrance','entrance way','gateway','graduation','hat','institution','knowledge','learning','learning institution','pillars','portal','public building','school','steps','structure','student','studying','teaching','university','university building'),
 	),
 	'science' => array(
 		'label'    => 'Science',
 		'filePath' => 'science.svg',
+		'keywords' => array('analysis','beaker','beaker icon','chemical','chemistry','chemistry icon','container','discovery','education','experiment','experiment icon','flask','fluid','glass','glassware','innovation','knowledge','lab','lab icon','laboratory','learning','liquid','reaction','research','research icon','science','scientific','solution','study','test tube','tube'),
 	),
 	'scooter' => array(
 		'label'    => 'Scooter',
 		'filePath' => 'scooter.svg',
+		'keywords' => array('automobile','bicycle','bike','city','commute','delivery','direction','directions','electric scooter','flat','footboard','handlebars','maps','mobility','moped','motion','movement','personal transport','platform','point a to point b','public','rental','ride','scooter','service','sharing','simple','transit','transport','transportation','travel','two wheels','urban','vehicle','wheels'),
 	),
 	'scoreboard' => array(
 		'label'    => 'Scoreboard',
 		'filePath' => 'scoreboard.svg',
+		'keywords' => array('board','competition','data','display','game','information','leader','lines','losing','match','monitor','numbers','performance','points','presentation','ranking','record','rectangular','report','results','score','scoreboard','screen','sport','sports','statistics','stats','tally','tracking','winners'),
 	),
 	'scuba_diving' => array(
 		'label'    => 'Scuba Diving',
 		'filePath' => 'scuba_diving.svg',
+		'keywords' => array('activity','adventure','aquatic','deep sea','discovery','diver','diving','entertainment','equipment','exercise','expedition','explore','fins','flippers','gear','hobby','holiday','journey','leisure','marine','mask','ocean','recreation','scuba','scuba diving','sea','snorkel','social','sport','swim','swimming','tank','travel','underwater','vacation','water sport'),
 	),
 	'search' => array(
 		'label'    => 'Search',
 		'filePath' => 'search.svg',
+		'keywords' => array('browse','circle','discover','discover icon','explore','explore icon','filter','find','find icon','glass','handle','inspect','investigate','locate','locate icon','look','magnifier','magnify','magnifying','mode','options','query','query icon','scope','search','search bar','search button','see','stick','tool','view','zoom'),
 	),
 	'search_insights' => array(
 		'label'    => 'Search Insights',
 		'filePath' => 'search_insights.svg',
+		'keywords' => array('analysis','analytics','bar','bar chart','bars','chart','data','data analysis','dataform','diagram','discovery','explore','find','glass','graph','infographic','information','insert','insights','lens','look','magnify','magnifying','magnifying glass','measure','metric','metrics','performance','query','reference','report','research','results','search','see','statistics','text','tracking','trend','visualization'),
 	),
 	'security' => array(
 		'label'    => 'Security',
 		'filePath' => 'security.svg',
+		'keywords' => array('access','allowed','authentication','certified','data security','defense','encrypted','guard','mobile security','network security','permission','privacy','privacy policy','private','protect','protected','protection','safe','safety','secure','secure access','secure connection','secure data','security','shield','ssl','system security','trust','trusted','verified','vpn','web security'),
 	),
 	'select_check_box' => array(
 		'label'    => 'Select Check Box',
 		'filePath' => 'select_check_box.svg',
+		'keywords' => array('active','approved','basic','boolean','box','button','check','checkbox','checked','checkmark','choose','complete','component','confirmed','control','done','element','field','form','graphic','input','mark','minimal','ok','on','option','outlined','select','selected','selection','simple','square','tick','toggle','true','ui','ui control','verified','yes'),
 	),
 	'self_care' => array(
 		'label'    => 'Self Care',
 		'filePath' => 'self_care.svg',
+		'keywords' => array('arms','body','brush','calm','care','chest','chi','comb','comfort','embrace','emotional','figure','hands','health','heart','holding','hug','human','improvement','love','mental health','mindfulness','mirror','peace','person','person with heart','physical health','protection','relax','relaxation','security','self','self care','silhouette','support','therapy','well being','wellness'),
 	),
 	'self_improvement' => array(
 		'label'    => 'Self Improvement',
 		'filePath' => 'self_improvement.svg',
+		'keywords' => array('balance','body','brain','calm','care','chi','coaching','counseling','development','emotional','growth','healing','health','help','human','improvement','life','meditate','meditation','mental','mind','mindfullness','peace','people','person','personal','progress','relax','self','self-care','sitting','spiritual','support','therapy','well-being','wellbeing','wellness','yoga','zen'),
 	),
 	'sell' => array(
 		'label'    => 'Sell',
 		'filePath' => 'sell.svg',
+		'keywords' => array('bargain','bill','card','cart','cash','coin','commerce','coupon','credit','currency','deal','discount','dollars','label','market','money','offer','online','pay','payment','pointed shape','price','promotion','retail','sale','sell','shape','shop','shopping','special offer','store','tag','tag shape','voucher'),
 	),
 	'send' => array(
 		'label'    => 'Send',
 		'filePath' => 'send.svg',
+		'keywords' => array('action','airplane','arrow','chat','communication','complete','data','deliver','direct message','dispatch','document','email','flight','form','forward','give','mail','message','outgoing','paper','paper plane','plane','point','post','publish','reply','right','send','share','submit','transfer','transmit','upload'),
 	),
 	'sensors' => array(
 		'label'    => 'Sensors',
 		'filePath' => 'sensors.svg',
+		'keywords' => array('antenna','bar graph','bars','communication','connection','connection status','connectivity','data','device','device status','graduated bars','indicator','internet','levels','measurement','network','radio waves','reception','scan','sensing','sensors','signal','signal strength','status','technology','three bars','transfer','transmission','waves','wifi','wireless'),
 	),
 	'sentiment_calm' => array(
 		'label'    => 'Sentiment Calm',
 		'filePath' => 'sentiment_calm.svg',
+		'keywords' => array('avatar','calm','circle','content','emoji','emotion','expression','face','facial expression','feeling','happy','head','human','mood','peaceful','person','pleased','positive','profile','rating','reaction','relaxed','response','review','round','sentiment','serene','smile','smiley','tranquil','user'),
 	),
 	'sentiment_content' => array(
 		'label'    => 'Sentiment Content',
 		'filePath' => 'sentiment_content.svg',
+		'keywords' => array('comment','dislike','dissatisfaction','emotion','emotional response','emotional state','evaluation','expression','face','feedback','feeling','frown','happy','like','mood','mood tracking','neutral','opinion','rating','reaction','response','review','sad','satisfaction','satisfied','satisfy','sentiment','smiley','survey','user experience'),
 	),
 	'sentiment_dissatisfied' => array(
 		'label'    => 'Sentiment Dissatisfied',
 		'filePath' => 'sentiment_dissatisfied.svg',
+		'keywords' => array('angry','avatar','bad','circle','disappointed','dislike','dissatisfied','emoticon','emotion','emotions','expression','expressions','face','feedback','feeling','feelings','frown','head','human','mood','negative','person','poor','profile','rating','review','sad','sentiment','survey','unhappy','unsatisfied','upset','user'),
 	),
 	'sentiment_excited' => array(
 		'label'    => 'Sentiment Excited',
 		'filePath' => 'sentiment_excited.svg',
+		'keywords' => array('avatar','character','cheerful','delighted','ecstatic','emoticon','emotion','excite','excited','excitement','expression','face','feeling','glad','grin','happy','human','joyful','lively','mood','passionate','person','pleased','positive','profile','satisfaction','satisfied','smile','smiley','thrilled','upbeat','user'),
 	),
 	'sentiment_extremely_dissatisfied' => array(
 		'label'    => 'Sentiment Extremely Dissatisfied',
 		'filePath' => 'sentiment_extremely_dissatisfied.svg',
+		'keywords' => array('angry','bad review','crying','crying face','customer service','disappointed','dissatisfaction','dissatisfied','emoji','emoticon','emotion','emotions','expressions','extremely','face','feedback','feeling','feelings','frowny','frowny face','frustrated','furious','mad','mood','negative','negative feedback','person','poll','poor rating','rating','reaction','review','sad face','sadness','sentiment','survey','tears','teary face','unhappiness','unhappy','unhappy face','upset','upset face'),
 	),
 	'sentiment_frustrated' => array(
 		'label'    => 'Sentiment Frustrated',
 		'filePath' => 'sentiment_frustrated.svg',
+		'keywords' => array('angry','annoyed','avatar','bad','character','circle','disappointed','displeased','dissatisfied','emoji','emotional','expression','face','feeling','frustrated','frustration','head','human','low','mental health','mood','negative','person','poor','reaction','round','sad','smiley','unhappy','upset'),
 	),
 	'sentiment_neutral' => array(
 		'label'    => 'Sentiment Neutral',
 		'filePath' => 'sentiment_neutral.svg',
+		'keywords' => array('attitude','avatar','average','emoji','emotion','emotionless','emotions','expression','expressions','face','feedback','feeling','feelings','fine','horizontal line','indifference','indifferent','mood','mouth','neutral','ok','okay','people','person','profile','rating','regular','sentiment','status','straight face','survey','user'),
 	),
 	'sentiment_sad' => array(
 		'label'    => 'Sentiment Sad',
 		'filePath' => 'sentiment_sad.svg',
+		'keywords' => array('avatar','bad','character','circle','disappointment','dissatisfied','downturned mouth','emoji','emotion','expression','face','feedback','feeling','frown','human','low','mood','negative','person','poor','profile','rating','rounded','sad','sentiment','unhappy','upset','user'),
 	),
 	'sentiment_satisfied' => array(
 		'label'    => 'Sentiment Satisfied',
 		'filePath' => 'sentiment_satisfied.svg',
+		'keywords' => array('cheerful','circle','emoji','emoticon','emotion','emotions','expression','expressions','eyes','face','feeling','feelings','glad','happiness','happy','happy face','joy','like','mood','mouth','person','pleased','positive','satisfaction','satisfied','sentiment','smile','smiley','smiley face','smiling','survey'),
 	),
 	'sentiment_stressed' => array(
 		'label'    => 'Sentiment Stressed',
 		'filePath' => 'sentiment_stressed.svg',
+		'keywords' => array('anxious','avatar','character','displeased','distressed','emoji','emotion','expression','face','feeling','frown','frown face','head','melancholy','mental state','mood','nervous','overwhelmed','person','profile','sad','sentiment','stress','stressed','stressed out','tense','uneasy','unhappy','user','worried'),
 	),
 	'sentiment_very_dissatisfied' => array(
 		'label'    => 'Sentiment Very Dissatisfied',
 		'filePath' => 'sentiment_very_dissatisfied.svg',
+		'keywords' => array('angry','avatar','character','circle','disappointed','disapproval','dislike','dissatisfied','dissatisfied face','emoji','emoticon','emotion','emotions','expressions','face','facial expression','feedback','feeling','feelings','frowning','human','indicator','low rating','mood','negative','outline','person','reaction','review','sad','sentiment','sorrow','status','survey','unhappy','unsatisfied','upset','very'),
 	),
 	'sentiment_very_satisfied' => array(
 		'label'    => 'Sentiment Very Satisfied',
 		'filePath' => 'sentiment_very_satisfied.svg',
+		'keywords' => array('approval','avatar','character','cheerful','circle','delight','emoticon','emotion','emotions','excellent','expression','expressions','face','feedback','feeling','feelings','glad','happiness','happy','human','joyful','like','mood','people','person','pleased','positive','profile','rating','satisfied','sentiment','simple','smile','smiley face','smiling','survey','user','very','very happy'),
 	),
 	'sentiment_worried' => array(
 		'label'    => 'Sentiment Worried',
 		'filePath' => 'sentiment_worried.svg',
+		'keywords' => array('anxiety','anxious','avatar','bad','character','concerned','disappointment','discomfort','emoji','emotion','expression','face','feedback','feeling','frowning','head','human','interface icon','line icon','mental state','mood','negative','outline','person','reaction','sad','sentiment','status','stress','symbol','unhappy','worried','worry'),
 	),
 	'service_toolbox' => array(
 		'label'    => 'Service Toolbox',
 		'filePath' => 'service_toolbox.svg',
+		'keywords' => array('adjusting','box','collection','configuration','container','customizing','equipment','fixing','gear','hardware','instrument','job','kit','maintenance','management','mechanic','options','professional','rectangle','repair','repairing','service','settings','silhouette','technician','tool','toolbox','tools','trade','utility','work','workshop'),
 	),
 	'settings' => array(
 		'label'    => 'Settings',
 		'filePath' => 'settings.svg',
+		'keywords' => array('adjustments','administration','administration panel','application','change','cog','cogwheel','configuration','control','control panel','customization settings','customize','details','fine tune','gear','gear wheel','info','information','machinery','manage','management','management tools','mechanism','modify','options','options button','panel','parameter','personal','preference settings','preferences','service','settings','setup','system','tools'),
 	),
 	'shape_line' => array(
 		'label'    => 'Shape Line',
 		'filePath' => 'shape_line.svg',
+		'keywords' => array('border','circle','collapse','dash','decrease','delimiter','divider','division','draw','edit','editing','em dash','en dash','geometry','horizontal line','hyphen','less','line','line break','minimize','minus','reduce','remove','rule','rule-off','segment','separate','separation','shape','shorten','square','subtract'),
 	),
 	'shapes' => array(
 		'label'    => 'Shapes',
 		'filePath' => 'shapes.svg',
+		'keywords' => array('abstract','abstract shapes','arrangement','basic shapes','block shapes','circle','composition','conceptual','design','diagram','draw','edit','editing','elements','form','forms','foundation shapes','geometric shapes','geometry','graphic design','layout','pattern','polygon','shape','shapes','simple shapes','solid forms','solid shapes','square','structure','three shapes','triangle','visual elements'),
 	),
 	'share' => array(
 		'label'    => 'Share',
 		'filePath' => 'share.svg',
+		'keywords' => array('DISABLE_IOS','activity','andriod share','android','arrow','communication','communication icon','connect','connection','contect','data','disable_ios','distribute','export','forward','geometric','line','lines','link','media','multimedia','multiple','network','options','outreach','point','pointing','send','send to','send to friends','send to others','send to social','share','shared','sharing','social','three dots','up arrow'),
 	),
 	'shaved_ice' => array(
 		'label'    => 'Shaved Ice',
 		'filePath' => 'shaved_ice.svg',
+		'keywords' => array('celebration','cold','cone','cool','cup','dessert','event','fair','festival','food','food court','frozen','holiday','ice cream','icy','japan','japanese','menu','party','refreshing','refreshment','shaved ice','snack','snow cone','stand','sugary','summer','sweet','sweet treat','treat','vendor'),
 	),
 	'shelves' => array(
 		'label'    => 'Shelves',
 		'filePath' => 'shelves.svg',
+		'keywords' => array('arrangement','books','box','business','catalogue','collection','display','factory','furniture','goods','home','horizontal','household','inventory','items','layers','library','lines','manufactory','minimal','object','organization','outline','products','rectangle','retail','shelf','shelves','shop','simple','storage','store','structure'),
 	),
 	'shield' => array(
 		'label'    => 'Shield',
 		'filePath' => 'shield.svg',
+		'keywords' => array('access','authorized','certified','confidential','cyber security','data security','defense','digital security','encryption','internet security','lock','network security','online security','permission','privacy','private','protect','protection','safe','safeguard','safety','secret','secure','secure connection','security','shield','ssl','tls','verified','vpn','web security'),
 	),
 	'shopping_bag' => array(
 		'label'    => 'Shopping Bag',
 		'filePath' => 'shopping_bag.svg',
+		'keywords' => array('acquire','bag','basket','bill','business','buy','card','carry bag','cart','cash','checkout','coin','commerce','container','credit','currency','dollars','e-commerce','goods','handle','handle bag','hold','items','line','merchandise','money','online','order','outline','pay','payment','product','purchase','rectangle','retail','shop','shopping','shopping bag','square','store','storefront','stroke','transaction','transport'),
 	),
 	'shopping_bag_speed' => array(
 		'label'    => 'Shopping Bag Speed',
 		'filePath' => 'shopping_bag_speed.svg',
+		'keywords' => array('bag','basket','bill','business','buy','buy now','card','cart','cash','checkout','coin','commerce','credit','currency','delivery','dollars','e-commerce','express','express checkout','fast','fast shopping','money','online','order','pay','payment','purchase','quick','quick purchase','quick shop','retail','retail therapy','shop','shopping','shopping cart','shopping online','speed','speed shopping','speedy delivery','store','storefront','transaction'),
 	),
 	'shopping_basket' => array(
 		'label'    => 'Shopping Basket',
 		'filePath' => 'shopping_basket.svg',
+		'keywords' => array('add','add to cart','bag','basket','bill','buy','card','cart','cash','checkout','coin','commerce','container','credit','currency','dollars','e-commerce','ecommerce','ellipse','goods','groceries','handle','items','market','marketplace','merchandise','money','online','online store','oval','pay','payment','purchase','retail','shop','shopping','shopping basket','shopping cart','store'),
 	),
 	'shopping_cart' => array(
 		'label'    => 'Shopping Cart',
 		'filePath' => 'shopping_cart.svg',
+		'keywords' => array('add','add to cart','basket','bill','buy','buying','card','carriage','cart','cash','checkout','coin','commerce','credit','currency','dollars','e-commerce','general store','goods','grocery','items','local','market','merchandise','money','online','online shopping','pay','payment','products','purchase','retail','retail store','sale','shop','shopping','shopping bag','shopping cart','store','trolley'),
 	),
 	'show_chart' => array(
 		'label'    => 'Show Chart',
 		'filePath' => 'show_chart.svg',
+		'keywords' => array('analysis','analytics','bar','bars','business','chart','data','diagram','display','economy','finance','graph','growth','infographic','line','line chart','measure','metrics','performance','plotting','presentation','progress','report','show','show chart','statistics','stock','tracking','trends','view','visualization'),
 	),
 	'shower' => array(
 		'label'    => 'Shower',
 		'filePath' => 'shower.svg',
+		'keywords' => array('apartment','bath','bathroom','cleaning','cleanliness','closet','droplet','droplets','fixture','graphic','head','home','hotel','house','hygiene','icon','lines','personal care','place','plumbing','rain','refresh','relaxation','room','sanitary','shower','spa','spray','sprinkler','stream','symbol','wash','washing','water','wc'),
 	),
 	'sick' => array(
 		'label'    => 'Sick',
 		'filePath' => 'sick.svg',
+		'keywords' => array('ailment','covid','discomfort','emoji','emoticon','emotion','emotions','expression','expressions','face','feeling','feeling ill','feeling sick','feeling unwell','feelings','fever','flu','health','health problem','ill','illness','infection','medical','medical condition','mood','nauseous','negative emotion','pain','person','sad','sad face','sick','sickness','survey','symptom','unhappy','unhappy face','unwell','unwellness','upset','virus'),
 	),
 	'sign_language' => array(
 		'label'    => 'Sign Language',
 		'filePath' => 'sign_language.svg',
+		'keywords' => array('accessibility','audio','caption','communication','deaf','disability','figure','fingers','gesture','hand','human','inclusive','interpretation','language','linguistics','mute','people','person','sign','sign language','sound','speaking','speech','subtitle','symbol','talking','translate','video','voice'),
 	),
 	'signal_cellular_alt' => array(
 		'label'    => 'Signal Cellular Alt',
 		'filePath' => 'signal_cellular_alt.svg',
+		'keywords' => array('alt','analytics','ascending bars','bar','bars','cell','cellular','chart','communication','connection','connectivity','data','device','diagram','full signal','good signal','graph','indicator','infographic','internet','level','measure','measurement','metrics','mobile','mobile network','network','phone','reception','signal','signal strength','statistics','status','strength','technology','telecommunication','tracking','vertical bars','wifi','wireless'),
 	),
 	'signature' => array(
 		'label'    => 'Signature',
 		'filePath' => 'signature.svg',
+		'keywords' => array('agreement','approval','approve','art','authenticate','authorize','autograph','consent','contract','creative','cursive','digital signature','document','draw','flourish','form','handwriting','identity','ink','legal','line','loop','name','pen','personalization','sign','signatory','signature','signing','stroke','verification','write'),
 	),
 	'signpost' => array(
 		'label'    => 'Signpost',
 		'filePath' => 'signpost.svg',
+		'keywords' => array('arrow','bar','destination','direction','guidance','guidepost','horizontal','indicator','information','journey','landmark','left','location','map','maps','marker','navigation','path','pinpoint','pointer','post','right','road','route','sign','signal','signpost','signs','stick','street','traffic','travel','upright','vertical','wayfinding'),
 	),
 	'siren' => array(
 		'label'    => 'Siren',
 		'filePath' => 'siren.svg',
+		'keywords' => array('alarm','alert','ambulance','attention','beacon','bell','caution','circular base','cone','crime','crisis','danger','emergency','fire','flashing','important','incident','indicator','light','noise','notification','police','rotating','security','signal','siren','sound','sound wave.','triangular','urgent','warning'),
 	),
 	'skateboarding' => array(
 		'label'    => 'Skateboarding',
 		'filePath' => 'skateboarding.svg',
+		'keywords' => array('action','active','activity','athlete','athletic','board','body','entertainment','exercise','extreme sport','extreme sports','fun','hobby','human','jump','leisure','lifestyle','motion','movement','ollie','outdoor','park','people','person','recreation','recreational','riding','skate','skateboard','skateboarder','skateboarding','skatepark','social','sport','sports','street','trick','urban','wheels','youth','youthful'),
 	),
 	'skillet' => array(
 		'label'    => 'Skillet',
 		'filePath' => 'skillet.svg',
+		'keywords' => array('cast iron','circular','cook','cooking','cooking equipment','cooktop','cookware','dish','equipment','food','food preparation','fry','fry pan','frying','handle','heating','home','hot','house','induction','kitchen','kitchen equipment','kitchenware','meal','meals','oven','pan','pot','preparation','recipe','round','saucepan','saute','sauteing','skillet','stockpot','stove','stovetop','utensil'),
 	),
 	'skull' => array(
 		'label'    => 'Skull',
 		'filePath' => 'skull.svg',
+		'keywords' => array('Jolly Roger','alert','anatomy','bad','body','bone','bones','caution','cranium','creepy','crossbones','danger','death','emergency','evil','eye sockets','game over','graphic','halloween','hazard','head','health','medical','memento mori','mortality','pirate','poison','risk','scary','skeleton','skull','spooky','toxic','warning'),
 	),
 	'sledding' => array(
 		'label'    => 'Sledding',
 		'filePath' => 'sledding.svg',
+		'keywords' => array('activity','athlete','athletic','body','child','christmas','cold','downhill','entertainment','exercise','festive','fun','hill','hobby','holiday','human','leisure','mountain','outdoor','people','person','play','recreation','ride','season','sled','sledding','sledge','sliding','slope','snow','snow day','snowy hill','snowy slope','social','sport','sports','travel','winter','winter activity','winter sport'),
 	),
 	'smart_toy' => array(
 		'label'    => 'Smart Toy',
 		'filePath' => 'smart_toy.svg',
+		'keywords' => array('ai','android','artificial intelligence','assistant','automation','bot','character','chatbot','companion','computing','digital','droid','future','futuristic','games','head','icon','innovation','intelligence','interaction','interface','machine learning','mechanical','playful','robot','round eyes','smart','smart toy','square','symbol','technology','toy','virtual'),
 	),
 	'smoke_free' => array(
 		'label'    => 'Smoke Free',
 		'filePath' => 'smoke_free.svg',
+		'keywords' => array('addiction','area','banned','cigar','cigarette','circle','clean air','diagonal line','disabled','enabled','environment','forbidden','free','graphic','health','never','no','no smoking','not allowed','off','on','pictogram','places','policy','prohibited','prohibition','public space','restricted','rule','sign','slash','smoke','smoke free','smoking','smoking prohibited','symbol','tobacco','warning','zone'),
 	),
 	'smoking_rooms' => array(
 		'label'    => 'Smoking Rooms',
 		'filePath' => 'smoking_rooms.svg',
+		'keywords' => array('access','airport','allowed','amenity','area','bar','break','building','cigarette','designated','facility','hotel','location','lounge','permission','permitted','places','point of interest','public','recreation','relaxation','restaurant','room','rooms','sign','smoke','smoking','space','symbol','tobacco','zone'),
 	),
 	'sms' => array(
 		'label'    => 'Sms',
 		'filePath' => 'sms.svg',
+		'keywords' => array('3','alert','app','bubble','chat','communicate','communication','conversation','dialog','dialogue','dots','inbox','lines','mail','message','message bubble','messaging','mobile','more','new','notification','phone','pointer','receive','rectangle','send','service','sms','social','speech','speech bubble','square','talk','text','texting','three'),
 	),
 	'snail' => array(
 		'label'    => 'Snail',
 		'filePath' => 'snail.svg',
+		'keywords' => array('animal','crawl','creature','curve','delay','delivery','garden','gastropod','lag','latency','mollusk','nature','outline','pace','patience','postal','shell','slow','slow-down','slow-motion','slowness','slug','sluggish','snail','snail-mail','speed','spiral','wildlife'),
 	),
 	'snowboarding' => array(
 		'label'    => 'Snowboarding',
 		'filePath' => 'snowboarding.svg',
+		'keywords' => array('action','activity','athlete','athletic','board','body','carve','cold','downhill','entertainment','exercise','extreme sport','figure','freestyle','hobby','human','jump','maneuver','mountains','outdoor','people','person','pictogram','recreation','rider','silhouette','slide','slope','snow','snowboarder','snowboarding','social','sport','sports','travel','trick','winter','winter sport'),
 	),
 	'snowflake' => array(
 		'label'    => 'Snowflake',
 		'filePath' => 'snowflake.svg',
+		'keywords' => array('air conditioning','chilly','climate','cold','cool','cooling','crystal','december','delicate','freeze','frost','frozen','frozen food','hexagonal','holiday','ice','ornate','pointed','pristine','purity','refresh','season','sharp','snow','snowflake','star','temperature','weather','winter','winter sports'),
 	),
 	'snowmobile' => array(
 		'label'    => 'Snowmobile',
 		'filePath' => 'snowmobile.svg',
+		'keywords' => array('activity','adventure','automobile','car','cold','direction','driver','engine','graphic','handlebars','icon','illustration','leisure','line art','machine','motor','outdoor','pictogram','recreation','rider','sign','skimobile','skis','snow','snowmobile','social','sport','sports','symbol','track','transportation','travel','vehicle','winter'),
 	),
 	'snowshoeing' => array(
 		'label'    => 'Snowshoeing',
 		'filePath' => 'snowshoeing.svg',
+		'keywords' => array('activity','adventure','body','boots','cold','equipment','explore','footwear','gear','graphic','hiking','human','icon','illustration','journey','outdoor','outline','people','person','recreation','shape','silhouette','snow','snowshoe','snowshoeing','snowshoes','sport','sports','symbol','trail','travel','trek','walking','winter'),
 	),
 	'social_leaderboard' => array(
 		'label'    => 'Social Leaderboard',
 		'filePath' => 'social_leaderboard.svg',
+		'keywords' => array('achievement','award','chart','community','competition','figures','game','gaming','graph','group','leaderboard','list','medallion','medals','performance','person','podium','points','progress','rank','ranking','reward','ribbon','ribbons','score','social','social media','sports','standings','star','team','three people','top scores','trophy','two people','winners'),
 	),
 	'solar_power' => array(
 		'label'    => 'Solar Power',
 		'filePath' => 'solar_power.svg',
+		'keywords' => array('array','clean energy','clean power','eco','electric power','electricity','energy','generation','green energy','green power','heat','nest','panel','photovoltaic','photovoltaic panel','power','power generation','rays','renewable','solar','solar energy','solar panel','solar power','sun','sun rays','sunlight','sunny','sustainable','sustainable energy'),
 	),
 	'sound_detection_dog_barking' => array(
 		'label'    => 'Sound Detection Dog Barking',
 		'filePath' => 'sound_detection_dog_barking.svg',
+		'keywords' => array('abstract','acoustic','activity','alert','animal','audio','bark','barking','communication','detection','dog','home','hound','lines','listening','loyalty','monitoring','noise','notification','pet','protection','security','sensor','signal','smart','sound','symbol','system','technology','warning','waveform'),
 	),
 	'soup_kitchen' => array(
 		'label'    => 'Soup Kitchen',
 		'filePath' => 'soup_kitchen.svg',
+		'keywords' => array('aid','assistance','bowl','breakfast','brunch','care','charity','community','dining','donation','feeding','food','giving','help','helping hand','human services','hunger','kitchen','lunch','meal','non-profit','nourishment','outreach','poverty','service','serving','sharing','shelter','social services','soup','soup kitchen','spoon','support','volunteer'),
 	),
 	'source_environment' => array(
 		'label'    => 'Source Environment',
 		'filePath' => 'source_environment.svg',
+		'keywords' => array('apartment','architecture','arrow','beginning','building','business','company','coordinate','coordinate system','corner','diagonal','direction','directional indicator','environment','estate','exit','from','home','house','indicator','initial','location','locator','map','maps','office','origin','origin point','place','point','pointing','position','real','reference','residence','residential','right','source','source environment','start','start point','up','vector','vector graphics'),
 	),
 	'spa' => array(
 		'label'    => 'Spa',
 		'filePath' => 'spa.svg',
+		'keywords' => array('aromatherapy','bath','beauty','body','flower','glyph','graphic','health','healthcare','hot springs','hotel','icon','leaf','luxury','massage','meditation','nature','petals','places','rejuvenation','relax','relaxation','resort','sauna','spa','steam room','symbol','therapy','treatment','water','wellbeing','wellness'),
 	),
 	'space_dashboard' => array(
 		'label'    => 'Space Dashboard',
 		'filePath' => 'space_dashboard.svg',
+		'keywords' => array('analytics','arrangement','blocks','cards','composition','dashboard','dashboard view','data','display','format','grid','layout','layout arrangement','metrics','modular','module','organize','overview','panels','rectangle','rectangular','report','sections','segments','shapes','space','square','squares','structure','system','tiles','view','web','website','windows'),
 	),
 	'spatial_gallery' => array(
 		'label'    => 'Spatial Gallery',
 		'filePath' => 'spatial_gallery.svg',
+		'keywords' => array('3d','ar','augmented reality','canvas','curved','display','exhibition','folding','gallery','grid','immersive','layout','media','multi-window','panels','panorama','panoramic','perspective','photo','presentation','screen','showcase','spatial','theater','triptych','view','virtual reality','vr','wall','window','xr'),
 	),
 	'speaker' => array(
 		'label'    => 'Speaker',
 		'filePath' => 'speaker.svg',
+		'keywords' => array('acoustic','acoustics','adjust','amplifier','audio','audio device','box','broadcast','communication','control','earphone','electronic','hifi','listen','loud','media','megaphone','multimedia','music','mute','noise','play','playback','quiet','settings','sound','speaker','speakerphone','stereo','system','unmute','video','voice','volume'),
 	),
 	'speed' => array(
 		'label'    => 'Speed',
 		'filePath' => 'speed.svg',
+		'keywords' => array('acceleration','arrow','automotive','car','circle','circular','control','controls','dashboard','data','decreasing','dial','fast','gauge','increasing','indicator','information','lines','measurement','meter','motion','music','needle','performance','pointed','progress','setting','settings','slow','speed','speedometer','ticks','values','velocity','video'),
 	),
 	'speed_2' => array(
 		'label'    => 'Speed 2',
 		'filePath' => 'speed_2.svg',
+		'keywords' => array('accelerate','acceleration','arrow','control','controls','dial','dynamic','efficiency','efficient','fast','gauge','high speed','indicator','maximum speed','measurement','meter','metric','motion','movement','music','pace','performance','progress','quick','quickness','rapid','rate','run','running','slow','speed','speedometer','swift','time','turbo','velocity','video'),
 	),
 	'speed_camera' => array(
 		'label'    => 'Speed Camera',
 		'filePath' => 'speed_camera.svg',
+		'keywords' => array('alert','car','driving','enforcement','fine','journey','law','limit','map','maps','navigation','notification','photo','police','road','safety','sign','speed','speed camera','speed limit','speeding','surveillance','ticket','traffic','transportation','travel','vehicle','warning'),
 	),
 	'sports' => array(
 		'label'    => 'Sports',
 		'filePath' => 'sports.svg',
+		'keywords' => array('action','activity','athlete','athletic','blowing','coach','competition','dynamic','entertainment','exercise','fast','figure','fitness','game','healthy','hobby','instrument','jog','lifestyle','motion','movement','performance','person','race','referee','runner','running','silhouette','social','sound','speed','sports','sprint','swift','track and field','training','warning','whistle'),
 	),
 	'sports_and_outdoors' => array(
 		'label'    => 'Sports and Outdoors',
 		'filePath' => 'sports_and_outdoors.svg',
+		'keywords' => array('action','active','activity','and outdoors','arena','athlete','athletic','athletics','ball','competition','court','entertainment','exercise','field','fitness','fun','game','gym','healthy','hobby','individual','leisure','lifestyle','movement','outdoors','physical','play','recreation','soccer','sports','stadium','team','track','training','workout'),
 	),
 	'sports_bar' => array(
 		'label'    => 'Sports Bar',
 		'filePath' => 'sports_bar.svg',
+		'keywords' => array('alcohol','bar','beer','building','casual','cheers','drink','drinking','drinks','entertainment','establishment','facility','food','gathering','hangout','leisure','liquor','location','lounge','nightlife','pint','place','pub','rectangular','relaxation','restaurant','rounded corners','social','sports','sports bar','tavern','venue'),
 	),
 	'sports_baseball' => array(
 		'label'    => 'Sports Baseball',
 		'filePath' => 'sports_baseball.svg',
+		'keywords' => array('activity','american sport','athlete','athletic','ball','baseball','catch','circle','curved lines','entertainment','equipment','exercise','field','game','gear','hit','hobby','league','leisure','mlb','pitch','play','player','recreation','round','seams','social','softball','sport','sports','stadium','stitches','team','throw','usa sport'),
 	),
 	'sports_basketball' => array(
 		'label'    => 'Sports Basketball',
 		'filePath' => 'sports_basketball.svg',
+		'keywords' => array('activity','arena','athlete','athletic','ball','basketball','circle','competition','court','curves','dribble','entertainment','exercise','fitness','game','hobby','hoop','league','lines','match','net','orange ball','play','points','recreation','round','score','seams','shoot','social','sports','team','workout'),
 	),
 	'sports_cricket' => array(
 		'label'    => 'Sports Cricket',
 		'filePath' => 'sports_cricket.svg',
+		'keywords' => array('activity','athlete','athletic','athletics','ball','bat','circle','competition','cricket','entertainment','equipment','event','exercise','game','hobby','leisure','line','match','outdoor','play','recreation','social','sphere','sport','sports','stick','stump','team','tournament','wicket'),
 	),
 	'sports_esports' => array(
 		'label'    => 'Sports Esports',
 		'filePath' => 'sports_esports.svg',
+		'keywords' => array('asset','competitive gaming','computer games','console','console controller','console games','control','controller','device','digital','digital entertainment','entertainment','esports','game','game console','game controller','game input','gamepad','gaming','gaming controller','google','handheld','hardware','hobby','joystick','leisure','online','online gaming','play','play games','playstation','remote','social','sports','stadia','technology','tournament','video','video game','video game controller','video games','videogame','xbox'),
 	),
 	'sports_football' => array(
 		'label'    => 'Sports Football',
 		'filePath' => 'sports_football.svg',
+		'keywords' => array('activity','athlete','athletic','ball','championship','competition','entertainment','equipment','event','exercise','field','football','fun','game','gear','hobby','league','leisure','lines','match','outdoor','park','pastime','pattern','play','recreation','round','soccer','social','sphere','sports','stitching','team','tournament'),
 	),
 	'sports_golf' => array(
 		'label'    => 'Sports Golf',
 		'filePath' => 'sports_golf.svg',
+		'keywords' => array('activity','athlete','athletic','ball','club','course','driver','entertainment','exercise','game','golf','golfer','golfing','hobby','hole','iron','leisure','outdoors','play','putt','recreation','social','sport','sports','stroke','swing','tee','wedge'),
 	),
 	'sports_gymnastics' => array(
 		'label'    => 'Sports Gymnastics',
 		'filePath' => 'sports_gymnastics.svg',
+		'keywords' => array('active','activity','agility','athlete','athletic','balance','body','competition','entertainment','exercise','figure','fitness','flexibility','gymnastics','healthy','hobby','human','leisure','movement','performance','person','pose','recreation','silhouette','social','sport','sports','training','workout'),
 	),
 	'sports_handball' => array(
 		'label'    => 'Sports Handball',
 		'filePath' => 'sports_handball.svg',
+		'keywords' => array('activity','athlete','athletic','athletic event','athletics','ball','body','circle','competition','court','curved lines','entertainment','equipment','exercise','field','game','gear','gym','handball','hobby','human','indoor sport','leisure','lines','match','people','person','play','player','recreation','rounded','seam','social','sport','sports','sports and recreation','sports equipment','team sport'),
 	),
 	'sports_hockey' => array(
 		'label'    => 'Sports Hockey',
 		'filePath' => 'sports_hockey.svg',
+		'keywords' => array('activity','athlete','athletic','athletic activity','athletic game','athletic sports','championship','club','competition','entertainment','exercise','field','game','goal','hobby','hockey','ice','league','leisure','net','puck','recreation','rink','scoreboard','scoreboard icon','social','sport','sports','stats','stats icon','stick','sticks','team','tournament','winter sports'),
 	),
 	'sports_kabaddi' => array(
 		'label'    => 'Sports Kabaddi',
 		'filePath' => 'sports_kabaddi.svg',
+		'keywords' => array('action','active','agility','asian','athlete','athletic','athletics','body','combat','competition','court','defense','dynamic','entertainment','exercise','fighting','figure','fitness','game','hobby','human','india','kabaddi','mat','movement','people','person','physical','player','power','raid','recreational','silhouette','social','sports','sportsperson','struggle','team','traditional','wrestle','wrestling'),
 	),
 	'sports_martial_arts' => array(
 		'label'    => 'Sports Martial Arts',
 		'filePath' => 'sports_martial_arts.svg',
+		'keywords' => array('action','activity','agility','arts','athlete','athletic','combat','competition','discipline','dojo','entertainment','event','exercise','fighting','fitness','flexibility','game','gym','hobby','human','karate','kick','martial','martial arts','movement','people','person','physical','power','punch','self-defense','social','sports','stance','strength','strike','studio','technique','training'),
 	),
 	'sports_mma' => array(
 		'label'    => 'Sports Mma',
 		'filePath' => 'sports_mma.svg',
+		'keywords' => array('action','activity','aggression','arena','arts','athlete','athletic','boxing','combat','competition','contest','dynamic','entertainment','event','exercise','fighting','fitness','game','glove','gym','health','hobby','martial','martial arts','match','mixed','mma','power','punch','ring','social','speed','sports','strength','strike','training','workout'),
 	),
 	'sports_motorsports' => array(
 		'label'    => 'Sports Motorsports',
 		'filePath' => 'sports_motorsports.svg',
+		'keywords' => array('activity','athlete','athletic','automobile','automotive','automotive industry','bike','car','championship','competition','drive','driving','entertainment','event','fast','go-kart','helmet','hobby','kart','leisure','motor vehicle','motorcycle','motorsport','motorsport event','motorsports','protect','race','race car','racing','recreation','social','speed','sports','sports car','track','transport','transportation','vehicle'),
 	),
 	'sports_rugby' => array(
 		'label'    => 'Sports Rugby',
 		'filePath' => 'sports_rugby.svg',
+		'keywords' => array('activity','athlete','athletic','athletic gear','ball','competition','entertainment','equipment','exercise','field','fitness','game','game object','game piece','gear','hobby','laces','leather','movement','oval','oval object','play','recreation','recreational activity','rugby','social','sport','sports','sports equipment','sports gear','stitched','team','team sport'),
 	),
 	'sports_score' => array(
 		'label'    => 'Sports Score',
 		'filePath' => 'sports_score.svg',
+		'keywords' => array('athletics','competition','destination','display','final score','flag','game','game score','goal','live score','match','number','numbers','points','result','results','score','score board','scoreboard','sport competition','sport results','sport scores','sport stats','sports','sports score','statistics','stats','tally','team score'),
 	),
 	'sports_soccer' => array(
 		'label'    => 'Sports Soccer',
 		'filePath' => 'sports_soccer.svg',
+		'keywords' => array('activity','athlete','athletic','ball','championship','circle','competition','dribble','entertainment','exercise','field','fitness','football','game','goal','hexagon','hobby','kick','league','leisure','match','pentagon','play','recreation','soccer','social','sport','sports','stadium','team','training','workout'),
 	),
 	'sports_tennis' => array(
 		'label'    => 'Sports Tennis',
 		'filePath' => 'sports_tennis.svg',
+		'keywords' => array('active','activity','athlete','athletic','ball','bat','competition','court','entertainment','equipment','exercise','fitness','fun','game','gear','health','hobby','indoor','leisure','match','outdoors','play','player','racket','racquet','recreation','social','sport','sports','tennis','wellness'),
 	),
 	'sports_volleyball' => array(
 		'label'    => 'Sports Volleyball',
 		'filePath' => 'sports_volleyball.svg',
+		'keywords' => array('activity','athlete','athletic','ball','block','competition','court','dig','entertainment','exercise','fitness','fun','game','hobby','indoor','leisure','lines','net','outdoor','physical','play','recreation','round','serve','set','social','sphere','spike','sport','sports','stitch','striped','team','volleyball'),
 	),
 	'sprint' => array(
 		'label'    => 'Sprint',
 		'filePath' => 'sprint.svg',
+		'keywords' => array('acceleration','activity','athlete','athletic','competition','dash','dynamic','energetic','exercise','fast','figure','fitness','forward','game','hobby','human','motion','movement','outline','person','progress','quick','race','run','runner','running','silhouette','social','speed','sport','sports','sprint','swift','track'),
 	),
 	'square' => array(
 		'label'    => 'Square',
 		'filePath' => 'square.svg',
+		'keywords' => array('area','basic','block','border','box','building block','container','draw','element','empty','form','four','frame','fundamental','geometry','graphic','grid','layout','minimal','object','outline','placeholder','quadrangle','region','section','shape','sides','simple','square','structure','symbol','vector'),
 	),
 	'square_foot' => array(
 		'label'    => 'Square Foot',
 		'filePath' => 'square_foot.svg',
+		'keywords' => array('architecture','area','construction','design','diagram','dimension','feet','floor plan','foot','geometry','guide','height','inches','layout','length','linear','map','mapping','measure','measurement','plan','property','proportion','real estate','ruler','scale','school','set','size','sketch','space','square','square footage','tools','width'),
 	),
 	'stack' => array(
 		'label'    => 'Stack',
 		'filePath' => 'stack.svg',
+		'keywords' => array('arrangement','bundle','collection','deck','depth','documents','files','group','grouping','layers','list','multiple','order','organization','pages','papers','perspective','piled','sequence','set','sorted','square','stack','stacked'),
 	),
 	'stacks' => array(
 		'label'    => 'Stacks',
 		'filePath' => 'stacks.svg',
+		'keywords' => array('arrange','cards','collection','depth','dimension','documents','file management','files','group','hierarchy','items','layers','layers of','management','moma search','multiple','objects','order','organize','overlapping','pages','papers','pile','records','records management','sheets','stack','stacked up','structure','system','teamgraph'),
 	),
 	'stadium' => array(
 		'label'    => 'Stadium',
 		'filePath' => 'stadium.svg',
+		'keywords' => array('activity','amphitheater','architecture','arena','audience','bleachers','building','coliseum','competition','concert','court','crowd','entertainment','event','field','game','grandstand','indoor','landmark','leisure','local','location','map','outdoor','performance','point of interest','recreation','seats','sports','stadium','star','structure','things','ticket','track','travel','venue'),
 	),
 	'stairs_2' => array(
 		'label'    => 'Stairs 2',
 		'filePath' => 'stairs_2.svg',
+		'keywords' => array('access','architectural','ascending','ascent','building','descending','descent','diagonal lines','direction','down','downward','elevation','floors','geometric','journey','levels','levels.','linear','multiple lines','navigation','path','perspective','progress','staircase','stairs','stairway','stairwell','steps','structure','up','upward','zigzag'),
 	),
 	'star' => array(
 		'label'    => 'Star',
 		'filePath' => 'star.svg',
+		'keywords' => array('add to favorite','best','bookmark','border','empty','empty star','favorite','five pointed star','five points','grade','highlight','hollow','hollow star','important','mark','news','not filled','outline','point','ranking','rate','rating','rating symbol','save','shape','star','symbol','toggle','ui action','ui element','unselected'),
 	),
 	'star_filled' => array(
 		'label'    => 'Star Filled',
 		'filePath' => 'star_filled.svg',
+		'keywords' => array('add to favorite','best','bookmark','border','empty','empty star','favorite','five pointed star','five points','grade','highlight','hollow','hollow star','important','mark','news','not filled','outline','point','ranking','rate','rating','rating symbol','save','shape','star','symbol','toggle','ui action','ui element','unselected'),
 	),
 	'star_half' => array(
 		'label'    => 'Star Half',
 		'filePath' => 'star_half.svg',
+		'keywords' => array('achievement','assessment','bookmark','completion','evaluation','favorite','favorite icon','feedback','half','half filled star','half star','highlight','important','incomplete star','mark','mark icon','marked','partial star','progress','progress indicator','ranking','rate','rating','rating icon','rating rank','rating system','review','review icon','reward','save','saved','score','score icon','shape','special','star','status','toggle','ui element','user rating','visual indicator'),
 	),
 	'star_shine' => array(
 		'label'    => 'Star Shine',
 		'filePath' => 'star_shine.svg',
+		'keywords' => array('achievement','ai','artificial intelligence','astral','automation','bookmark','bright','celestial','celestial object','favorite','five point star','glitter','glow','highlight','important','intelligence','light','luminous','magic','marked','night','premium','quality','ranking','rate','rating','review','reward','save','shine','shiny','spark','sparkle','special','star','star shape','wish'),
 	),
 	'stars' => array(
 		'label'    => 'Stars',
 		'filePath' => 'stars.svg',
+		'keywords' => array('achievement','alert','badge','bookmark','bright','circle','favorite','feature','five point','geometric','glowing','highlight','important','indicator','magic','marked','new','notification','points','premium','quality','ranking','rate','rating','rating rank','reward','save','saved','shape','shiny','sparkle','special','star','stars','success','update'),
 	),
 	'stars_2' => array(
 		'label'    => 'Stars 2',
 		'filePath' => 'stars_2.svg',
+		'keywords' => array('achievement','ai','artificial intelligence','astronomy','automation','award','bookmark','celestial','favorite','filled','five points','geometric','glow','highlight','important','indicator','intelligence','isolated','magic','mark','marked','night','points','quality','ranking','rate','rating','review','reward','selection','shape','shiny','solid','space','spark','sparkle','special','star','stars','symbol','ui control'),
 	),
 	'start' => array(
 		'label'    => 'Start',
 		'filePath' => 'start.svg',
+		'keywords' => array('action','arrow','audio','begin','button','continue','control','enter','film','forward','go','initiate','keyboard','launch','media','multimedia','music','navigation','next','play','playback','pointer','proceed','right','right arrow','run','start','stream','triangle','ui control','video'),
 	),
 	'step' => array(
 		'label'    => 'Step',
 		'filePath' => 'step.svg',
+		'keywords' => array('advancement','arrow','arrows','ascent','climb','direction','east','growth','growth stages','improvement','increase','journey','ladder','left','levels','multistep','navigation','path','progress','progression','rise','sequence','sequence of steps','stages','stages of a process','stairs','step','steps','tier','upward','upwards','vertical'),
 	),
 	'step_into' => array(
 		'label'    => 'Step Into',
 		'filePath' => 'step_into.svg',
+		'keywords' => array('abstract','access','action','advance','arrow','arrows','continue','controls','direction','down','enter','follow','forward','geometric','go','line','linear','move','navigation','next','outline','path','pointing','proceed','progress','shape','south','step','symbol','vector','walk'),
 	),
 	'step_out' => array(
 		'label'    => 'Step Out',
 		'filePath' => 'step_out.svg',
+		'keywords' => array('access','account','action','arrow','arrows','away','close','control','direction','door','end session','exit','icon','interface','leave','lock','log out','logout','navigation','north','outside','rectangle','security','session','sign out','step out','system','ui','unlock','up','user'),
 	),
 	'step_over' => array(
 		'label'    => 'Step Over',
 		'filePath' => 'step_over.svg',
+		'keywords' => array('advance','application','around','arrow','arrows','coding','continue','control','debug','debugger','development','direction','execution','flow','forward','horizontal line','iteration','jump','line','navigation','next line','over','proceed','process','programming','refresh','renew','right arrow','rotate','run','skip','software','step','step over','top line','turn'),
 	),
 	'steps' => array(
 		'label'    => 'Steps',
 		'filePath' => 'steps.svg',
+		'keywords' => array('activity','counter','direction','feet','fitbit','fitness','following','footprints','health','journey','measuring','meter','movement','navigation','order','pace','path','process','progress','sequence','shoe','shoeprints','sneaker','step','steps','track','trail','walking'),
 	),
 	'stethoscope' => array(
 		'label'    => 'Stethoscope',
 		'filePath' => 'stethoscope.svg',
+		'keywords' => array('admission','care','checkup','clinic','cure','diagnosis','doctor','equipment','examination','health','healthcare','heart','heartbeat','hospital','ill','instrument','listen','med','medic','medical','medicine','patient','physician','pulse','science','sound','stethoscope','tool','treatment','unwell','unwellness','wellness'),
 	),
 	'store' => array(
 		'label'    => 'Store',
 		'filePath' => 'store.svg',
+		'keywords' => array('address','aisle','bill','building','business','buying','card','cash','coin','commerce','commercial','company','credit','currency','destination','directory','dollars','establishment','goods','location','mall','map','marker','market','marketplace','merchandise','money','navigation','online','pay','payment','pin','place','pointer','retail','retail building','selling','shop','shop building','shopping','store','storefront'),
 	),
 	'storefront' => array(
 		'label'    => 'Storefront',
 		'filePath' => 'storefront.svg',
+		'keywords' => array('brick and mortar','building','business','buy','buying','cafe','commerce','commercial','e-commerce','economy','establishment','front','goods','lines','market','marketplace','merchant','online store','places','products','purchase','rectangular','restaurant','retail','sale','sell','selling','shop','shop icon','shopping','store','store building','storefront','storefront icon','trade','vendor','window'),
 	),
 	'straighten' => array(
 		'label'    => 'Straighten',
 		'filePath' => 'straighten.svg',
+		'keywords' => array('adjust','align','angle','arrangement','bend','calibrate','curve','distribute','evenly','grid','horizontal','layout','length','levels','line','linear','measure','measurement','order','organize','parallel','perpendicular','position','right angle','ruler','size','straight','straighten','structure','symmetrical','tidy','uniform','vertical'),
 	),
 	'strategy' => array(
 		'label'    => 'Strategy',
 		'filePath' => 'strategy.svg',
+		'keywords' => array('achievement','aim','analysis','approach','business','chart','corporate','development','diagram','direction','flag','flowchart','games','goal','golf','google play','graph','growth','improvement','journey','map','method','objective','outline','path','plan','planning','process','progress','route','strategy','success','tactics','target','workflow'),
 	),
 	'stream' => array(
 		'label'    => 'Stream',
 		'filePath' => 'stream.svg',
+		'keywords' => array('abstract','broadcast','cast','communication','connected','connection','current','data stream','digital','dynamic','energy','feed','flow','internet','lines','liquid','live','live stream','motion','movement','multiple lines','network','organic shape','parallel lines','real-time','sequence','signal','stream','technology','transmission','undulating lines','water','wave pattern','waves','wireless'),
 	),
 	'style' => array(
 		'label'    => 'Style',
 		'filePath' => 'style.svg',
+		'keywords' => array('adjust','alignment','arrangement','block','booklet','cards','configure','content','design','document','edit','editor','filters','formatting','indent','layout','lines','menu','options','paragraph','paragraphs','preferences','presentation','rich text','settings','spacing','structure','style','tags','text','typeface','typography','visual','writing'),
 	),
 	'styler' => array(
 		'label'    => 'Styler',
 		'filePath' => 'styler.svg',
+		'keywords' => array('annotation','appliance','artist','clothes','create','digital','drawing','edit','fashion','fine','graphic','hairdresser','hand','hanger','illustration','input','mark','nest','note','organization','pen','point','precise','select','signature','sketch','stroke','style','styler','stylus','technology','tip','tool','writing'),
 	),
 	'stylus_fountain_pen' => array(
 		'label'    => 'Stylus Fountain Pen',
 		'filePath' => 'stylus_fountain_pen.svg',
+		'keywords' => array('art','art tool','brush','calligraphy','creative','design','diagonal','draw','drawing','drawing tool','edit','editing','editor','education','element','elongated','fountain pen','illustration','instrument','line','object','paint','painting','pen','pointy','shape','sharp','signature','stylus','text','tool','tooltip','write','writing','writing tool'),
 	),
 	'subscriptions' => array(
 		'label'    => 'Subscriptions',
 		'filePath' => 'subscriptions.svg',
+		'keywords' => array('abstract','alert','alerts','app','application','bell','button','channel','channels','circle','communication','content','digital','enroll','feed','graphic','icon','interface','list','media','mobile','news','notifications','order','play','rss','signup','stack','subscribe','subscriptions','symbol','technology','ui element','update','updates','web','website'),
 	),
 	'subtitles' => array(
 		'label'    => 'Subtitles',
 		'filePath' => 'subtitles.svg',
+		'keywords' => array('accessibility','accessible','audio','caption','captions','cc','character','closed','closed captioning','control','conversation','deaf','decoder','dialogue','display','film','hearing impaired','language','lines','live caption','media','movie','movies','option','parallel lines','playback','reading','rectangle','screen','speech','square','subtitle','subtitles','text','three lines','translate','translation','tv','typography','video'),
 	),
 	'subway' => array(
 		'label'    => 'Subway',
 		'filePath' => 'subway.svg',
+		'keywords' => array('automobile','bike','car','cars','city','city transport','commute','line','maps','mass transit','metro','network','public network','public transit','public transport','rail','rail line','railroad','railway','route','scooter','station','subway','train','train line','transit','transit map','transport','transportation','travel','travel route','tunnel','underground','urban','urban rail','urban transport','vehicle'),
 	),
 	'sunny' => array(
 		'label'    => 'Sunny',
 		'filePath' => 'sunny.svg',
+		'keywords' => array('astronomy','beam','bright','circle','climate','condition','day','daylight','energy','environment','forecast','glow','happy','hot','light','meteorology','nature','outdoor','radiance','rays','shine','solar','summer','sun','sunny','temperature','warm','weather','weather app','yellow'),
 	),
 	'supervisor_account' => array(
 		'label'    => 'Supervisor Account',
 		'filePath' => 'supervisor_account.svg',
+		'keywords' => array('access','account','account settings','admin','administrator','avatar','block','configuration','control','control panel','custodian','face','family','filter','guardian','human','kids','manage','options','parent','parental','parental control','parental controls','parents','people','person','preferences','profile','restriction settings','restrictions','safety','security','settings','supervised','supervisor','supervisor account','tv settings','user','user profile','viewing restrictions'),
 	),
 	'support' => array(
 		'label'    => 'Support',
 		'filePath' => 'support.svg',
+		'keywords' => array('advice','agent','assist','assistance','avatar','basic','buoy','call','common','communication','contact','essential','general','head','headphones','headset','help','human','information','life','lifebuoy','line art','outline','person','phone','question','representative','rescue','safe','safety','service','silhouette','simple','support','universal'),
 	),
 	'support_agent' => array(
 		'label'    => 'Support Agent',
 		'filePath' => 'support_agent.svg',
+		'keywords' => array('advisor','agent','answer','assistance','avatar','bubble','call','care','chat','communication','consultant','contact','conversation','customer','customer service','dialog','dialogue','face','head','headphone','headset','help','online','operator','person','profile','question','representative','service','speech bubble','support','talk','tech support'),
 	),
 	'surfing' => array(
 		'label'    => 'Surfing',
 		'filePath' => 'surfing.svg',
+		'keywords' => array('action','activity','athlete','athletic','beach','board','body','entertainment','exercise','extreme sport','figure','graphic','hobby','human','icon','illustration','individual','leisure','movement','ocean','outdoor','outline','people','person','recreation','sea','silhouette','social sports','sport','sports','stylized','summer','surfer','surfing','symbol','vacation','water','wave'),
 	),
 	'swap_calls' => array(
 		'label'    => 'Swap Calls',
 		'filePath' => 'swap_calls.svg',
+		'keywords' => array('arrow','arrow up and down','arrows','bidirectional','calls','change direction','communications','connect','connection','device','direction','exchange','invert','linking','mobile','order','phone','rearrange','reorder','reverse','share','shift','sort','swap','switch','telephone','toggle','transfer','transition','two arrows','up down arrows','vertical arrows'),
 	),
 	'swap_driving_apps_wheel' => array(
 		'label'    => 'Swap Driving Apps Wheel',
 		'filePath' => 'swap_driving_apps_wheel.svg',
+		'keywords' => array('app swap','app switch','applications','apps','auto','automobile','automotive','car','cars','change','circle','control','dashboard','direction','driving','driving apps','driving mode','exchange','maps','mode','preferences','radial','settings','speedometer','spokes','steering wheel','swap','switch','toggle','transportation','vehicle','wheel','wheel apps'),
 	),
 	'swap_horiz' => array(
 		'label'    => 'Swap Horiz',
 		'filePath' => 'swap_horiz.svg',
+		'keywords' => array('alternate','arrow','arrows','back','change','data transfer','direction','double-ended arrow','exchange','flow','forward','horizontal','horizontal swap','left arrow','move','movement','opposing arrows','orientation','rearrange','reorder','replace','right arrow','shift','sort','swap','switch','transaction','transfer','transform','two arrows'),
 	),
 	'swap_vert' => array(
 		'label'    => 'Swap Vert',
 		'filePath' => 'swap_vert.svg',
+		'keywords' => array('arrow','arrows','bidirectional','connection','data','direction','direction change','document','down','exchange','export','file','flow','import','interchange','link','move','navigation','process','reorder','shuffle','sort','sorting','swap','switch','sync','synchronize','transaction','transfer','up','up down','vert','vertical'),
 	),
 	'sword_rose' => array(
 		'label'    => 'Sword Rose',
 		'filePath' => 'sword_rose.svg',
+		'keywords' => array('battle','blade','bloom','blossom','combat','dagger','decorative','fantasy','fighting','floral','flower','game','google play','growth','handle','knight','leaves','magic','mythical','nature','plant','point','power','romantic','rose','sharp','stem','strength','sword','war','warrior','weapon','young adult'),
 	),
 	'swords' => array(
 		'label'    => 'Swords',
 		'filePath' => 'swords.svg',
+		'keywords' => array('arms','army','attack','battle','challenge','clash','combat','competition','conflict','crossed blades','crossed swords','defense','duel','duo','fencing','fight','game','glyph','graphic','historical','icon','knight','medieval','military','rivalry','sword','swords','symbol','two','vector','versus','war','weapons'),
 	),
 	'synagogue' => array(
 		'label'    => 'Synagogue',
 		'filePath' => 'synagogue.svg',
+		'keywords' => array('architecture','building','church','city','community','dome','faith','hebrew','holy place','ideology','israel','jerusalem','jew','jewish','judaism','landmark','monument','prayer','religion','religious building','shul','spiritual','star','star of david','structure','synagogue','temple','tourism','travel','urban','worship'),
 	),
 	'sync' => array(
 		'label'    => 'Sync',
 		'filePath' => 'sync.svg',
+		'keywords' => array('360','align','around','arrow','arrows','circular','cloud','connection','consistency','continuous','current','cycle','data','direction','exchange','inprogress','latest','load','loading refresh','loop','process','recurring','refresh','reload','renew','reorder','retrieve','rotate','rotation','sync','synchronization','synchronize','transfer','turn','update'),
 	),
 	'sync_alt' => array(
 		'label'    => 'Sync Alt',
 		'filePath' => 'sync_alt.svg',
+		'keywords' => array('alt','arrow','arrows','back and forth','change','circle','circular','connecting','connection','cycle','data','direction','double arrow','exchange','flow','horizontal','interaction','internet','link','loop','oval','process','reciprocal','refresh','relationship','round','swap','switch','sync','synchronize','technology','transfer','two way','up','update','wifi'),
 	),
 	'syringe' => array(
 		'label'    => 'Syringe',
 		'filePath' => 'syringe.svg',
+		'keywords' => array('administration','aid','booster','care','clinic','dispense','doctor','dose','drug','equipment','fluid','health','healthcare','hospital','injection','inoculation','instrument','liquid','med','medical','medical device','medicine','needle','pharmaceutical','pharmacy','shot','syringe','therapy','tool','treatment','vaccination','vaccine','vaccines'),
 	),
 	'table' => array(
 		'label'    => 'Table',
 		'filePath' => 'table.svg',
+		'keywords' => array('accounting','analytics','boxes','chart','columns','data','database','details','display','document','form','grid','information','items','layout','lines','list','organization','paper','presentation','rectangles','report','rows','spreadsheet','square','squares','statistics','structure','table','view'),
 	),
 	'table_bar' => array(
 		'label'    => 'Table Bar',
 		'filePath' => 'table_bar.svg',
+		'keywords' => array('analysis','analytics','bar','business','cafe','chart','columns','data','diagram','figures','finance','graph','grid','infographic','information','lines','metrics','numbers','performance','planning','presentation','report','research','results','round','rows','spreadsheet','statistics','table','trend','visualization'),
 	),
 	'table_large' => array(
 		'label'    => 'Table Large',
 		'filePath' => 'table_large.svg',
+		'keywords' => array('arrangement','big','cells','chairs','chart','columns','complete','conference','content','data','database','dining','display','extended','form','full','furniture','grid','horizontal lines','information','large','layout','list','matrix','organization','rectangle','rows','section','spreadsheet','square','structure','table','vertical lines','view'),
 	),
 	'tablet' => array(
 		'label'    => 'Tablet',
 		'filePath' => 'tablet.svg',
+		'keywords' => array('Android','OS','border','communication','computer','device','digital','display','drawing','education','electronic','entertainment','frame','gadget','handheld','hardware','iOS','ipad','media','mobile','portable','reading','rectangle','screen','square','tablet','technology','web','work'),
 	),
 	'tablet_android' => array(
 		'label'    => 'Tablet Android',
 		'filePath' => 'tablet_android.svg',
+		'keywords' => array('OS','android','app','application','browsing','communication','computing','connectivity','device','digital','display','electronic','gadget','google','handheld','hardware','iOS','icon','ipad','lenovo','mobile','nexus','operating system','platform','portable','rectangle','samsung','screen','symbol','tablet','technology','web'),
 	),
 	'tablet_mac' => array(
 		'label'    => 'Tablet Mac',
 		'filePath' => 'tablet_mac.svg',
+		'keywords' => array('Android','OS','apple','computer','device','digital','display','electronic','gadget','hardware','horizontal','iOS','ipad','landscape','macintosh','mobile','pad','portable','rectangle','rounded edges','screen','square corners','tablet','tablet mac','technology','web'),
 	),
 	'tactic' => array(
 		'label'    => 'Tactic',
 		'filePath' => 'tactic.svg',
+		'keywords' => array('area','arrangement','arrow','block','building block','component','composition','diagram','divided square','element','four boxes','four elements','four squares','gameplan','games','grid','grid view','layout','matrix','method','module','panel','pattern','plan','project','quadrant','right','rounded corners','schematic','scheme','section','segment','square','strategy','structure','tiled','unit','window'),
 	),
 	'tag' => array(
 		'label'    => 'Tag',
 		'filePath' => 'tag.svg',
+		'keywords' => array('app','banner','bookmark','button','categorize','classification','corner','diagonal','document','favorite','file','fold','folded corner','hash','hashtag','key','label','marker','media','note','numbers','organise','page','paper','pound','ribbon','save','shape','slant','social','symbol','tag','trend','triangle','ui','ui element','web'),
 	),
 	'takeout_dining' => array(
 		'label'    => 'Takeout Dining',
 		'filePath' => 'takeout_dining.svg',
+		'keywords' => array('box','catering','container','cutlery','delivery','dining','dining out','eating','food','food box','food container','food delivery','fork','knife','meal','meal box','meal container','meal delivery','order','rectangle','restaurant','restaurant delivery','restaurant take out','takeaway','takeout','takeout box','to go','utensil'),
 	),
 	'tapas' => array(
 		'label'    => 'Tapas',
 		'filePath' => 'tapas.svg',
+		'keywords' => array('app logo','appetizer','book','brand','brunch','cartoon','comic','content','creative','digital comics','digital content','dinner','entertainment','episode','food','graphic novel','illustration','literature','lunch','media','mobile app','online reading','open book','platform','publication','publisher','reader','reading','restaurant','series','snack','story','tapas','visual story','web app','webtoon'),
 	),
 	'target' => array(
 		'label'    => 'Target',
 		'filePath' => 'target.svg',
+		'keywords' => array('accuracy','acquire','acquire target','aim','archery','average','bulls','bullseye','center','circle','crosshairs','dot','eye','focus','gun','hit','indicator','location','mark','measurement','observation','optical','point','precision','reticle','rifle','ring','scope','shooting','spot','target','weapon'),
 	),
 	'target_check' => array(
 		'label'    => 'Target Check',
 		'filePath' => 'target_check.svg',
+		'keywords' => array('accomplish','accuracy','achievement','aim','approve','average','bulls','bullseye','check','checklist','checkmark','complete','concentric circles','done','eye','focus','goal','hit','kpi','milestone','mission','objective','performance','precision','progress','ring','success','target','task','tick','tracking','validation','verify'),
 	),
 	'task' => array(
 		'label'    => 'Task',
 		'filePath' => 'task.svg',
+		'keywords' => array('accepted','agenda','approve','assignment','box','check','check box','checklist','checkmark','complete','confirmed','data','doc','document','done','drive','file','folder','folders','list','management','mark','memo','note','notification','ok','organize','page','paper','plan','productivity','progress','project','reminder','schedule','select','sheet','slide','square','task','tick','to do','validate','verified','workflow','writing','yes'),
 	),
 	'task_alt' => array(
 		'label'    => 'Task Alt',
 		'filePath' => 'task_alt.svg',
+		'keywords' => array('approval','approve','check','checklist','checkmark','circle','complete','completed','correct','done','finish','mark','ok','ring','select','selected','status','success','task','tick','todo','valid','validate','validation','verification','verified','verify','yes'),
 	),
 	'temp_preferences_eco' => array(
 		'label'    => 'Temp Preferences Eco',
 		'filePath' => 'temp_preferences_eco.svg',
+		'keywords' => array('adjust','climate','cog','configuration','control','cooling','customize','eco','ecological','efficiency','energy','environment','gear','green','heating','home','hvac','leaf','leaves','nature','nest','options','organic','plant','preferences','save energy','save resources','setting','settings','sustainable','temp','temperature','thermometer','thermostat','weather'),
 	),
 	'temple_buddhist' => array(
 		'label'    => 'Temple Buddhist',
 		'filePath' => 'temple_buddhist.svg',
+		'keywords' => array('architecture','asia','asian','buddha','buddhism','buddhist','building','cultural','eastern','historical','ideology','landmark','location','monastery','monument','pagoda','place','prayer','religion','sanctuary','shrine','spiritual','structure','temple','tourism','traditional','travel','worship'),
 	),
 	'temple_hindu' => array(
 		'label'    => 'Temple Hindu',
 		'filePath' => 'temple_hindu.svg',
+		'keywords' => array('ancient','architecture','asian','building','culture','destination','graphic','hindu','hinduism','hindus','historical site','icon','ideology','illustration','indian','landmark','mandir','monument','outline','pilgrimage','place of worship','religion','religious building','sacred','shape','spiritual','spirituality','structure','symbol','temple','tourism','traditional','travel','worship'),
 	),
 	'terminal' => array(
 		'label'    => 'Terminal',
 		'filePath' => 'terminal.svg',
+		'keywords' => array('IT','administration','angle brackets','application','code','coding','command line','command prompt','computer','computing','console','debugger','developer','developer tools','emulator','execute','input field','program','programming','prompt','rectangle','run code','script','software','system','tech','technology','terminal','text editor','text input','window'),
 	),
 	'theater_comedy' => array(
 		'label'    => 'Theater Comedy',
 		'filePath' => 'theater_comedy.svg',
+		'keywords' => array('acting','art','broadway','comedian','comedy','culture','drama','emotion','entertainment','event','face','film','frown','graphic','happy','icon','illustration','joy','mask','masks','movie','musical','performance','performing arts','places','play','representation','sad','show','smile','stage','standup','symbol','theater','theatre mask','tour','tragedy','watch'),
 	),
 	'theaters' => array(
 		'label'    => 'Theaters',
 		'filePath' => 'theaters.svg',
+		'keywords' => array('box office','cinema','clip','documentary','entertainment','feature','film','independent','local','media','movie','movies','perforation','performance','play','playback','production','projector','rectangle','reel','rounded corners','screening','short','show','showtimes','square','stream','theater','theaters','video','view','watch'),
 	),
 	'thermometer' => array(
 		'label'    => 'Thermometer',
 		'filePath' => 'thermometer.svg',
+		'keywords' => array('celsius','climate','cold','condition','cool','degrees','environment','fahrenheit','fever','gauge','health','heat','icon','indicator','instrument','laboratory','measurement','medical','meter','minimal','nest','outline','science','simple','stroke','symbol','temp','temperature','thermometer','thermostat','warm','weather'),
 	),
 	'thumb_down' => array(
 		'label'    => 'Thumb Down',
 		'filePath' => 'thumb_down.svg',
+		'keywords' => array('ate','cancel','disagree','disapproval','dislike','down','favorite','feedback','fingers','gesture','hand','hand gesture','hands','hate','like','negative','negative feedback','no','opposite','rank','ranking','rating','refusal','reject','rejection','thumb','thumbs down','unlike','unlike button','vote','vote down'),
 	),
 	'thumb_up' => array(
 		'label'    => 'Thumb Up',
 		'filePath' => 'thumb_up.svg',
+		'keywords' => array('acknowledgement','agree','approve','button','choice','confirmation','content interaction','control','endorsement','excellent','favorite','feedback','fingers','gesture','good','hand','hand gesture','hand sign','hands','indicator','like','option','positive','preference','rank','ranking','rate','rating','reaction','recommend','selection','share','social media','thumb','thumbs up','up','vote','yes'),
 	),
 	'thumbs_up_double' => array(
 		'label'    => 'Thumbs Up Double',
 		'filePath' => 'thumbs_up_double.svg',
+		'keywords' => array('accept','agree','appraisal','appreciation','approval','approve','best','confirm','double','endorsement','excellent','favorite','feedback','fingers','gesture','good','great','hand','hands','like','positive','quality','rank','ranking','rate','rating','social media','support','thumb','thumbs up','two thumbs up','up','upvote','vote','yes'),
 	),
 	'thumbs_up_down' => array(
 		'label'    => 'Thumbs Up Down',
 		'filePath' => 'thumbs_up_down.svg',
+		'keywords' => array('agree','approval','comparison','contrast','decision','direction','disagree','dislike','down','favorite','feedback','finger','fingers','gesture','hand gesture','hand signal','hands','human body','like','negative','opinion','positive','rate','rating','rejection','review','social media','survey','thumb','thumbs','thumbs down','thumbs up','up','vote'),
 	),
 	'thunderstorm' => array(
 		'label'    => 'Thunderstorm',
 		'filePath' => 'thunderstorm.svg',
+		'keywords' => array('alert','atmosphere','bad weather','bolt','climate','cloud','cloudy','danger','electricity','forecast','lightning','lightning bolt','meteorological event','meteorology','natural phenomenon','nature','precipitation','rain','raincloud','rainfall','rainstorm','severe','sky','storm','thunder','thunderstorm','warning','weather','weather condition'),
 	),
 	'timelapse' => array(
 		'label'    => 'Timelapse',
 		'filePath' => 'timelapse.svg',
+		'keywords' => array('accelerate','adjustment','arrow','camera','capture','circle','clock','clockwise','control','duration','effect','fast','film','filmography','loop','media','motion','photo','photography','playback','recording','setting','speed','speed up','time','timelapse','timer','video','videography'),
 	),
 	'timeline' => array(
 		'label'    => 'Timeline',
 		'filePath' => 'timeline.svg',
+		'keywords' => array('chart','chronological','data','dates','diagram','dots','duration','events','flow','future','history','journey','line','milestones','movement','past','path','period','point','points','points in time','progress','progression','roadmap','schedule','sequence','stages','steps','timeline','tracking','trending','visual representation','zigzag'),
 	),
 	'timer' => array(
 		'label'    => 'Timer',
 		'filePath' => 'timer.svg',
+		'keywords' => array('alarm','alert','appointment','bell','chronometer','circular','clock','countdown','deadline','deadline management','deadline tracking','disabled','duration','enabled','event','event tracking','hand','hour hand','measurement','minute hand','notification','pointer','reminder','ringing','round','running time','schedule','second hand','speed','stopwatch','time','time limit','timekeeping','timer','watch'),
 	),
 	'toc' => array(
 		'label'    => 'Toc',
 		'filePath' => 'toc.svg',
+		'keywords' => array('bullet points','chapter list','chapters','content','document','document navigation','document sections','file','format','hierarchy','index','index list','lines','list','menu','navigation','options','order','organize','outline','overview','points','reorder','section list','sections','stacked','structure','structure of a document','summary','table','table of contents','text','title','titles','toc'),
 	),
 	'today' => array(
 		'label'    => 'Today',
 		'filePath' => 'today.svg',
+		'keywords' => array('agenda','appointment','calendar','circle','circle with dot','clock','contemporary','current','date','day','dot','dot in circle','event','filled circle','indicator','mark','marker','month','now','outline','plan','point','present','remember','reminder','ring','round','schedule','solid circle','time','today'),
 	),
 	'toll' => array(
 		'label'    => 'Toll',
 		'filePath' => 'toll.svg',
+		'keywords' => array('assets','bill','booth','budget','car','card','cash','charge','circle','circles','coin','coin stack','commerce','cost','credit','currency','debit','dollar','dollars','economic','economy','euro','fees','finance','financial','funds','highway','income','money','online','pay','payment','price','revenue','stack','ticket','toll','transaction','wealth','yen'),
 	),
 	'tools_ladder' => array(
 		'label'    => 'Tools Ladder',
 		'filePath' => 'tools_ladder.svg',
+		'keywords' => array('access','angled','ascent','building','climbing','construction','elevation','equipment','height','home','inclined','labor','ladder','line icon','maintenance','nest','object','outline','parallel lines','reaching','repair','shape','simple','stairs','steps','tools','upward','utility','vertical','work'),
 	),
 	'tools_level' => array(
 		'label'    => 'Tools Level',
 		'filePath' => 'tools_level.svg',
+		'keywords' => array('accuracy','accurate','adjust','alignment','angle','balance','bubble level','calibration','carpentry','construction','engineering','grade','home','horizontal','instrument','level','measure','measurement','nest','orientation','plumb','position','precision','setting','settings','slope','spirit level','tilt','tools','vertical'),
 	),
 	'tools_pliers_wire_stripper' => array(
 		'label'    => 'Tools Pliers Wire Stripper',
 		'filePath' => 'tools_pliers_wire_stripper.svg',
+		'keywords' => array('angled','construction','crafting','cutting','cutting tool','electrical','electrician','equipment','fix','garage','grip','hand tool','handles','hardware','home','industrial','instrument','jaws','maintenance','metal','nest','open','pliers','repair','stripper','stripping','tool','tools','utility','wire','wire stripper','workshop'),
 	),
 	'tools_power_drill' => array(
 		'label'    => 'Tools Power Drill',
 		'filePath' => 'tools_power_drill.svg',
+		'keywords' => array('bore','bore hole','building','building tools','carpentry','construction','construction tools','diy','drill','electric drill','engineering','equipment','fastening','fix','hand tool','hardware','home','machinery','maintenance','nest','power','power drill','power tool','repair','rotate','screw','screwdriver','tool','tools','work','workshop'),
 	),
 	'tooltip' => array(
 		'label'    => 'Tooltip',
 		'filePath' => 'tooltip.svg',
+		'keywords' => array('annotate','arrow','balloon','bubble','bubbletool','callout','chat','clarification','comment','detail','explanation','guidance','help','hint','hover','info','information','message','pointer','pop up','question','rectangle','say','speech','speech bubble','square','suggestion','support','talk','text','tip','tooltip','triangle','ui element'),
 	),
 	'topic' => array(
 		'label'    => 'Topic',
 		'filePath' => 'topic.svg',
+		'keywords' => array('area','basis','category','concern','context','data','details','doc','document','domain','drive','element','facts','field','file','folder','foundation','header','heading','information','issue','knowledge','matter','origin','point','question','reference','resources','root','sheet','slide','source','storage','subject','subject matter','theme','title','topic'),
 	),
 	'touch_app' => array(
 		'label'    => 'Touch App',
 		'filePath' => 'touch_app.svg',
+		'keywords' => array('action','app','application','button','click','command','control','cursor','device','digital','element','finger','fingers','gesture','hand','input','interact','mobile','navigation','phone','pointer','press','screen','select','software','tablet','tap','touch','ui element'),
 	),
 	'toys' => array(
 		'label'    => 'Toys',
 		'filePath' => 'toys.svg',
+		'keywords' => array('activity','assemble','blocks','building','building blocks','car','child','children','construct','cube','education','elementary','fun','game','games','geometry','item','kid','kids','learning','object','play','product','puzzle','shape','shop','shopping','square','stack','store','toy','toys','windmill'),
 	),
 	'toys_and_games' => array(
 		'label'    => 'Toys and Games',
 		'filePath' => 'toys_and_games.svg',
+		'keywords' => array('activities','activity','amusement','ball','childhood','children','circle','circles','entertainment','fun','game','games','gaming','hobby','juggle','juggling','kids','leisure','pastime','piece','play','playing','puzzle','puzzles','recreation','round','spheres','sport','sports','toy','toys'),
 	),
 	'toys_fan' => array(
 		'label'    => 'Toys Fan',
 		'filePath' => 'toys_fan.svg',
+		'keywords' => array('air','appliance','blades','child','children','cool','cool air','cooling','desk fan','electric fan','electrical','fan','fun','games','home','household','kids','personal fan','pinwheel','play','portable fan','propeller','refreshing','rotation','small appliance','spin','summer','toy','toy fan','toys','ventilation','wind'),
 	),
 	'track_changes' => array(
 		'label'    => 'Track Changes',
 		'filePath' => 'track_changes.svg',
+		'keywords' => array('bullseye','changes','circle','collaboration','compare','comparison','content','differences','document editing','document history','document management','document versions','draft','editing','editing features','editorial','evolve','file history','history','lines','movement','review','revisions','revisions history','rotate','shift','target','text','track','track changes','version control','version history','workflow','writing'),
 	),
 	'traffic' => array(
 		'label'    => 'Traffic',
 		'filePath' => 'traffic.svg',
+		'keywords' => array('accident','barrier','block','car','caution','cone','construction','detour','direction','guide','hazard','highway','light','maps','marker','obstacle','orange','pylon','road','safety','signal','slowdown','street','traffic','transportation','travel','vehicle','warning','work'),
 	),
 	'traffic_jam' => array(
 		'label'    => 'Traffic Jam',
 		'filePath' => 'traffic_jam.svg',
+		'keywords' => array('alert','automobile','blockage','car','cars','congestion','delay','driving','gridlock','highway','incident','issue','jam','journey','maps','navigation','problem','public','road','route','slow','stack','stop','street','traffic','transportation','travel','vehicle','vehicles','warning'),
 	),
 	'train' => array(
 		'label'    => 'Train',
 		'filePath' => 'train.svg',
+		'keywords' => array('automobile','car','cargo','cars','commute','destination','diesel','direction','electric','engine','freight','itinerary','journey','locomotive','maps','passenger','platform','public','public transport','rail','railroad','rails','railway','route','schedule','station','steam','subway','timetable','tourism','tracks','train','tram','transit','transportation','travel','trolley','vehicle','voyage'),
 	),
 	'tram' => array(
 		'label'    => 'Tram',
 		'filePath' => 'tram.svg',
+		'keywords' => array('automobile','cable car','car','cars','city','city icon','city transport','commute','direction','electric','journey','light rail','maps','passenger','passenger transport','public','public transport','rail','rail icon','rail vehicle','rails','railway','streetcar','subway','tracks','train','tram','transit','transportation','transportation icon','travel','travel icon','trolley','urban','urban transit','vehicle','vehicle icon'),
 	),
 	'transgender' => array(
 		'label'    => 'Transgender',
 		'filePath' => 'transgender.svg',
+		'keywords' => array('arrow','biological sex','circle','community','cross','diversity','equality','female','gender','gender diverse','gender identity','gender symbol','human','identity','inclusion','lgbt','lgbtq+','line','male','neutral','non-binary','people','person','pride','pronoun','representation','sex','social','symbol','transgender'),
 	),
 	'transit_ticket' => array(
 		'label'    => 'Transit Ticket',
 		'filePath' => 'transit_ticket.svg',
+		'keywords' => array('access','automobile','boarding','boarding pass','bus','buy','car','card','cars','commuter','direction','document','dotted border','dotted line','entry','fare','ferry','light rail','maps','paper','pass','public','public transport','purchase','rail','railway','receipt','rectangle','reservation','ride','stub','subway','ticket','train','tram','transit','transport','transportation','travel','trolley','vehicle','voucher'),
 	),
 	'translate' => array(
 		'label'    => 'Translate',
 		'filePath' => 'translate.svg',
+		'keywords' => array('arrow','bidirectional','bubble','change','chat','communication','conversion','dictionary','direction','double','exchange','global','international','language','left','linguistics','meaning','phrase','right','speak','speaking','speech','swap','talk','text','translate','translator','word','words'),
 	),
 	'travel' => array(
 		'label'    => 'Travel',
 		'filePath' => 'travel.svg',
+		'keywords' => array('aerial','air','air transport','air travel','airborne','aircraft','airline','airplane','airplanes','airport','arrival','aviation','commercial flight','departure','device','flight','flights','fly','flying','fuselage','jet','journey','mobile','mode','on','plane','planes','private jet','setting','signal','tail','transport','transportation','travel','trip','voyage','wings'),
 	),
 	'travel_explore' => array(
 		'label'    => 'Travel Explore',
 		'filePath' => 'travel_explore.svg',
+		'keywords' => array('adventure','browser','circle','destination','discover','discovery','earth','explore','explore world','find','glass','global','globe','international','journey','location','look','magnify','magnifying','magnifying glass','map','navigate','navigation','network','plan','planet','search','see','social','space','sphere','tourism','tourist','travel','trip','wander','web','world','worldwide','zoom'),
 	),
 	'trending_down' => array(
 		'label'    => 'Trending Down',
 		'filePath' => 'trending_down.svg',
+		'keywords' => array('analysis','analytics','arrow','arrow down','arrow icon','business','chart','data','decline','decrease','decrease icon','diagonal arrow','diagonal line','diagram','dip','direction','down','downtrend','downward','drop','falling','finance','graph','infographic','line graph','lowering','measure','metrics','movement','negative trend','rate','rating','slump','statistics','stock market','tracking','trend icon','trending','trending down'),
 	),
 	'trending_flat' => array(
 		'label'    => 'Trending Flat',
 		'filePath' => 'trending_flat.svg',
+		'keywords' => array('arrow','average','change','chart','constant','data','direction','equal','flat','forward arrow','graph','horizontal arrow','indicator','level','line','metric','movement','no change','normal','progress','rate','representation','right','right arrow','stable','standard','status','steady','straight arrow','track','tracking','trend','trending','trending flat','visual'),
 	),
 	'trending_up' => array(
 		'label'    => 'Trending Up',
 		'filePath' => 'trending_up.svg',
+		'keywords' => array('analysis','analytics','arrow','ascending','business','chart','data','diagram','direction','finance','gain','graph','growth','improve','increase','infographic','line graph','measure','metric','metrics','movement','performance','positive','progress','rate','rating','report','rising','statistics','status','tracking','trend','trending','trending up','up'),
 	),
 	'triangle' => array(
 		'label'    => 'Triangle',
 		'filePath' => 'triangle.svg',
+		'keywords' => array('audit trail','change','change history','chronology','development','edits','events','evolution','flow','history','journal','journey','log','modifications','past','path','process','progression','record','revisions','sequence','shape','time','timeline','track changes','triangle','updates','version history'),
 	),
 	'trip' => array(
 		'label'    => 'Trip',
 		'filePath' => 'trip.svg',
+		'keywords' => array('adventure','arrival','bag','booking','briefcase','calendar','departure','destination','discovery','excursion','explore','globetrotting','guide','holiday','itinerary','journey','map','movement','navigation','path','personal trip','plan','purse','road','route','suitcase','tour','transport','travel','travel log','travel planning','trip','vacation','voyage','wander'),
 	),
 	'trophy' => array(
 		'label'    => 'Trophy',
 		'filePath' => 'trophy.svg',
+		'keywords' => array('accomplishment','achievement','achievement award','award','award icon','celebration','chalice','challenge','champion','championship','championship trophy','competition','contest','cup','event','excellence','first','first place','gold cup','honor','prize','recognition','reward','sport','sports','sports award','success','tournament','trophy','victory','victory icon','win','winner','winner\'s cup'),
 	),
 	'troubleshoot' => array(
 		'label'    => 'Troubleshoot',
 		'filePath' => 'troubleshoot.svg',
+		'keywords' => array('adjust','analytics','chart','cogs','configure','data','diagnose','diagram','engineering','find','fix','gear','glass','graph','help','infographic','issue','line','look','machinery','magnify','magnifying','maintenance','measure','mechanic','mechanical','metrics','options','problem','repair','search','see','service','settings','setup','solution','spanner','statistics','support','system','technical','tool','tool bar','tracking','troubleshoot','utility','work','wrench'),
 	),
 	'tsunami' => array(
 		'label'    => 'Tsunami',
 		'filePath' => 'tsunami.svg',
+		'keywords' => array('alert','breaking wave','climate','coastal','cresting wave','crisis','danger','disaster','disaster warning','emergency','environment','flood','force of nature','hazard','high wave','large wave','marine','natural disaster','ocean','ocean wave','powerful wave','rain','sea','storm','surge','swell','tsunami','turbulent water','warning','water','wave','weather'),
 	),
 	'tune' => array(
 		'label'    => 'Tune',
 		'filePath' => 'tune.svg',
+		'keywords' => array('adjust','adjustments','audio','balance','bars','bass','configure','control','controls','custom','customize','edit','editing','equalizer','fader','faders','filter','filters','instant','level','levels','lever','levers','lines','mix','modify','music','options','preferences','setting','settings','setup','slider','sliders','sound','switches','three lines','tone','treble','tune','volume'),
 	),
 	'turn_left' => array(
 		'label'    => 'Turn Left',
 		'filePath' => 'turn_left.svg',
+		'keywords' => array('angle','arrow','arrows','bend','curve','direction','directions','driving','follow','go','guidance','guide','lead','left','line','map','maps','navigation','path','point','proceed','road','route','segment','sign','trace','traffic','transit','travel','turn'),
 	),
 	'turn_right' => array(
 		'label'    => 'Turn Right',
 		'filePath' => 'turn_right.svg',
+		'keywords' => array('arrow','arrows','bend right','changing direction','curved arrow','direction','directions','driving','forward and right','forward direction','future direction','gps','highway','indicator','location','map','maps','mobility','navigate','navigation','path','pointing right','right','right arrow','right turn','road','route','sign','street','symbol','traffic','travel','turn','turn right'),
 	),
 	'turn_sharp_left' => array(
 		'label'    => 'Turn Sharp Left',
 		'filePath' => 'turn_sharp_left.svg',
+		'keywords' => array('angle','arrow','arrows','bend','curve','detour','direction','directions','drive','gps','indicator','instruction','left','left turn','maneuver','map','maps','navigation','path','pointer','road','route','sharp','sharp turn','sign','signage','street','symbol','traffic','transportation','travel','turn','turning'),
 	),
 	'turn_sharp_right' => array(
 		'label'    => 'Turn Sharp Right',
 		'filePath' => 'turn_sharp_right.svg',
+		'keywords' => array('acute turn','arrow','arrows','car','curve','detour','direction','directions','driving','go','gps','guidance','instruction','journey','location','map','maps','movement','navigation','next','path','pointing','right','road','route','sharp','sign','traffic','transit','travel','turn','turn right','turning'),
 	),
 	'turn_slight_left' => array(
 		'label'    => 'Turn Slight Left',
 		'filePath' => 'turn_slight_left.svg',
+		'keywords' => array('angle','arrow','arrows','bend','change direction','corner','curve','direction','directional','directions','driving','go left','gps','guidance','left','location','map','maps','mobility','move','navigation','orientation','path','redirect','right','road','route','sign','slight','traffic','travel','turn','turning','walking','wayfinding'),
 	),
 	'turn_slight_right' => array(
 		'label'    => 'Turn Slight Right',
 		'filePath' => 'turn_slight_right.svg',
+		'keywords' => array('arrow','arrows','bend','curve','detour','direction','directions','driving','follow','gps','guidance','highway','instruction','map','maps','navigation','next','path','redirect','right','right turn','road','route','sharp','sign','slight','slight right','slight turn','street','symbol','traffic','travel','turn','turn right'),
 	),
 	'tv' => array(
 		'label'    => 'Tv',
 		'filePath' => 'tv.svg',
+		'keywords' => array('device','display','entertainment','entertainment center','glyph','home','house','living room','media','monitor','outline','personal','rectangle','screen','screencast','solid fill','squared corners','stream','streaming','television','tv','video','wireless'),
 	),
 	'u_turn_left' => array(
 		'label'    => 'U Turn Left',
 		'filePath' => 'u_turn_left.svg',
+		'keywords' => array('arrow','arrows','bend','change direction','circle','curve','direction','directions','driving','driving directions','guide','left','left turn','loop','maps','navigation','path','return','reversal','reverse','road','road sign','route','sign','signage','street','traffic','transport','turn','turn around','u-turn','vehicle'),
 	),
 	'u_turn_right' => array(
 		'label'    => 'U Turn Right',
 		'filePath' => 'u_turn_right.svg',
+		'keywords' => array('arrow','arrows','bend','car','change direction','curve','curved arrow','direction','directions','driving','gps','guidance','maneuver','map','maps','navigation','path','reverse direction','right','road','road sign','route','sign','street','symbol','traffic','transportation','travel','turn','u-turn','vehicle'),
 	),
 	'udon' => array(
 		'label'    => 'Udon',
 		'filePath' => 'udon.svg',
+		'keywords' => array('asian food','asian noodles','asian restaurant','bowl','broth','chopsticks','comfort food','cuisine','dining','dinner','eat','food','hot food','japan','japanese','japanese food','japanese restaurant','lunch','meal','menu item','noodle bowl','noodles','ramen','restaurant','soup','steam','udon noodles'),
 	),
 	'umbrella' => array(
 		'label'    => 'Umbrella',
 		'filePath' => 'umbrella.svg',
+		'keywords' => array('accessory','bad weather','beach','clothing','cover','curved','element','equipment','forecast','gear','handle','item','object','open','outdoor','pictogram','pole','portable','protection','rain','rainy day','safety','semicircle','shelter','shield','stick','sun','sunny','symbol','umbrella','weather','wet'),
 	),
 	'universal_currency_alt' => array(
 		'label'    => 'Universal Currency Alt',
 		'filePath' => 'universal_currency_alt.svg',
+		'keywords' => array('banking','business','card','cash','coin','commerce','conversion','credit','currency','currency symbol','dollars','economy','emblem','exchange','finance','financial','funds','global','international','investment','monetary','money','online','pay','payment','price','purchasing','rate','selling','shopping','sign','symbol','trade','transaction','universal','value','worldwide'),
 	),
 	'update' => array(
 		'label'    => 'Update',
 		'filePath' => 'update.svg',
+		'keywords' => array('app','arrow','arrow circle','back','backwards','circle','circular','clock','counter-clockwise','cycle','data','download','forward','history','internet','load','loading','loop','process','program','progress','redo','refresh','reload','renewal','reverse','rotate','schedule','software','spin','sync','synchronize','system','technology','time','undo','update','upload','web'),
 	),
 	'upgrade' => array(
 		'label'    => 'Upgrade',
 		'filePath' => 'upgrade.svg',
+		'keywords' => array('above','advance','arrow','ascent','better','direction','elevation','enhance','export','growth','higher','improve','increase','instal','level up','line','new version','next','progress','promotion','replace','rise','top','up','update','upgrade','upward'),
 	),
 	'upload' => array(
 		'label'    => 'Upload',
 		'filePath' => 'upload.svg',
+		'keywords' => array('add','arrow','arrows','attach','backup','cloud','data','direction','document','download','drive','export','file','import','input','internet','memory','move','network','open','pointer','publish','save','select','send','server','share','store','submit','transfer','up','upload'),
 	),
 	'vaccines' => array(
 		'label'    => 'Vaccines',
 		'filePath' => 'vaccines.svg',
+		'keywords' => array('aid','care','circle','clinic','covid','cross','disease','doctor','dose','drug','emergency','flu shot','health','healthcare','hospital','immunity','immunization','injection','jab','line','medical','medication','medicine','needle','nurse','pharmacy','plus','prevention','protection','shot','sick','syringe','therapy','treatment','vaccination','vaccine','vaccines','vial','virus'),
 	),
 	'vacuum' => array(
 		'label'    => 'Vacuum',
 		'filePath' => 'vacuum.svg',
+		'keywords' => array('appliance','automation','canister','chore','clean','cleaner','cleaning','cleanup','dirt','domestic','dust','electrical','electronic','equipment','function','home','house','household','housekeeping','hygiene','machine','maintenance','object','repair','sanitize','service','smart home','suction','sweep','task','technology','tidy','upright','vacuum','vacuuming'),
 	),
 	'verified' => array(
 		'label'    => 'Verified',
 		'filePath' => 'verified.svg',
+		'keywords' => array('accepted','accreditation','approval','approval icon','approve','authentic','authorized','badge','burst','certified','check','checkmark','checkmark in circle','complete','completed','confirmation','confirmed','credentials','done','green checkmark','identity','legitimacy','mark','official','ok','registered','select','stamp of approval','star','success','tick','trusted','valid','validate','verified','verified account','verified user','yes'),
 	),
 	'verified_user' => array(
 		'label'    => 'Verified User',
 		'filePath' => 'verified_user.svg',
+		'keywords' => array('approve','badge','certified','check','complete','confirmation','data','done','endorsed','excellent','exemption','good','gpp','guard','mark','ok','pass','positive','privacy','private','protect','protected','protection','quality','safety','security','select','shield','success','tick','trust','user','valid','validate','validation','verification','verified','yes'),
 	),
 	'video_library' => array(
 		'label'    => 'Video Library',
 		'filePath' => 'video_library.svg',
+		'keywords' => array('archive','arrow','category','collection','content','document','education','entertainment','file','film','folder','gallery','group','library','list','media','movie','multimedia','multiple','organized','play','rectangle','shape','square','stack','storage','symbol','video','visual'),
 	),
 	'videocam' => array(
 		'label'    => 'Videocam',
 		'filePath' => 'videocam.svg',
+		'keywords' => array('broadcast','broadcasting','cam','camera','capture','conference','electronic','film','filming','hardware','image','lens','live','media','motion','movie','picture','playback','record','recording','shutter','stream','streaming','technology','video','video recording','videocam','videography'),
 	),
 	'videogame_asset' => array(
 		'label'    => 'Videogame Asset',
 		'filePath' => 'videogame_asset.svg',
+		'keywords' => array('asset','button','console','control','controller','d-pad','device','electronic device','electronics','entertainment','esports','gadget','game','gamepad','gaming','google','handheld','hardware','hobby','input device','joystick','leisure','leisure activity','leisure time','media','online','peripheral','play','playstation','recreation','recreational','rectangle','remote','shape','simple','social','sports','stadia','technology','video','video game','videogame','xbox'),
 	),
 	'view_timeline' => array(
 		'label'    => 'View Timeline',
 		'filePath' => 'view_timeline.svg',
+		'keywords' => array('analytics','chart','chronological','data','diagram','display','event','flow','graph','grid','history','horizontal','layout','line','milestone','monitoring','overview','pattern','period','presentation','progress','record','report','schedule','sequence','squares','time','timeline','tracking','vertical','view','visualization'),
 	),
 	'villa' => array(
 		'label'    => 'Villa',
 		'filePath' => 'villa.svg',
+		'keywords' => array('accommodation','architecture','beach','building','city','country','dwelling','estate','holiday','home','hotel','house','housing','lodging','maps','place','property','real','real estate','residence','residential','structure','tourism','town','travel','traveling','urban','vacation','vacation stay','villa'),
 	),
 	'visibility' => array(
 		'label'    => 'Visibility',
 		'filePath' => 'visibility.svg',
+		'keywords' => array('display','eye','glance','hidden','hidden text','insight','look','observe','on','optic','password visibility','peek','perspective','private','public','reveal','security','see','show','sighted','spy','stare','toggle visibility','unhide','view','visibility','visible','visual','watch'),
 	),
 	'vital_signs' => array(
 		'label'    => 'Vital Signs',
 		'filePath' => 'vital_signs.svg',
+		'keywords' => array('analysis','baseline','cardiogram','chart','clinic','clinical','data','device','doctor','ecc','ecg','ekg','electrocardiogram','emergency','fitness','frequency','graph','health','healthcare','heart','heart beat','history','hospital','lifeline','line graph','measurement','medical','medical history','monitor','monitoring','nurse','pulse','report','track','vital signs','wave'),
 	),
 	'voice_selection' => array(
 		'label'    => 'Voice Selection',
 		'filePath' => 'voice_selection.svg',
+		'keywords' => array('accessibility','audio','chat','choice','communication','configuration','conversation','disabled','enabled','face','frequency','head','human','input','line','mic','microphone','mouth','off','offline','on','option','person','pick','preferences','profile','read','read aloud','recording','select','setting','silhouette','slash','social','sound','speaking','speech','talk','talking','technology','user','voice','wave'),
 	),
 	'volcano' => array(
 		'label'    => 'Volcano',
 		'filePath' => 'volcano.svg',
+		'keywords' => array('alert','ash','cone','crisis','danger','disaster','earth','emergency','environment','eruption','explosive','fire','geography','geological','geology','hazard','hot','landscape','lava','magma','mountain','natural','natural disaster','nature','outdoor','peak','science','smoke','steam','volcano','warning'),
 	),
 	'volume_up' => array(
 		'label'    => 'Volume Up',
 		'filePath' => 'volume_up.svg',
+		'keywords' => array('acoustic','adjust volume','amplify','audio','audio bars','audio control','audio output','control','controls','decibels','hearing','high volume','icon','increase volume','listen','loud','media','multimedia','music','playback','settings','sound','sound bars','sound levels','sound setting','sound wave','speaker','symbol','tv','up','video','volume','volume control','volume up'),
 	),
 	'volunteer_activism' => array(
 		'label'    => 'Volunteer Activism',
 		'filePath' => 'volunteer_activism.svg',
+		'keywords' => array('activism','aid','assistance','care','cause','charity','community','compassion','contribution','donate','donation','donation box','fingers','fund','funding','gesture','giving','good','hand','hands','heart','helping','helping hand','humanity','kindness','love','non-profit','organization','philanthropy','sharing','social','support','volunteer'),
 	),
 	'vpn_key' => array(
 		'label'    => 'Vpn Key',
 		'filePath' => 'vpn_key.svg',
+		'keywords' => array('access','authenticate','authentication','authorization','authorize','closed','code','connection','data','digital','door','encrypted','encryption','entry','internet','key','lock','login','network','passcode','password','privacy','private','protection','safety','secret','secure','security','shield','sign in','technology','unlock','vpn'),
 	),
 	'wall_art' => array(
 		'label'    => 'Wall Art',
 		'filePath' => 'wall_art.svg',
+		'keywords' => array('art','artwork','border','canvas','creative','decor','decoration','display','drawing','exhibit','exhibition','frame','gallery','graphic','home','illustration','image','interior design','landscape','masterpiece','mountain','mountains','museum','painting','photo','photograph','photography','picture','picture frame','rectangle','room','square','visual','wall','wall art'),
 	),
 	'wallet' => array(
 		'label'    => 'Wallet',
 		'filePath' => 'wallet.svg',
+		'keywords' => array('account','banking','budget','business','cash','commerce','credit','currency','debit','digital wallet','expenses','finance','folded','funds','investment','mobile wallet','money','online payment','payment','pocketbook','purchasing','rectangle','savings','spending','transaction','wallet','wealth'),
 	),
 	'wand_shine' => array(
 		'label'    => 'Wand Shine',
 		'filePath' => 'wand_shine.svg',
+		'keywords' => array('adjust','ai','art','artificial intelligence','automation','bright','creativity','edit','effect','enchantment','enhance','fairytale','fantasy','filter','glitter','glow','intelligence','light','luminous','magic','magic wand','pointer','shimmer','shine','shiny','sorcerer','sparkle','spell','staff','star','tool','transformation','twinkle','wand','wizard'),
 	),
 	'wand_stars' => array(
 		'label'    => 'Wand Stars',
 		'filePath' => 'wand_stars.svg',
+		'keywords' => array('abstract','action','ai','apply','artificial intelligence','asterisk','automation','create','effect','element','enchantment','fairy','fantasy','feature','generate','glitter','intelligence','line','magic','miracle','mystical','point','power','shape','shiny','spark','sparkle','special','spell','star','stars','stick','supernatural','symbol','tool','twinkle','wand','wizard'),
 	),
 	'warehouse' => array(
 		'label'    => 'Warehouse',
 		'filePath' => 'warehouse.svg',
+		'keywords' => array('architecture','building','business','cargo','commercial','delivery','depot','distribution','export','facility','factory','fulfillment','garage','goods','import','industrial','industry','inventory','logistics','manufacturing','materials','production','shed','shipping','stock','storage','store','structure','supply chain','transport','warehouse'),
 	),
 	'warning' => array(
 		'label'    => 'Warning',
 		'filePath' => 'warning.svg',
+		'keywords' => array('!','alert','app','attention','caution','danger','error','exclamation','flag','hazard','important','interface','issue','mark','message','notification','problem','risk','security','shield','sign','signal','status','symbol','system','triangle','ui','urgent','ux','warning','website'),
 	),
 	'washoku' => array(
 		'label'    => 'Washoku',
 		'filePath' => 'washoku.svg',
+		'keywords' => array('asian cuisine','asian food','bowl','bowl and chopsticks','breakfast','chopsticks','cuisine','cutlery','dining','dinner','eating','eating icon','food','food and drink','food icon','glyph','japan','japanese food','kitchen','lunch','meal','oriental food','ramen','restaurant','rice bowl','solid','sushi','utensil','washoku'),
 	),
 	'watch' => array(
 		'label'    => 'Watch',
 		'filePath' => 'watch.svg',
+		'keywords' => array('accessory','alert','analog','band','circle','clock','device','digital','display','face','fitness','futuristic','gadget','hands','health','notification','pointers','retro','rounded corners','screen','smart','square','strap','technology','time','timepiece','tracking','watch','wearable','wearables','web','wrist','wristwatch'),
 	),
 	'water' => array(
 		'label'    => 'Water',
 		'filePath' => 'water.svg',
+		'keywords' => array('abstract','aqua','basic','beach','clean','drip','drop','droplet','element','environment','fluid','humidity','hydration','lake','liquid','minimal','moisture','natural','ocean','outline','purify','rain','refresh','river','shape','simple','single drop','symbol','tear','tear drop','water','water drop','waves','weather','wet','wetness'),
 	),
 	'water_bottle' => array(
 		'label'    => 'Water Bottle',
 		'filePath' => 'water_bottle.svg',
+		'keywords' => array('beverage','bottle','canteen','cap','container','cylindrical','drink','drinking vessel','eco-friendly','environmental','exercise','fitness','flask','health','health indicator','hydrate','hydration','hydration reminder','jug','lid','liquid','liquid container','personal container','refreshment','reusable bottle','round','sport bottle','sports equipment','thirst','water','water bottle'),
 	),
 	'water_drop' => array(
 		'label'    => 'Water Drop',
 		'filePath' => 'water_drop.svg',
+		'keywords' => array('adjustments','aqua','blob','concentration','conservation','density','drink','drip','drop','droplet','eco','ecology','element','environment','filter','fluid','humidity','hydration','liquid','moisture','nature','ocean','oval','point','purification','rain','resource','settings','social','tear','teardrop','water','weather','wet'),
 	),
 	'water_full' => array(
 		'label'    => 'Water Full',
 		'filePath' => 'water_full.svg',
+		'keywords' => array('aqua','beverage','condensation','dew','drink','drinking','drop','droplet','fitbit','fluid','full','health','healthy','humidity','hydration','liquid','moisture','nature','ocean','rain','rain drop','rain droplet','sea','tear','tear drop','tear droplet','water','water drop','water droplet','waterglass','weather','wet'),
 	),
 	'water_lux' => array(
 		'label'    => 'Water Lux',
 		'filePath' => 'water_lux.svg',
+		'keywords' => array('amount','beverage','drink','droplet','droplets','empty','environment','fluid','full','gauge','health','hydration','hydro','indicator','level','lighting','liquid','measurement','meter','moisture','nature','quantity','rain','reflection','refraction','sorrow','sun','sunny','sunrise','tear','teardrop','thirst','volume','water','water drop','water level','waves','weather','wet'),
 	),
 	'waves' => array(
 		'label'    => 'Waves',
 		'filePath' => 'waves.svg',
+		'keywords' => array('audio','audio bars','audio control','audio icon','audio level','audio signal','audio visualizer','bar graph','beach','equalizer','equalizer icon','frequency','lake','level indicator','lines','media','music','music icon','music player','ocean','pool','river','sea','signal','signal icon','sound','sound control','sound level','sound signal','sound waves','spectrum','swim','visualizer','volume','volume icon','water','wave','waveform','waves'),
 	),
 	'waving_hand' => array(
 		'label'    => 'Waving Hand',
 		'filePath' => 'waving_hand.svg',
+		'keywords' => array('acknowledgement','activity','availability','avatar','body part','bye','chat','communication','emoji','fingers','friendly','gesture','goodbye','greeting','greetings','hand','hello','hi','human','icon','interaction','palm','person','presence','profile','social','speak','status','symbol','wave','waving','waving hand','welcome'),
 	),
 	'wb_incandescent' => array(
 		'label'    => 'Wb Incandescent',
 		'filePath' => 'wb_incandescent.svg',
+		'keywords' => array('balance','base','bright','bulb','edit','editing','electric','electricity','energy','filament','glass','glow','hint','idea','illumination','incandescent','innovation','intelligent','invention','knowledge','lamp','light','lightbulb','lighting','power','screw','setting','settings','shine','socket','solution','suggestion','sáng tạo','thinking','white','wisdom','wp'),
 	),
 	'wb_twilight' => array(
 		'label'    => 'Wb Twilight',
 		'filePath' => 'wb_twilight.svg',
+		'keywords' => array('ambient','ambient light','astronomy','atmosphere','balance','calm','celestial','darkness','dawn','dim','dimming','dusk','environmental','fade','fading','gradient','horizon','landscape','light','lighting','mood','natural','noon','peaceful','scenery','serene','sky','sun','sunrise','sunset','transition','twilight','view','wb','weather','white'),
 	),
 	'wc' => array(
 		'label'    => 'Wc',
 		'filePath' => 'wc.svg',
+		'keywords' => array('accessibility','amenities','bathroom','closet','destination','facilities','facility','female','gender','hygiene','international','lavatory','location','male','man','mapping','men\'s room','public restroom','restroom','room','sanitary','service','sign','symbol','toilet','travel','unisex','universal','wash','washroom','water','water closet','wc','women','women\'s room'),
 	),
 	'weather_snowy' => array(
 		'label'    => 'Weather Snowy',
 		'filePath' => 'weather_snowy.svg',
+		'keywords' => array('app','climate','cloud','cold','crystal','display','forecasting','frosty','frozen','home','ice','icon','indication','information','meteorology','nature','nest','outdoor','precipitation','report','season','snow','snowflake','snowy','status','symbol','temperature','thermostat','ui element','weather','weather condition','website','winter'),
 	),
 	'web' => array(
 		'label'    => 'Web',
 		'filePath' => 'web.svg',
+		'keywords' => array('advertising','banner','blocks','browser','campaign','cms','columns','content','dashboard','display','grid','internet','layout','marketing','page','panels','portal','preview','promotion','rounded-rectangle','screen','sidebar','site','split-screen','structure','template','web','webpage','website','window','wireframe','www'),
 	),
 	'web_stories' => array(
 		'label'    => 'Web Stories',
 		'filePath' => 'web_stories.svg',
+		'keywords' => array('column','communication','content','divide','feed','frames','google','images','logo','media','multiple panels','navigation','next','playback','previous','progress','reel','section','segment','separator','sequence','short video','slideshow','social media','stories','story','timeline','vertical video','video','view','watching','web','web stories'),
 	),
 	'web_traffic' => array(
 		'label'    => 'Web Traffic',
 		'filePath' => 'web_traffic.svg',
+		'keywords' => array('bandwidth','browser','browsing','click','clicks','communication','connection','connectivity','cursor','data flow','data traffic','data transfer','data usage','download','global','global network','information flow','internet','internet activity','internet traffic','network','network activity','network traffic','online activity','online presence','statistics','surfing','traffic','upload','web','web analytics','web traffic','website traffic','world','world network','world wide web'),
 	),
 	'weekend' => array(
 		'label'    => 'Weekend',
 		'filePath' => 'weekend.svg',
+		'keywords' => array('bag','baggage','baggage claim','briefcase','buckle','business trip','carry-on','chair','container','couch','furniture','handle','holiday','home','journey','leisure travel','living','lounge','luggage','overnight bag','packed','packing','packing list','rectangle','relax','room','storage','strap','suitcase','travel','travel bag','travel goods','travel plans','trip','vacation','vacation planning','weekend','weekender'),
 	),
 	'weight' => array(
 		'label'    => 'Weight',
 		'filePath' => 'weight.svg',
+		'keywords' => array('balance','barbell','body','dumbbell','exercise','fitness','gain','grams','gym','health','kg','lbs','lifting','loss','mass','measure','measurement','measuring','metric','muscle','pood','pounds','progress','scale','scales','sport','stones','strength','tonne','training','unit','weighing','weight','workout'),
 	),
 	'whatshot' => array(
 		'label'    => 'Whatshot',
 		'filePath' => 'whatshot.svg',
+		'keywords' => array('alert','alerts','arrow','blaze','burning','circle','dangerous','direction','energy','excitement','fiery','fire','flame','frames','hazard','heat','hot','ignition','important','inferno','intense','new','news','notification','passion','popular','round','significant','spicy','trending','updates','vital','warmth','warning','whatshot'),
 	),
 	'wheat' => array(
 		'label'    => 'Wheat',
 		'filePath' => 'wheat.svg',
+		'keywords' => array('agriculture','baking','bounty','branch','bread','carbs','cereal','crop','cultivation','ear of wheat','farm','farming','field','fitbit','flour','food','food item','gluten','grain','growth','harvest','healthy food','natural','nature','nutrition','organic','plant','produce','rural','spike','stalks','wheat'),
 	),
 	'where_to_vote' => array(
 		'label'    => 'Where to Vote',
 		'filePath' => 'where_to_vote.svg',
+		'keywords' => array('address','approve','ballot','campaign','candidate','check','citizen','civic','community','complete','democracy','destination','direction','directions','done','duty','election','elections','find','government','location','map','maps','mark','navigate','ok','participate','participation','pin','place','political','politics','poll','polling','precinct','register','registration','right','search','select','stop','tick','to','validate election','verified','vote','voting','where','yes'),
 	),
 	'widgets' => array(
 		'label'    => 'Widgets',
 		'filePath' => 'widgets.svg',
+		'keywords' => array('add','app','arrange','blocks','box','boxes','components','customize','dashboard','display','elements','grid','layout','menu','modules','mosaic','options','organize','panels','personalize','rearrange','rectangles','remove','sections','setting','settings','squares','ui','view','widgets'),
 	),
 	'wifi' => array(
 		'label'    => 'Wifi',
 		'filePath' => 'wifi.svg',
+		'keywords' => array('access point','antenna','bars','broadcast','communication','computer','connection','connectivity','data','device','hotspot','indicator','internet','network','online','phone','reception','scan','service','signal','status','strength','symbol','technology','waves','wifi','wireless'),
 	),
 	'window' => array(
 		'label'    => 'Window',
 		'filePath' => 'window.svg',
+		'keywords' => array('aperture','app','application','application window','basic shape','border','browser window','close','computer window','container','desktop','display','element','frame','glass','grid','home','house','interior','layer','layout','modal window','opening','outline','outside','pane','panel','pop-up','program','program window','rectangle','screen','shape','software','square','view','window'),
 	),
 	'wine_bar' => array(
 		'label'    => 'Wine Bar',
 		'filePath' => 'wine_bar.svg',
+		'keywords' => array('alcohol','alcohol consumption','bar','bar icon','beverage','cafe','celebration','cheers','cocktail','cup','dining','drink','drink icon','drinking','entertainment','establishment','glass','glass icon','leisure','liquor','nightlife','pub','restaurant','restaurant icon','toast','wine','wine bar','wineglass','wineglass icon'),
 	),
 	'woman' => array(
 		'label'    => 'Woman',
 		'filePath' => 'woman.svg',
+		'keywords' => array('account','avatar','character','circle','contact','female','female avatar','female identity','female person','female profile','female user','feminine','figure','gender','girl','head','human','identity','individual','lady','member','people','person','portrait','profile','shoulders','silhouette','social','symbol','user','woman','woman\'s','womanly','women'),
 	),
 	'work' => array(
 		'label'    => 'Work',
 		'filePath' => 'work.svg',
+		'keywords' => array('achievement','bag','baggage','briefcase','business','career','case','commerce','corporate','deal','document','duty','economy','employee','employer','employment','executive','financial','folder','job','manager','occupation','office','portfolio','professional','projects','responsibility','success','suitcase','tasks','transaction','work'),
 	),
 	'workspace_premium' => array(
 		'label'    => 'Workspace Premium',
 		'filePath' => 'workspace_premium.svg',
+		'keywords' => array('achievement','approval','authentic','authority','award','badge','certification','circle','degree','ecommerce','emblem','excellence','geometric','guarantee','honor','mark','medal','medallion','official','permit','points','premium','quality','recognition','reward','ribbon','seal','shape','stamp','star','status','symbol','verification','verified','winner','workspace'),
 	),
 	'workspaces' => array(
 		'label'    => 'Workspaces',
 		'filePath' => 'workspaces.svg',
+		'keywords' => array('application','arrangement','circles','collaboration','computer','dashboard','desktop','display','documents','dot','files','filled','grid','group','interface','layers','layout','management','multiple','organization','outline','overview','panels','perspective','productivity','projects','screens','software','space','stacking','tabs','team','view','windows','work','workspaces'),
 	),
 	'yakitori' => array(
 		'label'    => 'Yakitori',
 		'filePath' => 'yakitori.svg',
+		'keywords' => array('asian food','barbecue','cooking','cuisine','delicious','dining','dinner','eating','food','food icon','grill','grilled beef','grilled chicken','grilled meat','grilled vegetables','japan','japanese','japanese food','kebab','kushiyaki','lunch','meal','meat on a stick','menu','pointed','restaurant','savory','sharp','skewer','snack','stick','street food','three pieces','traditional','yakitori'),
 	),
 	'zoom_in' => array(
 		'label'    => 'Zoom in',
 		'filePath' => 'zoom_in.svg',
+		'keywords' => array('action','add','big','bigger','button','circle','command','control','cross','detail','enlarge','find','function','glass','grow','in','increase','input','interface tool','lens','line','look','magnifier','magnify','magnifying','magnifying glass','plus','positive','scale','search','see','size','tool','ui tool','view','zoom','zoom in'),
 	),
 );

@@ -13,7 +13,7 @@ defined( 'ABSPATH' ) || exit;
  * @return bool True if the notice should be shown, false otherwise.
  */
 function twentig_should_show_theme_notice() {
-	if ( get_template() === 'twentig-one' ) {
+	if ( in_array( get_template(), array( 'twentig-one', 'ipsum' ), true ) ) {
 		return false;
 	}
 
@@ -210,7 +210,7 @@ add_action( 'wp_ajax_twentig_dismiss_theme_link_notice', 'twentig_dismiss_theme_
 /**
  * Determines whether the donation notice is due for the current user.
  *
- * Starts a one-time, three-day delay on the first eligible admin visit after
+ * Starts a one-time, seven-day delay on the first eligible admin visit after
  * the theme recommendation is resolved. Theme switches retain this date.
  *
  * @return bool True if the donation notice should be shown, false otherwise.
@@ -247,12 +247,12 @@ function twentig_should_show_donation_notice() {
 	}
 
 	// Resolution is independent of the theme notice's screen and capability checks.
-	if ( get_template() !== 'twentig-one' && ! get_user_meta( $user_id, '_twentig_theme_notice', true ) ) {
+	if ( ! in_array( get_template(), array( 'twentig-one', 'ipsum' ), true ) && ! get_user_meta( $user_id, '_twentig_theme_notice', true ) ) {
 		return false;
 	}
 
 	if ( ! metadata_exists( 'user', $user_id, '_twentig_donation_notice_eligible_at' ) ) {
-		add_user_meta( $user_id, '_twentig_donation_notice_eligible_at', time() + 3 * DAY_IN_SECONDS, true );
+		add_user_meta( $user_id, '_twentig_donation_notice_eligible_at', time() + 7 * DAY_IN_SECONDS, true );
 		return false;
 	}
 

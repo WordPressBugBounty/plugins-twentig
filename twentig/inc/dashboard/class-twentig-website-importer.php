@@ -32,6 +32,7 @@ class TwentigWebsiteImporter {
 				'callback'            => array( $this, 'import_starter_site_callback' ),
 				'permission_callback' => function () {
 					return current_user_can( 'import' )
+						&& current_user_can( 'manage_options' )
 						&& current_user_can( 'delete_posts' )
 						&& current_user_can( 'edit_theme_options' );
 				},
@@ -58,6 +59,7 @@ class TwentigWebsiteImporter {
 				'callback'            => array( $this, 'upload_starter_file_callback' ),
 				'permission_callback' => function () {
 					return current_user_can( 'import' )
+						&& current_user_can( 'manage_options' )
 						&& current_user_can( 'delete_posts' )
 						&& current_user_can( 'edit_theme_options' );
 				},
@@ -380,6 +382,7 @@ class TwentigWebsiteImporter {
 		add_action( 'import_start', array( $this, 'delete_custom_files' ) );
 		add_action( 'wp_import_insert_post', array( $this, 'match_post_id' ), 10, 4 );
 		add_filter( 'wp_import_existing_post', array( $this, 'import_existing_post' ), 10, 2 );
+		add_filter( 'wp_import_post_data_raw', array( $this, 'import_post_data_raw' ) );
 		add_filter( 'wp_import_post_data_processed', array( $this, 'import_post_data_processed' ), 10, 2 );
 		add_filter( 'wp_import_term_meta', array( $this, 'add_starter_term_meta' ), 10, 3 );
 
@@ -394,7 +397,7 @@ class TwentigWebsiteImporter {
 			$this->importer->import(
 				$file,
 				array(
-					'rewrite_urls' => current_theme_supports( 'twentig-theme' ),
+					'rewrite_urls' => current_theme_supports( 'twentig-theme' ) || 'ipsum' === get_template(),
 				)
 			);
 		} finally {
@@ -445,6 +448,7 @@ class TwentigWebsiteImporter {
 		remove_action( 'import_start', array( $this, 'delete_custom_files' ) );
 		remove_action( 'wp_import_insert_post', array( $this, 'match_post_id' ), 10 );
 		remove_filter( 'wp_import_existing_post', array( $this, 'import_existing_post' ), 10 );
+		remove_filter( 'wp_import_post_data_raw', array( $this, 'import_post_data_raw' ) );
 		remove_filter( 'wp_import_post_data_processed', array( $this, 'import_post_data_processed' ), 10 );
 		remove_filter( 'wp_import_term_meta', array( $this, 'add_starter_term_meta' ), 10 );
 	}
@@ -585,12 +589,64 @@ class TwentigWebsiteImporter {
 			'about'     => array(
 				'title' => __( 'About', 'twentig' ),
 			),
+			'gallery'   => array(
+				'title' => __( 'Gallery', 'default' ),
+			),
 			'contact'   => array(
 				'title' => __( 'Contact', 'twentig' ),
 			),
 		);
 
 		return apply_filters( 'twentig_page_types', $page_types );
+	}
+
+	/**
+	 * Expands starter placeholders before WordPress rewrites relative URLs.
+	 *
+	 * @param array $post Raw post data.
+	 * @return array Modified post data.
+	 */
+	public function import_post_data_raw( $post ) {
+		if ( in_array( $post['post_type'], array( 'page', 'wp_template', 'wp_template_part', 'wp_navigation' ), true ) ) {
+			$post['post_content'] = str_replace(
+				array( 'SITE_URL', 'THEME_URL' ),
+				array( get_site_url(), get_template_directory_uri() ),
+				$post['post_content']
+			);
+		}
+		return $post;
+	}
+
+	/**
+	 * Updates bare links to translated pages in HTML and block attributes.
+	 *
+	 * @param string $content    Imported block markup.
+	 * @param array  $page_types Starter page types and their translated titles.
+	 * @return string Updated block markup.
+	 */
+	private function translate_page_links( $content, $page_types ) {
+		$site_url         = trailingslashit( get_site_url() );
+		$escaped_site_url = str_replace( '/', '\\/', $site_url );
+		$links            = array();
+		foreach ( $page_types as $slug => $page_type ) {
+			$translated_slug = sanitize_title( $page_type['title'] );
+			if ( $slug !== $translated_slug ) {
+				$links[ $site_url . $slug ]         = $site_url . $translated_slug;
+				$links[ $escaped_site_url . $slug ] = $escaped_site_url . $translated_slug;
+			}
+		}
+		if ( ! $links ) {
+			return $content;
+		}
+
+		// Match the URL up to its optional trailing slash and closing quote.
+		return preg_replace_callback(
+			'~((?:\s+(?i:href)\s*=\s*|"url"\s*:\s*)(["\']))([^"\'?#]+?)(?=(?:/|\\\\/)?\2)~',
+			static function ( $matches ) use ( $links ) {
+				return $matches[1] . ( $links[ $matches[3] ] ?? $matches[3] );
+			},
+			$content
+		) ?? $content;
 	}
 
 	/**
@@ -602,12 +658,12 @@ class TwentigWebsiteImporter {
 	 */
 	public function import_post_data_processed( $postdata, $post ) {
 		if ( in_array( $postdata['post_type'], array( 'page', 'wp_template', 'wp_template_part', 'wp_navigation' ), true ) ) {
-			$postdata['post_content'] = str_replace( 'SITE_URL', get_site_url(), $postdata['post_content'] );
-			$postdata['post_content'] = str_replace( 'THEME_URL', get_template_directory_uri(), $postdata['post_content'] );
 			$postdata['post_content'] = str_replace( 'HASHURL:', '', $postdata['post_content'] );
 
+			$page_types               = $this->get_page_types();
+			$postdata['post_content'] = $this->translate_page_links( $postdata['post_content'], $page_types );
+
 			if ( 'page' === $postdata['post_type'] ) {
-				$page_types = $this->get_page_types();
 				if ( isset( $page_types[ $postdata['post_name'] ] ) ) {
 					$postdata['post_title'] = $page_types[ $postdata['post_name'] ]['title'];
 					$postdata['post_name']  = sanitize_title( $page_types[ $postdata['post_name'] ]['title'] );

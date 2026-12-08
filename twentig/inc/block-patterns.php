@@ -194,6 +194,59 @@ function twentig_register_block_pattern( $pattern_name, $pattern_properties ) {
 function twentig_replace_theme_patterns_strings( $content, $theme ) {
 
 	switch ( $theme ) {
+		case 'ipsum':
+			$colors = array(
+				'base-2'     => 'accent-5',
+				'contrast-2' => 'accent-3',
+				'secondary'  => 'contrast',
+				'tertiary'   => 'accent-6',
+			);
+
+			$font_sizes = array(
+				'x-small'   => 'small',
+				'normal'    => 'medium',
+				'medium'    => 'large',
+				'3-x-large' => 'xx-large',
+				'4-x-large' => 'xx-large',
+				'5-x-large' => 'xx-large',
+			);
+
+			$spacing_sizes = array(
+				'65'           => '70',
+				'55'           => '60',
+				'45'           => '50',
+				'40'           => '50',
+				'35'           => '50',
+				'30'           => '40',
+				'25'           => '40',
+				'20'           => '40',
+				'15'           => '30',
+				'10'           => '20',
+				'5'            => '4px',
+				'site-padding' => '40',
+			);
+
+			$content = str_replace( '"customIconBackgroundColor":"contrast-2"', '"iconBackgroundColor":"contrast-2"', $content );
+			$content = twentig_replace_pattern_color_values( $colors, $content, true );
+			$content = twentig_replace_pattern_font_size_values( $font_sizes, $content );
+
+			// Let H3 headings with the Large preset inherit Ipsum's default.
+			$content = preg_replace_callback(
+				'#<!-- wp:heading \{[^>]*,"fontSize":"large"[^>]*\} -->\s*<h3\b[^>]*>#',
+				static fn ( $match ) => strtr(
+					$match[0],
+					array(
+						',"fontSize":"large"'          => '',
+						' class="has-large-font-size"' => '',
+						' has-large-font-size'         => '',
+						'has-large-font-size '         => '',
+					)
+				),
+				$content
+			) ?? $content;
+			$content = twentig_replace_pattern_spacing_size_values( $spacing_sizes, $content );
+
+			break;
 		case 'twentytwentyfive':
 
 			$colors = array(
@@ -279,18 +332,33 @@ function twentig_replace_theme_patterns_strings( $content, $theme ) {
 /**
  * Replaces color preset values.
  */
-function twentig_replace_pattern_color_values( $colors, $content ) {
-	foreach ( $colors as $old_color => $new_color ) {
-		$content = str_replace( "\"textColor\":\"$old_color\"", "\"textColor\":\"$new_color\"", $content );
-		$content = str_replace( "\"backgroundColor\":\"$old_color\"", "\"backgroundColor\":\"$new_color\"", $content );
-		$content = str_replace( "\"borderColor\":\"$old_color\"", "\"borderColor\":\"$new_color\"", $content );
-		$content = str_replace( "\"iconColor\":\"$old_color\"", "\"iconColor\":\"$new_color\"", $content );
-		$content = str_replace( "\"iconColorValue\":\"var(--wp--preset--color--$old_color)\"", "\"iconColorValue\":\"var(--wp--preset--color--$new_color)\"", $content );
-		$content = str_replace( "has-$old_color-color", "has-$new_color-color", $content );
-		$content = str_replace( "has-$old_color-background-color", "has-$new_color-background-color", $content );
-		$content = str_replace( "has-$old_color-border-color", "has-$new_color-border-color", $content );
+function twentig_replace_pattern_color_values( $colors, $content, $include_style_presets = false ) {
+	$attributes = array( 'textColor', 'backgroundColor', 'borderColor', 'iconColor' );
+	if ( $include_style_presets ) {
+		$attributes = array_merge( $attributes, array( 'iconBackgroundColor', 'overlayBackgroundColor', 'overlayTextColor' ) );
 	}
-	return $content;	
+
+	$replacements = array();
+	foreach ( $colors as $old_color => $new_color ) {
+		foreach ( $attributes as $attribute ) {
+			$replacements[ "\"$attribute\":\"$old_color\"" ] = "\"$attribute\":\"$new_color\"";
+		}
+
+		foreach ( array( 'color', 'background-color', 'border-color' ) as $class_suffix ) {
+			$replacements[ "has-$old_color-$class_suffix" ] = "has-$new_color-$class_suffix";
+		}
+
+		$old_variable = "var(--wp--preset--color--$old_color)";
+		$new_variable = "var(--wp--preset--color--$new_color)";
+		if ( $include_style_presets ) {
+			$replacements[ "\"var:preset|color|$old_color\"" ] = "\"var:preset|color|$new_color\"";
+			$replacements[ $old_variable ] = $new_variable;
+		} else {
+			$replacements[ "\"iconColorValue\":\"$old_variable\"" ] = "\"iconColorValue\":\"$new_variable\"";
+		}
+	}
+
+	return strtr( $content, $replacements );
 }
 
 /**
@@ -312,24 +380,17 @@ function twentig_replace_pattern_font_size_values( $font_sizes, $content ) {
  * Replaces spacing preset values.
  */
 function twentig_replace_pattern_spacing_size_values( $spacing_sizes, $content ) {
-
+	$replacements = array();
 	foreach ( $spacing_sizes as $old_size => $new_value ) {
-		if ( str_contains( $new_value, 'px' ) ) {
-			$content = str_replace( "\"var:preset|spacing|$old_size\"", "\"$new_value\"", $content ); 
-			$content = str_replace( "var(--wp--preset--spacing--$old_size)", $new_value, $content );
-		} else {
-			$content = str_replace( "\"var:preset|spacing|$old_size\"", "\"var:preset|spacing|TEMP_$new_value\"", $content );
-			$content = str_replace( "var(--wp--preset--spacing--$old_size)", "var(--wp--preset--spacing--TEMP_$new_value)", $content );
-		}
-	}			
-	foreach ( $spacing_sizes as $old_size => $new_value ) {
-		if ( ! str_contains( $new_value, 'px' ) ) {
-			$content = str_replace( "\"var:preset|spacing|TEMP_$new_value\"", "\"var:preset|spacing|$new_value\"", $content );
-			$content = str_replace( "var(--wp--preset--spacing--TEMP_$new_value)", "var(--wp--preset--spacing--$new_value)", $content );
-		}
-	}	
+		// Numeric values in the mapping are preset slugs. Other values are CSS lengths or keywords.
+		$preset_value = is_numeric( $new_value ) ? "var:preset|spacing|$new_value" : $new_value;
+		$css_value    = is_numeric( $new_value ) ? "var(--wp--preset--spacing--$new_value)" : $new_value;
 
-	return $content;
+		$replacements[ "\"var:preset|spacing|$old_size\"" ] = "\"$preset_value\"";
+		$replacements[ "var(--wp--preset--spacing--$old_size)" ] = $css_value;
+	}
+
+	return strtr( $content, $replacements );
 }
 
 /**

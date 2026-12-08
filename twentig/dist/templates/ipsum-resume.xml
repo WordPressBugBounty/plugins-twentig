@@ -1,0 +1,1138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/" version="2.0">
+	<channel>
+		<title>Adrian Vita</title>
+		<link>https:</link>
+		<description></description>
+		<language>en-US</language>
+		<wp:wxr_version>1.2</wp:wxr_version>
+		<wp:base_site_url>https://demo.twentig.com/ipsum-resume</wp:base_site_url>
+		<wp:base_blog_url>https://demo.twentig.com/ipsum-resume</wp:base_blog_url>
+		<wp:min_wordpress_version>7.2</wp:min_wordpress_version>
+		<wp:min_twentig_version>2.1</wp:min_twentig_version>
+		<wp:theme>ipsum</wp:theme>
+		<wp:options><![CDATA[{
+			"front_page": "About",
+			"blog_page": "Blog",
+			"posts_per_page": 12,
+			"presets": {
+				"default": {
+					"color_palette": "Evening",
+					"logo_width": 80
+				}
+			}
+		}]]></wp:options>
+
+		<wp:author>
+			<wp:author_id>1</wp:author_id>
+			<wp:author_login><![CDATA[admin]]></wp:author_login>
+			<wp:author_email><![CDATA[contact@example.com]]></wp:author_email>
+			<wp:author_display_name><![CDATA[admin]]></wp:author_display_name>
+			<wp:author_first_name></wp:author_first_name>
+			<wp:author_last_name></wp:author_last_name>
+		</wp:author>
+
+		<item>
+			<title><![CDATA[About]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/?page_id=2</guid>
+			<content:encoded><![CDATA[<!-- wp:group {"align":"full","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull"><!-- wp:heading {"level":1,"className":"screen-reader-text"} -->
+<h1 class="wp-block-heading screen-reader-text">About</h1>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"0","top":"0"}}},"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size" style="margin-top:0;margin-bottom:0">Biography</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I’m a research scientist based in San Francisco. Over the past fifteen years, I’ve worked across academic and industrial research. My work explores how matter behaves at small scales and how these insights can inform the development of new materials and technologies.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I’ve always been drawn to questions that don’t have straightforward answers. I enjoy making unexpected connections, challenging assumptions, and discovering something remarkable in the seemingly ordinary things we encounter every day but rarely stop to examine.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--60)"><!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Work experience</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:paragraph -->
+<p>2022 — Now</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"blockGap":"4px"}}} -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p>Senior Research Scientist at Alder Research</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">San Francisco, CA</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:paragraph -->
+<p>2016 — 2022</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"blockGap":"4px"}}} -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p>Research Scientist at Meridian Materials</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Boston, MA</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"lightbox","aspectRatio":"4/3","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|30"},"margin":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|20"}}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"90px"}} -->
+<figure class="wp-block-gallery has-nested-images" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:var(--wp--preset--spacing--20)"><!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="THEME_URL/assets/images/ipsum-monobloc-front.webp" alt="" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="THEME_URL/assets/images/ipsum-monobloc.webp" alt="" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="THEME_URL/assets/images/ipsum-monobloc-back.webp" alt="" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<!-- /wp:image --></figure>
+<!-- /wp:gallery --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:paragraph -->
+<p>2014 — 2016</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"blockGap":"4px"}}} -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p>Postdoctoral Researcher at MIT</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Cambridge, MA</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:paragraph -->
+<p>2011 — 2014</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"blockGap":"4px"}}} -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p>Graduate Research Assistant at Cornell University</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Ithaca, NY</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--60)"><!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Education</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:paragraph -->
+<p>2009 — 2014</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"blockGap":"4px"}}} -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p>PhD in Materials Science at Cornell University</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Ithaca, NY</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"4px"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:paragraph -->
+<p>2005 — 2009</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"blockGap":"4px"}}} -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p>Bachelor’s in Physics at the University of Michigan</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Ann Arbor, MI</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--60)"><!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Latest</h2>
+<!-- /wp:heading -->
+
+<!-- wp:query {"query":{"perPage":4,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false,"taxQuery":null,"parents":[],"excludeCurrent":null},"metadata":{"categories":["posts"],"name":"Archive Minimal"},"layout":{"type":"default"}} -->
+<div class="wp-block-query"><!-- wp:post-template {"layout":{"type":"default"}} -->
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:post-date {"format":"n/j/Y","metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"style":{"typography":{"fontStyle":"normal","fontWeight":"400","lineHeight":"1.2"}},"fontSize":"medium"} /--></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontStyle":"normal","fontWeight":"400"}},"fontSize":"medium"} /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+<!-- /wp:post-template --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--60);margin-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Recommendations</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}},"border":{"radius":{"topLeft":"10px","topRight":"10px","bottomLeft":"10px","bottomRight":"10px"}}},"backgroundColor":"accent-5","layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-accent-5-background-color has-background" style="border-top-left-radius:10px;border-top-right-radius:10px;border-bottom-left-radius:10px;border-bottom-right-radius:10px;padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)"><!-- wp:image {"width":"80px","aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large is-resized"><img src="THEME_URL/assets/images/ipsum-avatar-iris.webp" alt="" style="aspect-ratio:1;object-fit:cover;width:80px;height:auto"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:quote {"className":"is-style-plain","style":{"typography":{"fontStyle":"normal","fontWeight":"400"},"spacing":{"blockGap":"var:preset|spacing|40"}}} -->
+<blockquote class="wp-block-quote is-style-plain" style="font-style:normal;font-weight:400"><!-- wp:paragraph -->
+<p>Adrian has a knack for noticing things others miss. When a result doesn’t make sense, he stays with it until he fully understands why.</p>
+<!-- /wp:paragraph --><cite>Claire Bennett, Professor of Physics at MIT</cite></blockquote>
+<!-- /wp:quote --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}},"border":{"radius":{"topLeft":"10px","topRight":"10px","bottomLeft":"10px","bottomRight":"10px"}}},"backgroundColor":"accent-5","layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-accent-5-background-color has-background" style="border-top-left-radius:10px;border-top-right-radius:10px;border-bottom-left-radius:10px;border-bottom-right-radius:10px;padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)"><!-- wp:image {"width":"80px","aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large is-resized"><img src="THEME_URL/assets/images/ipsum-avatar-cora.webp" alt="" style="aspect-ratio:1;object-fit:cover;width:80px;height:auto"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:quote {"className":"is-style-plain","style":{"typography":{"fontStyle":"normal","fontWeight":"400"},"spacing":{"blockGap":"var:preset|spacing|40"}}} -->
+<blockquote class="wp-block-quote is-style-plain" style="font-style:normal;font-weight:400"><!-- wp:paragraph -->
+<p>Adrian was great at bringing our research and engineering teams together. He helped turn promising ideas into practical experiments.</p>
+<!-- /wp:paragraph --><cite>Maya Ellis, Research Lead at Meridian Materials</cite></blockquote>
+<!-- /wp:quote --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--60)"><!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Contact</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:paragraph -->
+<p>Instagram</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph {"className":"tw-link-hover-underline"} -->
+<p class="tw-link-hover-underline"><a href="HASHURL:#">@username ↗</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:paragraph -->
+<p>LinkedIn</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph {"className":"tw-link-hover-underline"} -->
+<p class="tw-link-hover-underline"><a href="HASHURL:#">Adrian Vita ↗</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"130px"} -->
+<div class="wp-block-column" style="flex-basis:130px"><!-- wp:paragraph -->
+<p>Email</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph {"className":"tw-link-hover-underline"} -->
+<p class="tw-link-hover-underline"><a href="mailto:adrian@example.com">adrian@example.com ↗</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>2</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 19:42:21]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 19:42:21]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[about]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[page]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+				<wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Blog]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/?page_id=6</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>6</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 19:45:21]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 19:45:21]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[blog]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[page]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+		</item>
+
+		<item>
+			<title><![CDATA[Custom Styles]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/wp-global-styles-ipsum/</guid>
+			<content:encoded><![CDATA[{"styles":{"css":"@media (prefers-reduced-motion: no-preference) {\n    html {\n        scroll-behavior: smooth;\n    }\n}"},"isGlobalStylesUserThemeJSON":true,"version":3}]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>7</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 19:45:11]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 19:45:11]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[wp-global-styles-ipsum]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+		</item>
+
+		<item>
+			<title><![CDATA[Gallery]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/?page_id=9</guid>
+			<content:encoded><![CDATA[<!-- wp:gallery {"linkTo":"lightbox","aspectRatio":"1","layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"150px"}} -->
+<figure class="wp-block-gallery has-nested-images"><!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="THEME_URL/assets/images/ipsum-facade.webp" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="THEME_URL/assets/images/ipsum-pendant-lamp.webp" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1776404908934-aaa6168a463b?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1768300835487-f4711bf749de?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="THEME_URL/assets/images/ipsum-cover-pictures.webp" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="THEME_URL/assets/images/ipsum-polygons.webp" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="THEME_URL/assets/images/ipsum-cover-essays.webp" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1545285446-ff15b9e9b9b9?q=80&amp;w=1200&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1668455199701-284281127a87?q=80&amp;w=1580&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1756232684964-09e6bee67c30?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1794645698982-821b324f7e91?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1589144669495-b5905b68ea9e?q=80&amp;w=675&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1791125003593-239f31a697af?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1787286276174-8883aa2d0910?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1615209853186-e4bd66602508?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1669813013330-368313fa333f?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1709108254795-40d910d825d1?q=80&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"lightbox":{"enabled":true},"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1782240930962-fed13d7f53a9?q=80&amp;w=1200&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=NHwxMjA3fDA%3D" alt="" style="aspect-ratio:1;object-fit:cover"/></figure>
+<!-- /wp:image --></figure>
+<!-- /wp:gallery -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>9</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 19:45:33]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 19:45:33]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[gallery]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[page]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+				<wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Navigation]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/navigation/</guid>
+			<content:encoded><![CDATA[<!-- wp:home-link {"label":"About"} /-->
+
+<!-- wp:navigation-link {"label":"Blog","type":"page","id":6,"url":"https://demo.twentig.com/ipsum-resume/blog/","kind":"post-type","metadata":{"bindings":{"url":{"source":"core/post-data","args":{"field":"link"}}}}} /-->
+
+<!-- wp:navigation-link {"label":"Gallery","type":"page","id":9,"url":"https://demo.twentig.com/ipsum-resume/gallery/","kind":"post-type","metadata":{"bindings":{"url":{"source":"core/post-data","args":{"field":"link"}}}}} /-->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>11</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 19:46:14]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 19:46:14]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[navigation]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_navigation]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+		</item>
+
+		<item>
+			<title><![CDATA[Index]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/index/</guid>
+			<content:encoded><![CDATA[<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","metadata":{"name":"Body"},"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:0;margin-bottom:0"><!-- wp:heading {"level":1,"metadata":{"name":"Posts Heading"},"className":"screen-reader-text"} -->
+<h1 class="wp-block-heading screen-reader-text">Posts</h1>
+<!-- /wp:heading -->
+
+<!-- wp:query {"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"excludeCurrent":null},"metadata":{"categories":["posts"],"name":"Archive Columns"},"layout":{"type":"default"}} -->
+<div class="wp-block-query"><!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"layout":{"type":"constrained"},"twStretchedLink":true} -->
+<div class="wp-block-group tw-stretched-link"><!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|40"}}}} -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:post-featured-image {"aspectRatio":"4/3","sizeSlug":"large"} /--></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
+<div class="wp-block-column"><!-- wp:post-title {"isLink":true,"fontSize":"large"} /-->
+
+<!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>No posts have been published in this section yet.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+
+<!-- wp:query-pagination {"paginationArrow":"arrow","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"layout":{"type":"flex","justifyContent":"space-between"}} -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->
+
+<!-- wp:template-part {"slug":"search-bar","className":"is-style-sticky-bottom"} /-->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>19</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:00:52]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:00:52]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[index]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[All Archives]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/archive/</guid>
+			<content:encoded><![CDATA[<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","metadata":{"name":"Body"},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group"><!-- wp:group {"metadata":{"name":"Section Title"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:query-title {"type":"archive","showPrefix":false,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|60"}}},"fontSize":"xx-large"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"excludeCurrent":null},"metadata":{"categories":["posts"],"name":"Archive Columns"},"layout":{"type":"default"}} -->
+<div class="wp-block-query"><!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"layout":{"type":"constrained"},"twStretchedLink":true} -->
+<div class="wp-block-group tw-stretched-link"><!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|40"}}}} -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:post-featured-image {"aspectRatio":"4/3","sizeSlug":"large"} /--></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
+<div class="wp-block-column"><!-- wp:post-title {"isLink":true,"fontSize":"large"} /-->
+
+<!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>No posts have been published in this section yet.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+
+<!-- wp:query-pagination {"paginationArrow":"arrow","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"layout":{"type":"flex","justifyContent":"space-between"}} -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->
+
+<!-- wp:template-part {"slug":"search-bar","className":"is-style-sticky-bottom"} /-->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>20</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:03:42]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:03:42]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[archive]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Single Posts]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/single/</guid>
+			<content:encoded><![CDATA[<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","metadata":{"name":"Body"},"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:0;margin-bottom:0"><!-- wp:group {"metadata":{"name":"Post Title"},"style":{"spacing":{"blockGap":"var:preset|spacing|30","margin":{"bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="margin-bottom:var(--wp--preset--spacing--50)"><!-- wp:post-title {"level":1} /-->
+
+<!-- wp:group {"metadata":{"name":"Date and Categories"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group"><!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}}} /-->
+
+<!-- wp:paragraph {"metadata":{"name":"·"},"style":{"typography":{"fontStyle":"normal","fontWeight":"600"}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="font-style:normal;font-weight:600"><span aria-hidden="true">·</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"category"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:post-featured-image {"aspectRatio":"3/2","sizeSlug":"large","style":{"spacing":{"margin":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}}} /-->
+
+<!-- wp:group {"metadata":{"name":"Post Content"},"align":"full","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull"><!-- wp:post-content {"align":"full","layout":{"type":"constrained"}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-terms {"term":"post_tag","separator":"  ","prefix":"Tags: ","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}}} /-->
+
+<!-- wp:pattern {"slug":"ipsum/hidden-comments"} /-->
+
+<!-- wp:pattern {"slug":"ipsum/hidden-keep-reading"} /--></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->
+
+<!-- wp:template-part {"slug":"search-bar","className":"is-style-sticky-bottom"} /-->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>21</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:04:26]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:04:26]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[single]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[What makes a still form feel like it could move]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/?p=22</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A bowl with a rim that dips on one side can look as though it’s leaning, even when its base sits flat on a shelf. From across the room, the dip is the first thing the eye picks up. Follow the rim a little farther and it rises again. A small change in height is enough to give the bowl a direction.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A brushstroke can do something similar. Where the brush first comes down, the ink gathers. Farther along, the bristles separate and leave thin streaks of paper showing through. The stroke has been dry for years, but the way the ink thins lets the eye follow the hand as it lifts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>With a sculpture, the sense of movement can come from how little of it seems to touch the ground. A broad curve narrows to a single point and the rest of the form appears to hang in the air. From one side it looks about to tip. Take a step around it and the same curve looks as though it has just swung back into place.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Walk past the shelf and the bowl seems to straighten. From the side, the high and low points of the rim come into view together, and the lean you saw from across the room becomes a shallow wave. A few steps are enough to see the same bowl make two different gestures.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>22</wp:post_id>
+			<wp:post_date><![CDATA[2026-10-15 16:07:39]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-10-15 16:07:39]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[what-makes-a-still-form-feel-like-it-could-move]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[23]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[ipsum-sculpture]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-sculpture.webp</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>23</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:08:15]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:08:15]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[ipsum-sculpture]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>22</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-sculpture.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/ipsum-sculpture.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[A room for doing very little]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/?p=25</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Between two galleries in a museum, there’s a room with a bench, a few chairs and a low table. The route through the exhibition goes straight past it. From the doorway, it can take a second to realize the room is there for anyone who wants to sit down.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A visitor takes the chair nearest the door and sets a bag between her feet. Across the room, a man folds his floor plan and puts it on the table. His companion is still in the previous gallery. When she appears in the doorway, he moves his bag off the chair beside him. They sit together for a while before either of them mentions what they’ve seen.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It’s easy to sit down without interrupting anyone. The chairs are far enough apart for a person to sit alone. Two of them are close enough for a quiet conversation. There’s somewhere to put a bag or a coat, and plenty of space to get past somebody’s feet.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>After a few minutes the pair get up and go back into the exhibition. The woman by the door stays. She’s looped the strap of her bag around one ankle and settled a little deeper into the chair.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>25</wp:post_id>
+			<wp:post_date><![CDATA[2026-10-24 16:08:27]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-10-24 16:08:27]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[a-room-for-doing-very-little]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[26]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[ipsum-metal-table]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-metal-table.webp</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>26</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:08:57]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:08:57]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[ipsum-metal-table]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>25</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-metal-table.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/ipsum-metal-table.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Beyond the frame]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/?p=28</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>In a photograph, a line that reaches the edge seems to carry on. A railing cut off halfway along still suggests another length of railing. A row of steps can imply a whole flight. The eye follows the rhythm far enough to imagine a few more steps beyond the last one it can see.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Where the cut falls matters. Crop the picture just after a turn and the line can feel complete. Cut it in the middle of a straight stretch and it seems to be going somewhere. Even a small shift in the frame can change how much space the eye imagines outside it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sometimes a photographer leaves the top of a staircase out of the picture. The steps still tell us which way is up, but the room they lead to is ours to imagine. The photograph can show the width of each tread and the angle of the wall with great precision while leaving the destination entirely open.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Look away from the photograph and it’s easy to remember the staircase as longer than it was on the page. The extra steps were never in the picture. We put them there as we looked.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>28</wp:post_id>
+			<wp:post_date><![CDATA[2026-10-29 16:09:24]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-10-29 16:09:24]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[beyond-the-frame]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[29]]></wp:meta_value>
+			</wp:postmeta>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+				<wp:meta_value><![CDATA[default]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[ipsum-staircase]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-staircase.webp</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>29</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:10:05]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:10:05]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[ipsum-staircase]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>28</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-staircase.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/ipsum-staircase.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[The first evening with the windows open]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/?p=31</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>The first evening warm enough to leave the windows open often comes in the middle of an ordinary week. Someone pushes a window up while dinner is cooking and leaves it there. By the time the plates are cleared, the kitchen has cooled and the sounds of the street have come upstairs.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Through closed glass, a bicycle going past is mostly a glimpse of a wheel. With the window open, there’s the ticking of the freewheel as the rider coasts to the corner. A dog’s tags jingle as it trots past. The front door of the building next door closes with a sound that carries farther than expected.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A few windows along, someone is shaking crumbs from a tablecloth. Farther down the street, two people have stopped to talk. The sound of a passing car covers their voices for a moment. When it’s gone, they’re still talking.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Later, the air coming in is cool enough to feel on bare ankles. A sweater goes on. The window stays open a little longer.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>31</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-06 16:10:32]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-06 16:10:32]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[the-first-evening-with-the-windows-open]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[32]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[ipsum-desk-fan]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-desk-fan.webp</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>32</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:11:09]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:11:09]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[ipsum-desk-fan]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>31</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-desk-fan.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/ipsum-desk-fan.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[What a small mark can hold]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/?p=34</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>On the cover of a book, a title can be pressed directly into the paper. Seen head-on, it can almost disappear. Tilt the cover and a shadow gathers along one edge of each stroke. A whole word comes into view.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The impression is made by pressing uninked type into the sheet. Every stroke has to survive as a shallow depression, including the fine ones that would be easy to print in ink. The thickness of the paper and the depth of the impression become part of how the type reads.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There’s an intimacy to a title made this way. On a table of books, it may be the one you lean in to read. Pick it up, and the movement that brings the title into focus also puts the paper in your hands. By the time you open the cover, you already know something about how the book was made.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Inside, the inked title page gives you the same words in an instant. Close the book and there they are again, quiet enough that you have to find them a second time.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>34</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-12 16:11:45]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-12 16:11:45]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[what-a-small-mark-can-hold]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[35]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[ipsum-capital]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-capital.webp</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>35</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:12:49]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:12:49]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[ipsum-capital]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>34</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-capital.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/ipsum-capital.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[What changes when the light moves across a surface]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/?p=37</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A narrow band of light lies across a curved surface. At one end it’s white and sharp enough to follow with the eye. Farther along, it widens into a wash of blue. The curve looks deepest where the two colors meet.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>As the light shifts, the white band slides down and gathers at the bend. Beyond it, a darker stripe comes into view. For a moment it looks like the edge of the surface. Then the stripe keeps moving, and the edge turns out to be somewhere else.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Some of the color comes from outside the frame. A patch of blue sky stretches along the curve until it takes up more space than the reflection of the window beside it. The window is easiest to recognize near the middle, where two bright lines briefly meet at a right angle.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Then the light moves a little farther. The right angle opens, the blue spreads, and the last bright line thins to a thread. It’s still possible to follow the curve for a while after the line has gone.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>37</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:13:43]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:13:43]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[what-changes-when-the-light-moves-across-a-surface]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[38]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[ipsum-monobloc-front]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-monobloc-front.webp</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>38</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 16:13:34]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 16:13:34]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[ipsum-monobloc-front]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>37</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-resume/wp-content/uploads/sites/41/2026/11/ipsum-monobloc-front.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/ipsum-monobloc-front.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Header]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/header/</guid>
+			<content:encoded><![CDATA[<!-- wp:group {"metadata":{"name":"Hero Colophon"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:group {"metadata":{"name":"Colophon Card"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"},"border":{"radius":{"topLeft":"10px","topRight":"10px","bottomLeft":"10px","bottomRight":"10px"}}},"backgroundColor":"accent-5","layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group has-accent-5-background-color has-background" style="border-top-left-radius:10px;border-top-right-radius:10px;border-bottom-left-radius:10px;border-bottom-right-radius:10px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:site-logo {"width":80,"shouldSyncIcon":true,"className":"is-style-rounded"} /-->
+<!-- wp:group {"metadata":{"name":"Colophon Text"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"},"layout":{"selfStretch":"fill","flexSize":null}},"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:site-title {"level":0,"className":"tw-link-hover-underline","fontSize":"x-large"} /-->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|40"}}}} -->
+<p style="margin-bottom:var(--wp--preset--spacing--40)">Research scientist in San Francisco</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:navigation {"ref":11,"overlayMenu":"never","overlay":"navigation-overlay","icon":"menu","overlayBackgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|30"},"typography":{"fontStyle":"normal","fontWeight":"600"}},"fontSize":"small","ariaLabel":"Primary","twHoverStyle":"border"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>13</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 00:10:08]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 00:10:08]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[header]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template_part]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_template_part_area" nicename="header"><![CDATA[header]]></category>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Footer]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/footer/</guid>
+			<content:encoded><![CDATA[<!-- wp:group {"metadata":{"name":"Footer"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"top","justifyContent":"space-between"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">© 2026 Vita.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"metadata":{"name":"Back to Top"},"fontSize":"small"} -->
+<p class="has-small-font-size"><a href="HASHURL:#top">Back to top<span aria-hidden="true"> ↑</span></a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>15</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 00:10:53]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 00:10:53]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[footer]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template_part]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_template_part_area" nicename="footer"><![CDATA[footer]]></category>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Search Bar]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-resume/search-bar/</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>16</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-28 00:11:14]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-28 00:11:14]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[search-bar]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template_part]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<category domain="wp_template_part_area" nicename="uncategorized"><![CDATA[uncategorized]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+	</channel>
+</rss>

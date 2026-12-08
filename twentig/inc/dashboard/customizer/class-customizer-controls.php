@@ -22,9 +22,32 @@ class Twentig_Customizer_Controls {
 		} else {
 			add_action( 'customize_register', array( $this, 'register_customizer_options' ) );
 		}
+		add_action( 'customize_register', array( $this, 'apply_customizer_visibility' ), PHP_INT_MAX );
 		add_action( 'customize_controls_enqueue_scripts', array( $this, 'enqueue_customizer_scripts' ) );
 		add_action( 'admin_menu', array( $this, 'remove_customize_menu' ), 999 );
 		add_action( 'admin_bar_menu', array( $this, 'remove_customize_from_admin_bar' ), 999 );
+	}
+
+	/**
+	 * Limits the Customizer to the sections allowed for the starter.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer object.
+	 */
+	public function apply_customizer_visibility( $wp_customize ) {
+		$config     = Twentig_Starter_Config::get();
+		$visibility = $config['customizer_visibility'] ?? array();
+
+		if ( ! is_array( $visibility ) || ! is_array( $visibility['sections'] ?? null ) ) {
+			return;
+		}
+
+		$visible_sections = $visibility['sections'];
+
+		foreach ( $wp_customize->sections() as $section_id => $section ) {
+			if ( ! in_array( $section_id, $visible_sections, true ) ) {
+				$section->active_callback = '__return_false';
+			}
+		}
 	}
 
 	/**
@@ -135,8 +158,6 @@ class Twentig_Customizer_Controls {
 
 		$wp_customize->get_section( 'title_tagline' )->priority = 2;
 
-		$wp_customize->get_setting( 'blogname' )->transport = 'postMessage';
-
 		$starter_type = Twentig_Starter_Config::get_type();
 
 		$wp_customize->add_section(
@@ -180,16 +201,6 @@ class Twentig_Customizer_Controls {
 					'section' => 'presets',
 					'choices' => $choices,
 				)
-			)
-		);
-
-		$wp_customize->selective_refresh->add_partial(
-			'blogname',
-			array(
-				'selector'        => '.wp-block-site-title',
-				'render_callback' => function() {
-					return get_bloginfo( 'name', 'display' );
-				},
 			)
 		);
 

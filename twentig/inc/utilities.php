@@ -13,7 +13,7 @@ defined( 'ABSPATH' ) || exit;
  * @return array Array of Twentig options with defaults applied.
  */
 function twentig_get_options() {
-	$default_themes   = array( 'twentytwentytwo', 'twentytwentythree', 'twentytwentyfour' );
+	$default_themes   = array( 'twentytwentytwo', 'twentytwentythree', 'twentytwentyfour', 'ipsum' );
 	$is_default_theme = in_array( get_template(), $default_themes, true ) ? 1 : 0;
 
 	$defaults = array(

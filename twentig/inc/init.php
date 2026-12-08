@@ -22,20 +22,21 @@ require TWENTIG_PATH . 'inc/twentig_portfolio.php';
  *
  * Conditionally includes files based on whether the active theme
  * is a block theme or classic theme, and includes theme-specific
- * compatibility layers for Twenty Twenty-series themes.
+ * compatibility layers for Ipsum and Twenty Twenty-series themes.
  */
 function twentig_theme_support_includes() {
 	$template = get_template();
 
 	if ( wp_is_block_theme() ) {
-		if ( ! str_starts_with( $template, 'twentytwenty' ) ) {
+		if ( ! str_starts_with( $template, 'twentytwenty' ) && 'ipsum' !== $template ) {
 			return;
 		}
-		
+
 		$file_path = TWENTIG_PATH . "inc/compat/{$template}.php";
 		if ( file_exists( $file_path ) ) {
 			require_once $file_path;
 		}
+
 		if ( in_array( $template, array( 'twentytwentyfour', 'twentytwentythree', 'twentytwentytwo' ), true ) ) {
 			require_once TWENTIG_PATH . 'inc/compat/blocks.php';
 			require_once TWENTIG_PATH . 'inc/compat/block-styles.php';
@@ -43,6 +44,7 @@ function twentig_theme_support_includes() {
 	} else {
 		require_once TWENTIG_PATH . 'inc/compat/blocks.php';
 		require_once TWENTIG_PATH . 'inc/compat/block-styles.php';
+
 		if ( 'twentytwentyone' === $template || 'twentytwenty' === $template ) {
 			require_once TWENTIG_PATH . "inc/classic/{$template}/{$template}.php";
 		}

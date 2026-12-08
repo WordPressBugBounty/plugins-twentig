@@ -1,0 +1,1760 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/" version="2.0">
+	<channel>
+		<title>Opera</title>
+		<link>https:</link>
+		<description></description>
+		<language>en-US</language>
+		<wp:wxr_version>1.2</wp:wxr_version>
+		<wp:base_site_url>https://demo.twentig.com/ipsum-business</wp:base_site_url>
+		<wp:base_blog_url>https://demo.twentig.com/ipsum-business</wp:base_blog_url>
+		<wp:min_wordpress_version>7.2</wp:min_wordpress_version>
+		<wp:min_twentig_version>2.1</wp:min_twentig_version>
+		<wp:theme>ipsum</wp:theme>
+		<wp:options><![CDATA[{
+			"front_page": "Home",
+			"blog_page": "Blog",
+			"posts_per_page": 12,
+			"presets": {
+				"default": {}
+			}
+		}]]></wp:options>
+
+		<wp:author>
+			<wp:author_id>1</wp:author_id>
+			<wp:author_login><![CDATA[admin]]></wp:author_login>
+			<wp:author_email><![CDATA[contact@example.com]]></wp:author_email>
+			<wp:author_display_name><![CDATA[admin]]></wp:author_display_name>
+			<wp:author_first_name></wp:author_first_name>
+			<wp:author_last_name></wp:author_last_name>
+		</wp:author>
+
+		<item>
+			<title><![CDATA[Home]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?page_id=2</guid>
+			<content:encoded><![CDATA[
+			<!-- wp:cover {"url":"https://images.unsplash.com/photo-1511376979163-f804dff7ad7b?q=80\u0026w=2400\u0026h=1000\u0026auto=format\u0026fit=crop\u0026ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D","dimRatio":50,"isUserOverlayColor":true,"minHeight":70,"minHeightUnit":"vh","sizeSlug":"large","align":"full","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignfull" style="min-height:70vh"><img class="wp-block-cover__image-background size-large" alt="" src="https://images.unsplash.com/photo-1511376979163-f804dff7ad7b?q=80&amp;w=2400&amp;h=1000&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:heading {"level":1,"style":{"typography":{"textAlign":"center"}}} -->
+<h1 class="wp-block-heading has-text-align-center">We take your business to the next level</h1>
+<!-- /wp:heading -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"twIcon":"arrow-alt-right"} -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://demo.twentig.com/ipsum-business/contact/">Get in touch</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div></div>
+<!-- /wp:cover -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"blockGap":"var:preset|spacing|70","padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"twStack":"md"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md"><!-- wp:column {"verticalAlignment":"center","layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading -->
+<h2 class="wp-block-heading">Expert guidance for lasting success</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We understand the journey of a small business. At Opera, we bring our deep experience in strategy, marketing, project management, and sales to help you navigate challenges and seize valuable opportunities.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"twIcon":"arrow-alt-right"} -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://demo.twentig.com/ipsum-business/services/">See our offerings</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"className":"tw-md-order-first"} -->
+<div class="wp-block-column tw-md-order-first"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1739989934321-fadbccc56265?q=80&amp;w=1800&amp;h=1440&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;fp-y=0.8" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"twStack":"md"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1621570168205-c93ccd501004?q=80&amp;w=1800&amp;h=1440&amp;fp-x=0&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading -->
+<h2 class="wp-block-heading">A team dedicated to achieving your vision</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We’re a small team with broad expertise. Each of us focuses on what we do best, and together we bring diverse skills, shared values, and a unified vision that truly shapes the way we work.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"twIcon":"arrow-alt-right"} -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://demo.twentig.com/ipsum-business/about/">Learn more about us</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"accent-5","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-accent-5-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"align":"wide","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} -->
+<h2 class="wp-block-heading alignwide" style="margin-bottom:var(--wp--preset--spacing--50)">Our impact</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|30"}}},"twStack":"md-2"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md-2"><!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}},"border":{"radius":{"topLeft":"5px","topRight":"5px","bottomLeft":"5px","bottomRight":"5px"}}},"backgroundColor":"base"} -->
+<div class="wp-block-column has-base-background-color has-background" style="border-top-left-radius:5px;border-top-right-radius:5px;border-bottom-left-radius:5px;border-bottom-right-radius:5px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.1","fontStyle":"normal","fontWeight":"500"}},"fontSize":"x-large"} -->
+<p class="has-x-large-font-size" style="font-style:normal;font-weight:500;line-height:1.1">75</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.4"}}} -->
+<p style="margin-top:var(--wp--preset--spacing--20);line-height:1.4">Clients</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}},"border":{"radius":{"topLeft":"5px","topRight":"5px","bottomLeft":"5px","bottomRight":"5px"}}},"backgroundColor":"base"} -->
+<div class="wp-block-column has-base-background-color has-background" style="border-top-left-radius:5px;border-top-right-radius:5px;border-bottom-left-radius:5px;border-bottom-right-radius:5px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.1","fontStyle":"normal","fontWeight":"500"}},"fontSize":"x-large"} -->
+<p class="has-x-large-font-size" style="font-style:normal;font-weight:500;line-height:1.1">500+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.4"}}} -->
+<p style="margin-top:var(--wp--preset--spacing--20);line-height:1.4">Goals achieved</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}},"border":{"radius":{"topLeft":"5px","topRight":"5px","bottomLeft":"5px","bottomRight":"5px"}}},"backgroundColor":"base"} -->
+<div class="wp-block-column has-base-background-color has-background" style="border-top-left-radius:5px;border-top-right-radius:5px;border-bottom-left-radius:5px;border-bottom-right-radius:5px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.1","fontStyle":"normal","fontWeight":"500"}},"fontSize":"x-large"} -->
+<p class="has-x-large-font-size" style="font-style:normal;font-weight:500;line-height:1.1">10k+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.4"}}} -->
+<p style="margin-top:var(--wp--preset--spacing--20);line-height:1.4">Hours of consulting</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}},"border":{"radius":{"topLeft":"5px","topRight":"5px","bottomLeft":"5px","bottomRight":"5px"}}},"backgroundColor":"base"} -->
+<div class="wp-block-column has-base-background-color has-background" style="border-top-left-radius:5px;border-top-right-radius:5px;border-bottom-left-radius:5px;border-bottom-right-radius:5px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.1","fontStyle":"normal","fontWeight":"500"}},"fontSize":"x-large"} -->
+<p class="has-x-large-font-size" style="font-style:normal;font-weight:500;line-height:1.1">98%</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.4"}}} -->
+<p style="margin-top:var(--wp--preset--spacing--20);line-height:1.4">Client satisfaction rate</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"twStack":"md"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md"><!-- wp:column {"className":"tw-md-order-first"} -->
+<div class="wp-block-column tw-md-order-first"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1731341711971-dc38777a69e0?q=80&amp;w=1800&amp;h=1440&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;fp-y=0.2" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:quote {"className":"is-style-plain","fontSize":"large"} -->
+<blockquote class="wp-block-quote is-style-plain has-large-font-size"><!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500","lineHeight":"1.3"}}} -->
+<p style="font-style:normal;font-weight:500;line-height:1.3">Working with Opera was a turning point for my company. Their insights were invaluable. Our growth since then has been amazing.</p>
+<!-- /wp:paragraph --><cite>David Wilmotte, Founder of Nordlys</cite></blockquote>
+<!-- /wp:quote --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"accent-5","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-accent-5-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"align":"wide","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50","top":"0"}}}} -->
+<h2 class="wp-block-heading alignwide" style="margin-top:0;margin-bottom:var(--wp--preset--spacing--50)">Latest articles</h2>
+<!-- /wp:heading -->
+
+<!-- wp:query {"query":{"perPage":3,"pages":0,"offset":"","postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false,"taxQuery":null,"parents":[],"format":[],"excludeCurrent":null},"align":"wide"} -->
+<div class="wp-block-query alignwide"><!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:group {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|30"}}},"twStretchedLink":true} -->
+<div class="wp-block-group tw-stretched-link" style="margin-bottom:var(--wp--preset--spacing--30)"><!-- wp:post-featured-image {"aspectRatio":"3/2","sizeSlug":"large"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true,"fontSize":"large"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:cover {"url":"https://images.unsplash.com/photo-1682687220198-88e9bdea9931?q=80\u0026w=1800\u0026h=800\u0026fp-y=.9\u0026auto=format\u0026fit=crop\u0026ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D","dimRatio":50,"isUserOverlayColor":true,"minHeight":520,"sizeSlug":"full","align":"wide","style":{"border":{"radius":{"topLeft":"5px","topRight":"5px","bottomLeft":"5px","bottomRight":"5px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignwide" style="border-top-left-radius:5px;border-top-right-radius:5px;border-bottom-left-radius:5px;border-bottom-right-radius:5px;min-height:520px"><img class="wp-block-cover__image-background size-full" alt="" src="https://images.unsplash.com/photo-1682687220198-88e9bdea9931?q=80&amp;w=1800&amp;h=800&amp;fp-y=.9&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:heading {"className":"tw-text-balance","style":{"typography":{"textAlign":"center"}}} -->
+<h2 class="wp-block-heading has-text-align-center tw-text-balance">Let's build a stronger future for your business</h2>
+<!-- /wp:heading -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"fontSize":"small","twIcon":"arrow-alt-right"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button" href="https://demo.twentig.com/ipsum-business/contact/">Get in touch</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div></div>
+<!-- /wp:cover --></div>
+<!-- /wp:group -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>2</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:15:18]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:15:18]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[home]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[page]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+				<wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Custom Styles]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/wp-global-styles-ipsum/</guid>
+			<content:encoded><![CDATA[{"styles":{"spacing":{"blockGap":"24px"},"blocks":{"core/navigation":{"css":"\u0026 .wp-block-navigation__submenu-container{border-color:var(--wp--preset--color--accent-6) !important;} \u0026 .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item{gap:0 !important;} \u0026 .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container{gap:0 !important;padding:0 !important;padding-inline-start:var(--wp--preset--spacing--30) !important;} \u0026 .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation-item__content{padding:0 !important;} \u0026.is-vertical .wp-block-navigation-item{gap:0 !important;} \u0026.is-vertical .wp-block-navigation__submenu-container{gap:0 !important;padding:0 !important;padding-inline-start:var(--wp--preset--spacing--30) !important;} \u0026.is-vertical .wp-block-navigation__submenu-container .wp-block-navigation-item__content{padding:0 !important;}"}},"elements":{"h1":{"css":"text-wrap:balance;"}},"css":":root { view-transition-name: none; }"},"settings":{"typography":{"fontSizes":{"theme":[{"fluid":false,"name":"Small","size":"0.875rem","slug":"small"},{"fluid":false,"name":"Medium","size":"1.125rem","slug":"medium"},{"fluid":false,"name":"Large","size":"1.4375rem","slug":"large"},{"fluid":{"max":"2.5rem","min":"1.75rem"},"name":"X-Large","size":"2.5rem","slug":"x-large"},{"fluid":{"max":"3.5rem","min":"2.2rem"},"name":"2X-Large","size":"3.5rem","slug":"xx-large"}]}}},"isGlobalStylesUserThemeJSON":true,"version":3}]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>7</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:16:33]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:16:33]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[wp-global-styles-ipsum]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+		</item>
+
+		<item>
+			<title><![CDATA[Navigation]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/navigation/</guid>
+			<content:encoded><![CDATA[<!-- wp:navigation-link {"label":"Services","type":"page","id":10,"url":"https://demo.twentig.com/ipsum-business/services/","kind":"post-type","metadata":{"bindings":{"url":{"source":"core/post-data","args":{"field":"link"}}}}} /-->
+
+<!-- wp:navigation-link {"label":"About","type":"page","id":12,"url":"https://demo.twentig.com/ipsum-business/about/","kind":"post-type","metadata":{"bindings":{"url":{"source":"core/post-data","args":{"field":"link"}}}}} /-->
+
+<!-- wp:navigation-link {"label":"Blog","type":"page","id":14,"url":"https://demo.twentig.com/ipsum-business/blog/","kind":"post-type","metadata":{"bindings":{"url":{"source":"core/post-data","args":{"field":"link"}}}}} /-->
+
+<!-- wp:navigation-link {"label":"Contact","type":"page","id":16,"url":"https://demo.twentig.com/ipsum-business/contact/","kind":"post-type","metadata":{"bindings":{"url":{"source":"core/post-data","args":{"field":"link"}}}}} /-->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>9</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:17:37]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:17:37]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[navigation]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_navigation]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+		</item>
+
+		<item>
+			<title><![CDATA[Services]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?page_id=10</guid>
+			<content:encoded><![CDATA[<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"level":1,"style":{"typography":{"textAlign":"center"}}} -->
+<h1 class="wp-block-heading has-text-align-center">Services that drive results</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"tw-text-balance","style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center tw-text-balance">We offer specialized consulting services designed to unlock your business's full potential and achieve your goals.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}}} -->
+<figure class="wp-block-image alignwide size-large" style="margin-top:var(--wp--preset--spacing--60)"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"blockGap":"var:preset|spacing|70","padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"accent-5","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-accent-5-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"twStack":"md"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md"><!-- wp:column {"verticalAlignment":"center","layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading -->
+<h2 class="wp-block-heading">New perspectives for your business</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Every small business faces unique challenges. Our services bring fresh perspectives, providing the clarity and direction you need to not only address obstacles but to turn them into stepping stones for growth.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"className":"tw-md-order-first"} -->
+<div class="wp-block-column tw-md-order-first"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1648737966282-b193f74a1503?q=80&amp;w=1800&amp;h=1440&amp;fp-y=.49&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"twStack":"md"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1671726203388-1ea3259b8ec4?q=80&amp;w=1800&amp;h=1440&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;crop=focalpoint&amp;fp-z=1.21&amp;fp-x=0&amp;fp-y=0.6" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading -->
+<h2 class="wp-block-heading">A partnership built on expertise and results</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Our commitment is to deliver practical, effective advice that you can implement. We don't believe in one-size-fits-all solutions. Instead, we leverage our specialized knowledge to craft strategies and processes that are aligned with your goals.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"var:preset|spacing|60","margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"align":"wide"} -->
+<h2 class="wp-block-heading alignwide">Our core consulting services</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1585399058947-f68f9db58e5f?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|20","top":"var:preset|spacing|40"}}}} -->
+<h3 class="wp-block-heading" style="margin-top:var(--wp--preset--spacing--40);margin-bottom:var(--wp--preset--spacing--20)">Strategy</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}}} -->
+<p style="margin-top:var(--wp--preset--spacing--30)">We help you develop business strategies that define your vision and outline the critical steps to achieve it. From market analysis to forecasting, we provide the framework for sustainable growth and decision-making.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1621184078903-6bfe9482d935?q=80&amp;w=1800&amp;fp-y=0.36&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|20","top":"var:preset|spacing|40"}}}} -->
+<h3 class="wp-block-heading" style="margin-top:var(--wp--preset--spacing--40);margin-bottom:var(--wp--preset--spacing--20)">Marketing</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}}} -->
+<p style="margin-top:var(--wp--preset--spacing--30)">Our marketing consultants guide you in creating impactful campaigns that resonate with your target audience. Whether it's digital marketing, content creation, or social media strategy, we help you build brand awareness.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1640622307877-1e40352b9a48?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|20","top":"var:preset|spacing|40"}}}} -->
+<h3 class="wp-block-heading" style="margin-top:var(--wp--preset--spacing--40);margin-bottom:var(--wp--preset--spacing--20)">Project management</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}}} -->
+<p style="margin-top:var(--wp--preset--spacing--30)">We offer expertise to manage your critical projects from initiation to completion. This includes planning, scheduling, resource allocation, risk management, and ensuring deliverables meet your objectives, on time and within budget.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1739989934305-f91a77aae334?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|20","top":"var:preset|spacing|40"}}}} -->
+<h3 class="wp-block-heading" style="margin-top:var(--wp--preset--spacing--40);margin-bottom:var(--wp--preset--spacing--20)">Sales</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}}} -->
+<p style="margin-top:var(--wp--preset--spacing--30)">Our consulting focuses on optimizing your sales processes and empowering your team. We assist with developing effective sales strategies, establishing pricing models, and identifying new avenues for revenue generation.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"accent-5","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-accent-5-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"align":"wide"} -->
+<h2 class="wp-block-heading alignwide">How we deliver value</h2>
+<!-- /wp:heading -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
+<figure class="wp-block-image alignwide size-large" style="margin-top:var(--wp--preset--spacing--60);margin-bottom:var(--wp--preset--spacing--60)"><img src="https://images.unsplash.com/photo-1621570274959-83e254246c07?q=80&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;fp-y=0" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Deep-dive discovery</h3>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p>We start by listening. Our initial consultations and assessments are designed to thoroughly understand your business, your goals, your current operations, and the specific challenges you face.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:separator {"tagName":"div","align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-separator alignwide has-alpha-channel-opacity" style="margin-top:var(--wp--preset--spacing--50);margin-bottom:var(--wp--preset--spacing--50)"></div>
+<!-- /wp:separator -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Custom solution design</h3>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p>Based on our findings, we develop customized recommendations and actionable plans. These aren't generic templates but solutions specifically crafted to fit your business needs and resources.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:separator {"tagName":"div","align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-separator alignwide has-alpha-channel-opacity" style="margin-top:var(--wp--preset--spacing--50);margin-bottom:var(--wp--preset--spacing--50)"></div>
+<!-- /wp:separator -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Implementation</h3>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:paragraph -->
+<p>We don't just hand over a report. We can work with you to implement the recommended changes, monitor progress, and make adjustments as needed, ensuring strategies translate into real-world success.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"twStack":"md"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md"><!-- wp:column {"className":"tw-md-order-first"} -->
+<div class="wp-block-column tw-md-order-first"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1739133783212-e1c93795d9c7?q=80&amp;w=1800&amp;h=1440&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:quote {"className":"is-style-plain","fontSize":"large"} -->
+<blockquote class="wp-block-quote is-style-plain has-large-font-size"><!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"500","lineHeight":"1.3"}}} -->
+<p style="font-style:normal;font-weight:500;line-height:1.3">The team helped us streamline our entire project management process. What used to be chaotic and stressful is now organized and efficient.</p>
+<!-- /wp:paragraph --><cite>Julia Kenin, Founder of Echelon</cite></blockquote>
+<!-- /wp:quote --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>10</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:19:15]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:19:15]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[services]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[page]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+				<wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[About]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?page_id=12</guid>
+			<content:encoded><![CDATA[<!-- wp:cover {"url":"https://images.unsplash.com/photo-1648747067101-55dfb609864b?q=80\u0026w=2400\u0026h=1000\u0026auto=format\u0026fit=crop\u0026ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D\u0026fp-y=.67\u0026blend=%2033000000\u0026blend-mode=normalD","dimRatio":50,"isUserOverlayColor":true,"minHeight":70,"minHeightUnit":"vh","align":"full","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignfull" style="min-height:70vh"><img class="wp-block-cover__image-background" alt="" src="https://images.unsplash.com/photo-1648747067101-55dfb609864b?q=80&amp;w=2400&amp;h=1000&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;fp-y=.67&amp;blend=%2033000000&amp;blend-mode=normalD" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:heading {"level":1,"style":{"typography":{"textAlign":"center"}}} -->
+<h1 class="wp-block-heading has-text-align-center">Who we are</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"tw-text-balance","style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center tw-text-balance">Opera is a collective of experienced consultants passionate about empowering small businesses.</p>
+<!-- /wp:paragraph --></div></div>
+<!-- /wp:cover -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"blockGap":"var:preset|spacing|70","padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"twStack":"md"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md"><!-- wp:column {"verticalAlignment":"center","layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading -->
+<h2 class="wp-block-heading">Our story</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Opera was born from a desire to make high-level business consulting accessible and effective for small enterprises. With decades of collective experience across diverse industries, our founders saw an opportunity to provide practical, results-driven advice that truly makes a difference.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"className":"tw-md-order-first"} -->
+<div class="wp-block-column tw-md-order-first"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?q=80&amp;w=1800&amp;h=1440&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"twStack":"md"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?q=80&amp;w=1800&amp;h=1440&amp;fp-x=1&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading -->
+<h2 class="wp-block-heading">Our philosophy</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We believe that the heart of successful consulting lies in genuine partnership. Our philosophy is built on understanding your unique business, providing clear and actionable strategies, and working collaboratively to achieve your goals.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"accent-5","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-accent-5-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"align":"wide","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} -->
+<h2 class="wp-block-heading alignwide" style="margin-bottom:var(--wp--preset--spacing--50)">Meet the team</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|30"}}},"layout":{"type":"grid","minimumColumnWidth":"340px"}} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1690671514802-266fa79d2151?q=80&amp;w=908&amp;h=908&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;crop=focalpoint&amp;fp-z=1.79&amp;fp-y=.546&amp;fp-x=0.49" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"0","top":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-heading has-medium-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0">George Walton</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="margin-top:0;margin-bottom:0">Lead Strategist &amp; Founder</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1648484622077-0ccc70a62640?q=80&amp;w=908&amp;h=908&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;crop=focalpoint&amp;fp-z=2.07&amp;fp-y=.518&amp;fp-x=.525" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"0","top":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-heading has-medium-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0">Anna Goffin</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="margin-top:0;margin-bottom:0">Marketing Consultant</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?q=80&amp;w=908&amp;h=908&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;crop=focalpoint&amp;fp-z=1.14&amp;fp-y=0.57&amp;fp-x=.562" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"0","top":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-heading has-medium-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0">Stan Watanuki</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="margin-top:0;margin-bottom:0">Project Management Specialist</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1479936343636-73cdc5aae0c3?q=80&amp;w=908&amp;h=908&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;crop=focalpoint&amp;fp-z=1.388&amp;fp-y=.484&amp;fp-x=.424" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"0","top":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-heading has-medium-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0">Marie Grenier</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="margin-top:0;margin-bottom:0">Head of Sales Development</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1548213238-0da7521bd6e0?q=80&amp;w=908&amp;h=908&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;fp-y=1" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"0","top":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-heading has-medium-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0">Mark Clark</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="margin-top:0;margin-bottom:0">Business Analyst</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1549925399-f86a57857352?q=80&amp;w=908&amp;h=908&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&amp;crop=focalpoint&amp;fp-z=1.39&amp;fp-y=.558&amp;fp-x=.47" alt=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"bottom":"0","top":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-heading has-medium-font-size" style="margin-top:var(--wp--preset--spacing--30);margin-bottom:0">Sofia Holmgren</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="margin-top:0;margin-bottom:0">Client Relations Manager</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"align":"wide","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} -->
+<h2 class="wp-block-heading alignwide" style="margin-bottom:var(--wp--preset--spacing--50)">Key figures</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|30"}}},"twStack":"md-2"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md-2"><!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}},"border":{"radius":{"topLeft":"5px","topRight":"5px","bottomLeft":"5px","bottomRight":"5px"}}},"backgroundColor":"accent-5"} -->
+<div class="wp-block-column has-accent-5-background-color has-background" style="border-top-left-radius:5px;border-top-right-radius:5px;border-bottom-left-radius:5px;border-bottom-right-radius:5px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.1","fontStyle":"normal","fontWeight":"500"}},"fontSize":"x-large"} -->
+<p class="has-x-large-font-size" style="font-style:normal;font-weight:500;line-height:1.1">6</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.4"}}} -->
+<p style="margin-top:var(--wp--preset--spacing--20);line-height:1.4">Expert consultants</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}},"border":{"radius":{"topLeft":"5px","topRight":"5px","bottomLeft":"5px","bottomRight":"5px"}}},"backgroundColor":"accent-5"} -->
+<div class="wp-block-column has-accent-5-background-color has-background" style="border-top-left-radius:5px;border-top-right-radius:5px;border-bottom-left-radius:5px;border-bottom-right-radius:5px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.1","fontStyle":"normal","fontWeight":"500"}},"fontSize":"x-large"} -->
+<p class="has-x-large-font-size" style="font-style:normal;font-weight:500;line-height:1.1">2018</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.4"}}} -->
+<p style="margin-top:var(--wp--preset--spacing--20);line-height:1.4">Year founded</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}},"border":{"radius":{"topLeft":"5px","topRight":"5px","bottomLeft":"5px","bottomRight":"5px"}}},"backgroundColor":"accent-5"} -->
+<div class="wp-block-column has-accent-5-background-color has-background" style="border-top-left-radius:5px;border-top-right-radius:5px;border-bottom-left-radius:5px;border-bottom-right-radius:5px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.1","fontStyle":"normal","fontWeight":"500"}},"fontSize":"x-large"} -->
+<p class="has-x-large-font-size" style="font-style:normal;font-weight:500;line-height:1.1">20+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.4"}}} -->
+<p style="margin-top:var(--wp--preset--spacing--20);line-height:1.4">Coffees daily</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}},"border":{"radius":{"topLeft":"5px","topRight":"5px","bottomLeft":"5px","bottomRight":"5px"}}},"backgroundColor":"accent-5"} -->
+<div class="wp-block-column has-accent-5-background-color has-background" style="border-top-left-radius:5px;border-top-right-radius:5px;border-bottom-left-radius:5px;border-bottom-right-radius:5px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.1","fontStyle":"normal","fontWeight":"500"}},"fontSize":"x-large"} -->
+<p class="has-x-large-font-size" style="font-style:normal;font-weight:500;line-height:1.1">126</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"typography":{"lineHeight":"1.4"}}} -->
+<p style="margin-top:var(--wp--preset--spacing--20);line-height:1.4">Books on our shelves</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"backgroundColor":"accent-5","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-accent-5-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"twStack":"md"} -->
+<div class="wp-block-columns alignwide tw-cols-stack-md"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} -->
+<h2 class="wp-block-heading" style="margin-bottom:var(--wp--preset--spacing--50)">Our values are in everything we do</h2>
+<!-- /wp:heading -->
+
+<!-- wp:accordion {"autoclose":true,"style":{"spacing":{"blockGap":"0"}},"twIcon":"arrow"} -->
+<div role="group" class="wp-block-accordion"><!-- wp:accordion-item {"style":{"spacing":{"blockGap":"0"}}} -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading {"className":"tw-no-underline","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right tw-no-underline has-medium-font-size"><button type="button" class="wp-block-accordion-heading__toggle" style="padding-top:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30)"><span class="wp-block-accordion-heading__toggle-title">Collaboration is key</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel {"style":{"spacing":{"padding":{"bottom":"var:preset|spacing|40"}}}} -->
+<div role="region" class="wp-block-accordion-panel" style="padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:paragraph -->
+<p>We believe great minds don't just think alike they think closely together. Our culture fosters open collaboration, both within our diverse team and with you, ensuring we co-create the most effective solutions.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item {"style":{"spacing":{"blockGap":"0"}}} -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading {"className":"tw-no-underline","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right tw-no-underline has-medium-font-size"><button type="button" class="wp-block-accordion-heading__toggle" style="padding-top:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30)"><span class="wp-block-accordion-heading__toggle-title">Always learning, always growing</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel {"style":{"spacing":{"padding":{"bottom":"var:preset|spacing|40"}}}} -->
+<div role="region" class="wp-block-accordion-panel" style="padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:paragraph -->
+<p>Curiosity drives us. We cultivate a vibrant learning environment where staying ahead of industry trends and continuously honing our skills is part of our DNA. This means we bring you the freshest insights and strategies.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item {"style":{"spacing":{"blockGap":"0"}}} -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading {"className":"tw-no-underline","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right tw-no-underline has-medium-font-size"><button type="button" class="wp-block-accordion-heading__toggle" style="padding-top:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30)"><span class="wp-block-accordion-heading__toggle-title">Empowered to make an impact</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel {"style":{"spacing":{"padding":{"bottom":"var:preset|spacing|40"}}}} -->
+<div role="region" class="wp-block-accordion-panel" style="padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:paragraph -->
+<p>Every member of our team is encouraged to take initiative and real ownership. We're deeply passionate about making a tangible, positive impact, and we celebrate every success we help your business achieve.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item {"style":{"spacing":{"blockGap":"0"}}} -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading {"className":"tw-no-underline","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right tw-no-underline has-medium-font-size"><button type="button" class="wp-block-accordion-heading__toggle" style="padding-top:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30)"><span class="wp-block-accordion-heading__toggle-title">People first, always</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel {"style":{"spacing":{"padding":{"bottom":"var:preset|spacing|40"}}}} -->
+<div role="region" class="wp-block-accordion-panel" style="padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:paragraph -->
+<p>At Opera, we're building more than just a business; we're fostering a true community. Respect, empathy, and genuine partnership clearly define our approach, placing our team and our clients at the heart of everything we do.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item --></div>
+<!-- /wp:accordion --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"className":"tw-md-order-first"} -->
+<div class="wp-block-column tw-md-order-first"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://images.unsplash.com/photo-1737067304108-472b135f00e6?q=80&amp;w=1600&amp;h=1600&amp;fp-y=.55&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>12</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:20:02]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:20:02]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[about]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[page]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+				<wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Blog]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?page_id=14</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>14</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:20:17]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:20:17]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[blog]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[page]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+		</item>
+
+		<item>
+			<title><![CDATA[Contact]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?page_id=16</guid>
+			<content:encoded><![CDATA[<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"level":1,"style":{"typography":{"textAlign":"center"}}} -->
+<h1 class="wp-block-heading has-text-align-center">Get in touch</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"tw-text-balance","style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center tw-text-balance">Have a question or a project in mind? Reach out, and let's explore how we can work together to grow your business.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center">123 Main Street<br>New York, NY 10001</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center">(212) 555-0150<br><a href="mailto:contact@example.com">contact@example.com</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}}} -->
+<figure class="wp-block-image alignwide size-large" style="margin-top:var(--wp--preset--spacing--60)"><img src="https://images.unsplash.com/photo-1755389521304-51d55cec52d6?q=80&amp;w=1800&amp;auto=format&amp;fit=crop&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>16</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:20:46]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:20:46]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[contact]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[page]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+				<wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Index]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/index/</guid>
+			<content:encoded><![CDATA[<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","metadata":{"name":"Body"},"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:heading {"level":1,"align":"wide","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|60","top":"0"}}}} -->
+<h1 class="wp-block-heading alignwide" style="margin-top:0;margin-bottom:var(--wp--preset--spacing--60)">Blog</h1>
+<!-- /wp:heading -->
+
+<!-- wp:query {"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"excludeCurrent":null},"metadata":{"categories":["posts"]},"align":"wide","layout":{"type":"default"}} -->
+<div class="wp-block-query alignwide"><!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"grid","columnCount":2}} -->
+<!-- wp:group {"metadata":{"name":"Post Template Wrapper"},"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained"},"twStretchedLink":true} -->
+<div class="wp-block-group tw-stretched-link" style="margin-bottom:var(--wp--preset--spacing--40)"><!-- wp:post-featured-image {"aspectRatio":"3/2","sizeSlug":"large"} /-->
+
+<!-- wp:post-title {"isLink":true,"fontSize":"large"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":20,"style":{"spacing":{"margin":{"top":"12px"}}}} /-->
+
+<!-- wp:group {"metadata":{"name":"Date and Categories"},"style":{"spacing":{"blockGap":"var:preset|spacing|20","margin":{"top":"var:preset|spacing|30"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--30)"><!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} /-->
+
+<!-- wp:paragraph {"metadata":{"name":"·"},"style":{"typography":{"fontStyle":"normal","fontWeight":"400"}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="font-style:normal;font-weight:400"><span aria-hidden="true">·</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"category","className":"tw-link-hover-underline","style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>No posts have been published in this section yet.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+
+<!-- wp:query-pagination {"paginationArrow":"arrow","align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"flex","justifyContent":"space-between"}} -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->
+
+<!-- wp:template-part {"slug":"search-bar","className":"is-style-sticky-bottom"} /-->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>24</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:30:49]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:30:49]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[index]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[How our reading culture drives results]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?p=31</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>At Opera, we see books as essential tools for our work. Our bookshelves are not just for decoration; they are an active part of our company’s culture. We encourage everyone on our team to read regularly, from business strategy books to novels. This habit of reading helps us stay curious and sharp. It is a simple practice that brings powerful results, shaping how we think, collaborate, and solve problems for our clients every day.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A commitment to learning is one of our core values, and our reading culture is how we bring that value to life. It is not about assigning books or tracking pages. Instead, we foster an environment where sharing ideas from what we read happens naturally. This continuous learning keeps our minds active and open to new possibilities. It ensures that the advice we give is not just based on our past experiences but also informed by the latest thinking and diverse perspectives from around the world.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">New ideas for better solutions</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Reading widely gives our team a constant stream of fresh ideas. When we encounter a difficult challenge for a client, the solution is often inspired by a concept we discovered in a book. This could be a new marketing framework, a project management technique, or a different way to think about sales. Books allow us to learn from the successes and failures of others, which helps us provide more effective and innovative strategies for the businesses we support.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This culture of learning directly benefits our clients. Because we are always exploring new ideas, we do not rely on one size fits all answers. We bring a creative and flexible mindset to every project. Our ability to draw on a wide range of knowledge means we can develop custom solutions that truly fit a client’s unique situation. This approach helps us deliver practical advice that leads to real, measurable growth and lasting success.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">A shared language for our team</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>When we read and discuss books together, we build a shared understanding and a common language. This makes our internal collaboration much stronger and more efficient. A concept from a book can become a shorthand for a complex idea, allowing us to communicate more clearly and work together seamlessly. This shared knowledge base helps align our efforts and ensures that everyone on the team is working towards the same goals with a unified approach.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This collaborative spirit extends to our client relationships. When our team is aligned, we present a united and confident front. We can explain our strategies more clearly because we have a deep, shared foundation for our recommendations. This builds trust and shows our clients that we are not just a group of individuals, but a cohesive team dedicated to their success. Ultimately, our reading culture helps us build stronger partnerships and achieve better results together.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>31</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-08 09:27:58]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-08 09:27:58]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[how-our-reading-culture-drives-results]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[32]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[books]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/books.webp</guid>
+			<content:encoded></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>32</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 09:30:23]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 09:30:23]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[books]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>31</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/books.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/books.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[The blueprint for artisan entrepreneurs]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?p=34</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>As an artisan, you have a unique talent for creating beautiful, high quality products with your hands. Your passion and skill are poured into every item you make. But turning that craft into a successful business requires a different set of skills. The journey from maker to entrepreneur can feel like a big leap, as it involves moving from the workshop to the marketplace. It is about learning to think like a business owner without losing the creative spirit that makes your work special.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Building a business around your craft is entirely possible with the right plan. It does not mean you have to become a corporate expert overnight. Instead, it is about adding new tools to your skill set, from understanding your customers to pricing your work fairly. This blueprint is designed to help you navigate that transition smoothly. It provides a clear path to follow so you can grow your passion into a profitable and sustainable business.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Build your business foundation</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Every strong business starts with a solid foundation. For an artisan, this means defining your brand. Your brand is the story you tell about your work. It includes your unique style, the values you stand for, and what makes your products different from others. A clear brand identity helps customers connect with you and understand the value of what you create. It guides your decisions on everything from packaging to marketing.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Next, you need to identify your ideal customer. Who are the people that will love and appreciate your work the most? Understanding your target audience helps you focus your efforts and resources effectively. Instead of trying to appeal to everyone, you can tailor your products and your message to a specific group. This focused approach makes it easier to build a loyal customer base that will support your business as it grows.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Price your work and reach customers</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Pricing your handmade products can be one of the biggest challenges. It is important to value your time, skill, and the cost of your materials. Many artisans underprice their work, but this can make it difficult to run a profitable business. A good pricing strategy ensures that you cover your costs and earn a fair wage for your expertise. It reflects the true value of your craft and allows you to invest back into your business.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Once you have your pricing, you need to find the best way to sell your products. This could be through an online store, at local craft markets, or by partnering with retail shops. The right sales channels will connect you with your ideal customers. Building an online presence through social media can also be a powerful way to share your story and showcase your work. Consistent marketing helps you reach a wider audience and build a strong, recognizable brand over time.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>34</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-11 09:32:44]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-11 09:32:44]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[the-blueprint-for-artisan-entrepreneurs]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[35]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[artisan]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/artisan.webp</guid>
+			<content:encoded></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>35</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 09:33:54]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 09:33:54]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[artisan]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>34</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/artisan.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/artisan.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[How to start a food business with limited financial capital]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?p=37</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Starting a food business can feel like a huge challenge, especially when you do not have a lot of money. Many people dream of opening a restaurant or a small food stand but worry about the high costs. The good news is that you can begin with a small budget. Success depends on careful planning and smart decisions, not on having a large amount of cash from the start. It requires creativity and a solid understanding of what your customers want.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Your passion for food is the most important ingredient, but it needs a good plan to grow into a successful business. This means you have to be resourceful and focus your spending where it matters most. You can avoid many of the traditional startup costs by starting small, perhaps from your home kitchen or a local market. This approach lets you test your ideas and build a customer base without taking big financial risks. It is about making progress one step at a time.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Focus on your menu and costs</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A simple menu is your best friend when you have limited funds. Instead of offering dozens of items, concentrate on a few dishes that you make exceptionally well. This focus helps you perfect your recipes and reduces waste. It also makes buying ingredients much easier and cheaper since you can buy in larger quantities from fewer suppliers. A smaller menu allows for faster service and ensures that every dish you serve is high quality, which is key to building a good reputation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Managing your costs is critical to your survival and growth. Look for affordable equipment, even if it is secondhand, as long as it is in good condition. Compare prices from different suppliers to get the best deals on ingredients. You can also form relationships with local producers, which can sometimes lead to better prices and fresher products. Track every expense carefully so you always know where your money is going. This financial discipline will help you stay in business and plan for future expansion.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Build your brand and find customers</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Creating a strong brand does not have to be expensive. Start with a clear name and a simple logo that reflects the food you make. You can use free online tools to design something professional. Social media is a powerful and low-cost way to reach people. Share photos of your food, tell the story behind your business, and engage with your followers. Consistent posts will help you build an online community around your brand and attract new customers.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Getting your first customers is about being visible in your local area. Consider selling at farmers’ markets, food festivals, or community events. These places let you interact with customers directly and get immediate feedback on your food. Word-of-mouth is your most effective marketing tool, so always provide great food and friendly service. Happy customers will tell their friends and family about you, which helps your business grow naturally without a large marketing budget.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>37</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-14 09:34:36]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-14 09:34:36]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[how-to-start-a-food-business-with-limited-financial-capital]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[38]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[food]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/food.webp</guid>
+			<content:encoded></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>38</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 09:36:08]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 09:36:08]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[food]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>37</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/food.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/food.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Launching your successful business journey]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?p=40</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Every successful business begins with a single idea. You might see a problem that needs a solution or a way to make something better. This initial spark is exciting, but turning it into a real business can feel overwhelming. Many people have great ideas but never act on them because the path forward seems unclear or too difficult. The journey from idea to launch is a process of taking small, manageable steps, not one giant leap.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The key is to start where you are and with what you have. You do not need a perfect plan or a large amount of money to begin. What you need is a clear vision and the willingness to take the first step. This journey is about learning and adapting as you go. It involves testing your assumptions, listening to feedback, and making adjustments along the way. Every step forward, no matter how small, builds momentum and brings you closer to your goal.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Create a simple roadmap</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Before you start your journey, you need a map. A business plan is that map. It does not have to be a long or complicated document. A simple plan that outlines your goals, your target customers, and how your business will make money is enough to get started. This process forces you to think through the important details and identify potential challenges before they arise. It gives you a clear direction and helps you stay focused.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Understanding your customers is the most important part of your plan. Who are they, and what do they need? Answering this question will shape everything from your product design to your marketing message. Research your market to see what competitors are doing and find a unique space for your business. This knowledge helps you create something that people actually want to buy. A clear understanding of your customers and market turns your idea into a viable business concept.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Take the first small steps</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The best way to see if your idea works is to test it. You can start small without building a full product or opening a big store. Create a basic version of your product, often called a minimum viable product, or MVP. This allows you to get your idea into the hands of real customers quickly. Their feedback is incredibly valuable. It tells you what is working, what is not, and what you need to change.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Launching your business is not the end of the journey; it is the beginning. Use the feedback you receive to improve your product and your processes. This cycle of launching, learning, and improving is how you build a strong and resilient business. Do not be afraid to make mistakes, because they are often the best learning opportunities. Stay flexible and be ready to adapt as your business and the market evolve. This approach reduces risk and increases your chances of long term success and sustainable growth.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>40</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-18 09:36:39]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-18 09:36:39]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[launching-your-successful-business-journey]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[41]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[street]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/street.webp</guid>
+			<content:encoded></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>41</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 09:37:17]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 09:37:17]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[street]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>40</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/street.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/street.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[What to expect from your first consultation]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?p=43</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Deciding to seek outside help for your business is a significant step forward. Your first consultation is a crucial meeting, but it is natural to feel a bit uncertain about what the process involves. This meeting is not a sales pitch. It is a working session designed to lay the foundation for a successful partnership. The main goal is for us to understand your business on a deeper level and for you to see how we can help you move forward.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Think of this first conversation as the beginning of a collaboration. It is an opportunity for you to share your vision, your goals, and the specific challenges you are currently facing. We are there to listen and ask questions, not to offer instant solutions. A productive consultation is built on open and honest communication. It is a dedicated time to focus on your business and explore the potential for growth with an experienced guide.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">It all starts with your story</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The first consultation is centered around you and your business. You are the expert in your field, and our primary role is to listen and learn from your experience. We will invite you to share your story: how you started, where you are now, and where you want to go. This is your time to talk about your successes, your frustrations, and the opportunities you see ahead.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There is no need to prepare a formal presentation. The conversation is most effective when it is open and honest. We want to understand your vision in your own words. The more we learn about your specific situation and your goals, the better we can assess how to help. This initial discussion is the foundation for any potential work we might do together in the future.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Our role is to listen and clarify</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>During this first meeting, our main job is to ask thoughtful questions. We are not there to judge your decisions or provide quick fixes. Instead, we aim to guide the conversation to uncover the root of your challenges and clarify your objectives. Our questions are designed to help you articulate your thoughts and to ensure we have a shared understanding of the situation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>By the end of the consultation, our goal is for you to feel heard and understood. You should leave the meeting with a clearer perspective on your own business and a sense of the potential path forward. This first step is all about establishing a connection and determining if we are the right fit to help you on your journey. It is a conversation, not a commitment.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>43</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-21 09:38:07]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-21 09:38:07]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[what-to-expect-from-your-first-consultation]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[44]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[consultation]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/consultation.webp</guid>
+			<content:encoded></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>44</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 09:38:37]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 09:38:37]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[consultation]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>43</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/consultation.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/consultation.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Why a motivated team is your greatest asset]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/?p=46</guid>
+			<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>In any business, you can have a great product and a solid strategy, but your success ultimately depends on the people who execute the work. A motivated team is the engine that drives your company forward. They do more than just complete tasks. They innovate, solve problems, and care about the quality of their work. This level of engagement is what separates a good company from a great one.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>True motivation is not about offering temporary perks or bonuses. It comes from creating a work environment where people feel valued, respected, and connected to a larger purpose. When your team members understand how their contributions make a difference, they become invested in the company’s success. This deep, internal drive leads to higher productivity, lower turnover, and a culture of excellence that benefits everyone.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">Motivation fuels innovation and problem solving</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A motivated team is a creative team. When people are engaged and passionate about their work, they are more likely to think outside the box and suggest new ideas. They do not just wait for instructions, they actively look for opportunities to improve processes and find better ways to serve customers. This proactive mindset is a powerful source of innovation that can give your business a significant competitive edge.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This same energy helps your team face challenges with confidence. Business is full of unexpected obstacles, and a motivated team is far more resilient. Instead of getting discouraged by setbacks, they come together to find solutions. Their collective drive and positive attitude turn difficult situations into opportunities for growth. This ability to adapt and overcome is essential for long term stability and continued business success.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size">How to build and sustain motivation</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Building a motivated team starts with clear and consistent communication. It is vital that every team member understands the company’s vision and the goals you are working towards. When people see the bigger picture and know how their specific role fits into it, their work feels more meaningful. This sense of purpose is a powerful and lasting motivator that inspires commitment.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Trust is the foundation of a motivated team. Empower your employees by giving them the autonomy to manage their own work and make decisions. When you show that you trust their judgment, it builds their confidence and sense of ownership. Acknowledging their hard work and celebrating their achievements, both big and small, reinforces that their contributions are valued. This culture of recognition and respect is key to keeping your team engaged and performing at their best.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>46</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 09:40:05]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 09:40:05]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[open]]></wp:ping_status>
+			<wp:post_name><![CDATA[why-a-motivated-team-is-your-greatest-asset]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[post]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+				<wp:meta_value><![CDATA[47]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[employee]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/employee.webp</guid>
+			<content:encoded></content:encoded>
+			<excerpt:encoded></excerpt:encoded>
+			<wp:post_id>47</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 09:39:59]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 09:39:59]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[open]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[employee]]></wp:post_name>
+			<wp:status><![CDATA[inherit]]></wp:status>
+			<wp:post_parent>46</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[attachment]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<wp:attachment_url><![CDATA[https://demo.twentig.com/ipsum-business/wp-content/uploads/sites/37/2026/11/employee.webp]]></wp:attachment_url>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+				<wp:meta_value><![CDATA[2026/11/employee.webp]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Header]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/header/</guid>
+			<content:encoded><![CDATA[<!-- wp:group {"style":{"position":{"type":"sticky","top":"0px"},"spacing":{"padding":{"top":"20px","right":"var:preset|spacing|40","bottom":"20px","left":"var:preset|spacing|40"}}},"backgroundColor":"base"} -->
+<div class="wp-block-group has-base-background-color has-background" style="padding-top:20px;padding-right:var(--wp--preset--spacing--40);padding-bottom:20px;padding-left:var(--wp--preset--spacing--40)"><!-- wp:group {"align":"wide","layout":{"type":"flex","justifyContent":"space-between"}} -->
+<div class="wp-block-group alignwide"><!-- wp:site-title {"className":"tw-link-hover-underline","style":{"typography":{"textTransform":"uppercase"}},"fontSize":"medium"} /-->
+
+<!-- wp:navigation {"ref":9,"overlayBackgroundColor":"base","overlayTextColor":"contrast","style":{"spacing":{"blockGap":"var:preset|spacing|40"},"typography":{"fontStyle":"normal","fontWeight":"500"}},"layout":{"type":"flex","setCascadingProperties":true},"twBreakpoint":"tablet"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>20</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:27:02]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:27:02]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[header]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template_part]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_template_part_area" nicename="header"><![CDATA[header]]></category>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Footer]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/footer/</guid>
+			<content:encoded><![CDATA[<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"backgroundColor":"accent-3","textColor":"base"} -->
+<div class="wp-block-group has-base-color has-accent-3-background-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:social-links {"className":"is-style-logos-only footer-social","twHover":"opacity-down"} -->
+<ul class="wp-block-social-links is-style-logos-only footer-social tw-hover-opacity-down"><!-- wp:social-link {"url":"#","service":"instagram"} /-->
+
+<!-- wp:social-link {"url":"#","service":"linkedin"} /-->
+
+<!-- wp:social-link {"url":"#","service":"x"} /-->
+
+<!-- wp:social-link {"url":"#","service":"youtube"} /--></ul>
+<!-- /wp:social-links --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"400px"} -->
+<div class="wp-block-column" style="flex-basis:400px"><!-- wp:columns {"isStackedOnMobile":false} -->
+<div class="wp-block-columns is-not-stacked-on-mobile"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:navigation {"overlayMenu":"never","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"},"twHoverStyle":"opacity-down","twActiveStyle":"none"} -->
+<!-- wp:navigation-link {"label":"Mission","url":"#"} /-->
+
+<!-- wp:navigation-link {"label":"Press \u0026amp; Media","url":"#"} /-->
+
+<!-- wp:navigation-link {"label":"Testimonials","url":"#"} /-->
+<!-- /wp:navigation --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:navigation {"overlayMenu":"never","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"},"twHoverStyle":"opacity-down","twActiveStyle":"none"} -->
+<!-- wp:navigation-link {"label":"Newsletter","url":"#"} /-->
+
+<!-- wp:navigation-link {"label":"FAQs","url":"#"} /-->
+
+<!-- wp:navigation-link {"label":"Privacy","url":"#"} /-->
+<!-- /wp:navigation --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"flex"}} -->
+<div class="wp-block-group alignwide" style="margin-top:var(--wp--preset--spacing--50)"><!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">© 2026 Ipsum.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>22</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:28:17]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:28:17]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[footer]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template_part]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_template_part_area" nicename="footer"><![CDATA[footer]]></category>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Search Bar]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/search-bar/</guid>
+			<content:encoded><![CDATA[]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>23</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:28:50]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:28:50]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[search-bar]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template_part]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<category domain="wp_template_part_area" nicename="uncategorized"><![CDATA[uncategorized]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[All Archives]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/archive/</guid>
+			<content:encoded><![CDATA[<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","metadata":{"name":"Body"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:group {"metadata":{"name":"Section Title"},"align":"wide","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|60"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide" style="margin-bottom:var(--wp--preset--spacing--60)"><!-- wp:query-title {"type":"archive","showPrefix":false,"fontSize":"xx-large"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"excludeCurrent":null},"metadata":{"categories":["posts"]},"align":"wide","layout":{"type":"default"}} -->
+<div class="wp-block-query alignwide"><!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"grid","columnCount":2}} -->
+<!-- wp:group {"metadata":{"name":"Post Template Wrapper"},"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained"},"twStretchedLink":true} -->
+<div class="wp-block-group tw-stretched-link" style="margin-bottom:var(--wp--preset--spacing--40)"><!-- wp:post-featured-image {"aspectRatio":"3/2","sizeSlug":"large"} /-->
+
+<!-- wp:post-title {"isLink":true,"fontSize":"large"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":20,"style":{"spacing":{"margin":{"top":"12px"}}}} /-->
+
+<!-- wp:group {"metadata":{"name":"Date and Categories"},"style":{"spacing":{"blockGap":"var:preset|spacing|20","margin":{"top":"var:preset|spacing|30"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--30)"><!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} /-->
+
+<!-- wp:paragraph {"metadata":{"name":"·"},"style":{"typography":{"fontStyle":"normal","fontWeight":"400"}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="font-style:normal;font-weight:400"><span aria-hidden="true">·</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"category","className":"tw-link-hover-underline","style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>No posts have been published in this section yet.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+
+<!-- wp:query-pagination {"paginationArrow":"arrow","align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"flex","justifyContent":"space-between"}} -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->
+
+<!-- wp:template-part {"slug":"search-bar","className":"is-style-sticky-bottom"} /-->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>25</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:31:53]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:31:53]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[archive]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Single Posts]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/single/</guid>
+			<content:encoded><![CDATA[<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","metadata":{"name":"Body"},"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"bottom":"var:preset|spacing|70","top":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:group {"metadata":{"name":"Post Title"},"align":"full","style":{"spacing":{"blockGap":"var:preset|spacing|30","margin":{"bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-bottom:var(--wp--preset--spacing--50)"><!-- wp:post-title {"level":1} /-->
+
+<!-- wp:group {"metadata":{"name":"Date and Categories"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group"><!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} /-->
+
+<!-- wp:paragraph {"metadata":{"name":"·"},"style":{"typography":{"fontStyle":"normal","fontWeight":"400"}},"fontSize":"small"} -->
+<p class="has-small-font-size" style="font-style:normal;font-weight:400"><span aria-hidden="true">·</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"category","style":{"typography":{"fontStyle":"normal","fontWeight":"400"}}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-featured-image {"aspectRatio":"4/3","sizeSlug":"large","style":{"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"Post Content"},"align":"full","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull"><!-- wp:post-content {"align":"full","layout":{"type":"constrained"}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-terms {"term":"post_tag","separator":"  ","prefix":"Tags: ","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}}} /-->
+
+<!-- wp:spacer {"height":"var:preset|spacing|50"} -->
+<div style="height:var(--wp--preset--spacing--50)" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:pattern {"slug":"ipsum/hidden-keep-reading"} /--></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->
+
+<!-- wp:template-part {"slug":"search-bar","className":"is-style-sticky-bottom"} /-->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>26</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:32:25]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:32:25]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[single]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Pages]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/page/</guid>
+			<content:encoded><![CDATA[<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","metadata":{"name":"Body"},"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:group {"metadata":{"name":"Featured Image Wrapper"},"align":"full","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull"><!-- wp:post-featured-image {"sizeSlug":"large","style":{"spacing":{"padding":{"bottom":"var:preset|spacing|30"}}}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"Post Title"},"align":"full","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull"><!-- wp:post-title {"level":1} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-content {"align":"full","layout":{"type":"constrained"}} /--></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->
+
+<!-- wp:template-part {"slug":"search-bar","className":"is-style-sticky-bottom"} /-->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>27</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:33:27]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:33:27]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[page]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Search Results]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/search/</guid>
+			<content:encoded><![CDATA[<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","metadata":{"name":"Body"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:group {"metadata":{"name":"Section Title"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:query-title {"type":"search"} /-->
+
+<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Type here...","buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|60"}}},"ariaLabel":"Site"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true,"taxQuery":null,"parents":[],"excludeCurrent":null},"metadata":{"categories":["posts"],"name":"Archive Compact"},"layout":{"type":"default"}} -->
+<div class="wp-block-query"><!-- wp:post-template {"className":"hover-together","style":{"spacing":{"blockGap":"var:preset|spacing|60"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Post Template Wrapper"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Post Title"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:post-title {"isLink":true,"fontSize":"large"} /-->
+
+<!-- wp:post-terms {"term":"category","style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-excerpt {"showMoreOnNewLine":false} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Sorry, but nothing matched your search terms. Please try again with some different keywords.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+
+<!-- wp:query-pagination {"paginationArrow":"arrow","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"layout":{"type":"flex","justifyContent":"space-between"}} -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>28</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:34:08]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:34:08]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[search]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+
+		<item>
+			<title><![CDATA[Page: 404]]></title>
+			<dc:creator><![CDATA[admin]]></dc:creator>
+			<guid isPermaLink="false">https://demo.twentig.com/ipsum-business/404/</guid>
+			<content:encoded><![CDATA[<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","metadata":{"name":"Body"},"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:group {"metadata":{"name":"Post Title"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Page not found.</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The page you are looking for doesn't exist, or it has been moved. Please try searching using the form below.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Type here...","buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true,"ariaLabel":"Site"} /--></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->]]></content:encoded>
+			<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+			<wp:post_id>29</wp:post_id>
+			<wp:post_date><![CDATA[2026-11-24 00:34:32]]></wp:post_date>
+			<wp:post_date_gmt><![CDATA[2026-11-24 00:34:32]]></wp:post_date_gmt>
+			<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+			<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+			<wp:post_name><![CDATA[404]]></wp:post_name>
+			<wp:status><![CDATA[publish]]></wp:status>
+			<wp:post_parent>0</wp:post_parent>
+			<wp:menu_order>0</wp:menu_order>
+			<wp:post_type><![CDATA[wp_template]]></wp:post_type>
+			<wp:post_password></wp:post_password>
+			<wp:is_sticky>0</wp:is_sticky>
+			<category domain="wp_theme" nicename="ipsum"><![CDATA[ipsum]]></category>
+			<wp:postmeta>
+				<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+				<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+			</wp:postmeta>
+		</item>
+	</channel>
+</rss>

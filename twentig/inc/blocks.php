@@ -156,11 +156,11 @@ function twentig_enqueue_class_styles() {
 	$tablet      = (int) ( $breakpoints['tablet'] ?? 1024 );
 
 	$css = sprintf(
-		'@media (width < %1$dpx) { .tw-sm-hidden { display: none !important; }}' .
-		'@media (%1$dpx <= width < %2$dpx) { .tw-md-hidden { display: none !important; }}' .
-		'@media (width >= %2$dpx) { .tw-lg-hidden { display: none !important; }}',
-		$mobile,
-		$tablet
+		'@media (width <= %1$dpx) { .tw-sm-hidden { display: none !important; }}' .
+		'@media (%1$dpx < width <= %2$dpx) { .tw-md-hidden { display: none !important; }}' .
+		'@media (width > %2$dpx) { .tw-lg-hidden { display: none !important; }}',
+		$mobile - 1,
+		$tablet - 1
 	);
 
 	wp_add_inline_style( 'twentig-blocks', $css );
@@ -302,7 +302,7 @@ function twentig_override_block_styles() {
 
 	twentig_enqueue_class_styles();
 
-	if ( twentig_theme_supports_spacing() ) {
+	if ( twentig_theme_supports_spacing() && 'ipsum' !== get_template() ) {
 		wp_enqueue_style(
 			'twentig-global-spacing',
 			TWENTIG_ASSETS_URI . "/blocks/tw-spacing.css",
@@ -326,16 +326,25 @@ function twentig_override_block_styles() {
 	foreach ( $overridden_blocks as $block_name ) {
 		$style_path = TWENTIG_PATH . "dist/blocks/$block_name/block.css";
 		if ( file_exists( $style_path ) ) {
-			wp_deregister_style( "wp-block-{$block_name}" );
+			$handle = "wp-block-{$block_name}";
+
+			// Preserve inline block styles already added to the core handle.
+			$inline_styles = wp_styles()->get_data( $handle, 'after' );
+
+			wp_deregister_style( $handle );
 			wp_register_style(
-				"wp-block-{$block_name}",
+				$handle,
 				TWENTIG_ASSETS_URI . "/blocks/{$block_name}/block.css",
 				array(),
 				TWENTIG_VERSION
 			);
 
+			if ( $inline_styles ) {
+				wp_style_add_data( $handle, 'after', $inline_styles );
+			}
+
 			// Add a reference to the stylesheet's path to allow calculations for inlining styles in `wp_head`.
-			wp_style_add_data( "wp-block-{$block_name}", 'path', $style_path );
+			wp_style_add_data( $handle, 'path', $style_path );
 		}
 	}
 }
@@ -379,7 +388,7 @@ function twentig_block_theme_editor_styles() {
 		add_editor_style( TWENTIG_ASSETS_URI . "/blocks/{$block_name}/block.css" );
 	}
 
-	if ( twentig_theme_supports_spacing() ) {
+	if ( twentig_theme_supports_spacing() && 'ipsum' !== get_template() ) {
 		add_editor_style( TWENTIG_ASSETS_URI . "/blocks/tw-spacing.css" );
 		add_editor_style( TWENTIG_ASSETS_URI . "/blocks/tw-spacing-editor.css" );
 	}

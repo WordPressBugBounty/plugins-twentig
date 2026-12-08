@@ -47,14 +47,51 @@ function twentig_register_icons() {
 	$icons_directory = TWENTIG_PATH . 'dist/images/icon-library/';
 
 	foreach ( $collection as $icon_name => $icon_data ) {
-		wp_register_icon(
-			'twentig/' . $icon_name,
-			array(
-				'label'     => $icon_data['label'],
-				'file_path' => $icons_directory . $icon_data['filePath'],
-			)
+		$icon_args = array(
+			'label'     => $icon_data['label'],
+			'file_path' => $icons_directory . $icon_data['filePath'],
 		);
+
+		if ( function_exists( 'wp_is_valid_icon_name' ) && isset( $icon_data['keywords'] ) ) {
+			$icon_args['keywords'] = $icon_data['keywords'];
+		}
+
+		wp_register_icon( 'twentig/' . $icon_name, $icon_args );
 	}
+}
+
+/**
+ * Registers private SVG icons for the WordPress 7.2 admin menu.
+ */
+function twentig_register_admin_icons() {
+	wp_register_icon_collection(
+		'twentig-admin',
+		array(
+			'label'  => 'Twentig Admin',
+			'public' => false,
+		)
+	);
+
+	wp_register_icon(
+		'twentig-admin/logo',
+		array(
+			'label'     => 'Twentig',
+			'file_path' => TWENTIG_PATH . 'dist/images/admin/twentig.svg',
+		)
+	);
+
+	wp_register_icon(
+		'twentig-admin/portfolio',
+		array(
+			'label'     => __( 'Portfolio', 'twentig' ),
+			'file_path' => TWENTIG_PATH . 'dist/images/admin/portfolio.svg',
+		)
+	);
+}
+
+// Namespaced admin menu icons and private collections are supported since 7.2.
+if ( function_exists( 'wp_is_valid_icon_name' ) ) {
+	add_action( 'init', 'twentig_register_admin_icons', 0 );
 }
 
 if ( function_exists( 'wp_register_icon_collection' ) ) {
